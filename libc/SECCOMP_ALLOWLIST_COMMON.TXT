@@ -39,6 +39,10 @@ int stat64(const char*, stat64*)  arm,x86
 ssize_t readlink(const char*, char*, size_t)  arm,x86,x86_64
 int stat(const char*, stat*)  arm,x86,x86_64
 
+# Historically (32-bit) x86 indirected all socket syscalls through socketcall().
+# That is no longer used by bionic, but existing apps/blobs might rely on it.
+int socketcall(int, void*) x86
+
 #
 # (Potentially) useful new syscalls which we don't yet use in bionic.
 #
