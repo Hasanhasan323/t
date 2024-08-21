@@ -108,6 +108,14 @@ cc_defaults {
 
     // We need to access Bionic private headers in the linker.
     include_dirs: ["bionic/libc"],
+
+    sanitize: {
+        // For now, disable MTE globals in the linker. MTE globals change the
+        // relocation semantics, and global variables that are touched before
+        // the linker has the chance to relocate itself have to be annotated.
+        // TODO: consider annotating the globals and removing this.
+        memtag_globals: false,
+    },
 }
 
 // ========================================================
