@@ -641,6 +641,8 @@ class LoadTask {
     si_->set_gap_size(elf_reader.gap_size());
     si_->set_should_pad_segments(elf_reader.should_pad_segments());
     si_->set_should_use_16kib_app_compat(elf_reader.should_use_16kib_app_compat());
+    si_->set_compat_relro_start(elf_reader.compat_relro_start());
+    si_->set_compat_relro_size(elf_reader.compat_relro_size());
 
     return true;
   }
