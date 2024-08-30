@@ -36,3 +36,9 @@ cc_library_shared {
     srcs: ["hello_world.c"],
     no_crt_pad_segment: true,
 }
+
+cc_library_shared {
+    name: "elf_max_page_size_4kib",
+    srcs: ["elf_max_page_size.c"],
+    ldflags: ["-z max-page-size=0x1000"],
+}
