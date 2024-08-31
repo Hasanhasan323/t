@@ -467,8 +467,12 @@ cc_test {
         "-Werror",
     ],
 
-    // We need to access Bionic private headers in the linker.
-    include_dirs: ["bionic/libc"],
+    include_dirs: [
+        // We need to access Bionic private headers in the linker.
+        "bionic/libc",
+        // We need testdata headers in app compat tests
+        "bionic/linker/testdata",
+    ],
 
     srcs: [
         // Tests.
@@ -480,6 +484,7 @@ cc_test {
         "linker_utils_test.cpp",
         "linker_gnu_hash_test.cpp",
         "linker_crt_pad_segment_test.cpp",
+        "linker_16kib_app_compat_test.cpp",
 
         // Parts of the linker that we're testing.
         ":elf_note_sources",
@@ -506,6 +511,7 @@ cc_test {
         "crt_pad_segment_disabled",
         "crt_pad_segment_enabled",
         "no_crt_pad_segment",
+        "elf_max_page_size_4kib",
     ],
 
     arch: {
