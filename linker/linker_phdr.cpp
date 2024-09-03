@@ -158,6 +158,8 @@ static const size_t kPageSize = page_size();
  */
 static const size_t kPmdSize = (kPageSize / sizeof(uint64_t)) * kPageSize;
 
+static constexpr size_t kCompatPageSize = 0x1000;
+
 ElfReader::ElfReader()
     : did_read_(false), did_load_(false), fd_(-1), file_offset_(0), file_size_(0), phdr_num_(0),
       phdr_table_(nullptr), shdr_table_(nullptr), shdr_num_(0), dynamic_(nullptr), strtab_(nullptr),
@@ -699,6 +701,14 @@ bool ElfReader::ReserveAddressSpace(address_space_params* address_space) {
     return false;
   }
 
+  if (should_use_16kib_app_compat_) {
+    // Reserve additional space for aligning the permission boundary in compat loading
+    // Only kPageSize-kCompatPageSize additional space is needed, but reservation is
+    // down with mmap which can only give page sized multiple reservations, so
+    // page-align the required size.
+    load_size_ = page_end(load_size_ + (kPageSize - kCompatPageSize));
+  }
+
   uint8_t* addr = reinterpret_cast<uint8_t*>(min_vaddr);
   void* start;
 
@@ -734,6 +744,12 @@ bool ElfReader::ReserveAddressSpace(address_space_params* address_space) {
 
   load_start_ = start;
   load_bias_ = reinterpret_cast<uint8_t*>(start) - addr;
+
+  if (should_use_16kib_app_compat_) {
+    // In compat mode make the initial mapping RW since the ELF contents will be read
+    // into it; instead of mapped over it.
+    mprotect(reinterpret_cast<void*>(start), load_size_, PROT_READ | PROT_WRITE);
+  }
   return true;
 }
 
