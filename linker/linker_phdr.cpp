@@ -158,7 +158,21 @@ static const size_t kPageSize = page_size();
  */
 static const size_t kPmdSize = (kPageSize / sizeof(uint64_t)) * kPageSize;
 
+/*
+ * NOTE: The compat(legacy) page size (4096) must be used when aligning
+ * the 4KiB segments for loading (reading). The larger 16KiB page size
+ * will lead to overwriting adjacent segments since the ELF's segment(s)
+ * are not 16KiB aligned.
+ */
 static constexpr size_t kCompatPageSize = 0x1000;
+
+static inline uintptr_t compat_page_start(uintptr_t x) {
+  return x & ~(kCompatPageSize - 1);
+}
+
+static inline uintptr_t compat_page_end(uintptr_t x) {
+  return compat_page_start(x + kCompatPageSize - 1);
+}
 
 ElfReader::ElfReader()
     : did_read_(false), did_load_(false), fd_(-1), file_offset_(0), file_size_(0), phdr_num_(0),
@@ -878,12 +892,16 @@ static inline void _extend_load_segment_vma(const ElfW(Phdr)* phdr_table, size_t
 
 bool ElfReader::LoadSegments() {
   size_t min_palign = phdr_table_get_minimum_alignment(phdr_table_, phdr_num_);
-  // Only enforce this on 16 KB systems. Apps may rely on undefined behavior
-  // here on 4 KB systems, which is the norm before this change is introduced.
   if (kPageSize >= 16384 && min_palign < kPageSize) {
-    DL_ERR("\"%s\" program alignment (%zu) cannot be smaller than system page size (%zu)",
-           name_.c_str(), min_palign, kPageSize);
-    return false;
+    if (should_use_16kib_app_compat_) {
+      return LoadSegments16KiBCompat();
+    } else {
+      // Only enforce this on 16KiB systems. Apps may rely on undefined behavior
+      // here on 4KiB systems, which is the norm before this change is introduced.
+      DL_ERR("\"%s\" program alignment (%zu) cannot be smaller than system page size (%zu)",
+             name_.c_str(), min_palign, kPageSize);
+      return false;
+    }
   }
 
   for (size_t i = 0; i < phdr_num_; ++i) {
@@ -1017,6 +1035,88 @@ bool ElfReader::LoadSegments() {
       prctl(PR_SET_VMA, PR_SET_VMA_ANON_NAME, zeromap, zeromap_size, ".bss");
     }
   }
+  return true;
+}
+
+/*
+ * Loads ELF builts for 4KiB page size (max-page-size=4096), on a 16KiB page-sized device.
+ *
+ * Returns true if success, else false.
+ */
+bool ElfReader::LoadSegments16KiBCompat() {
+  for (size_t i = 0; i < phdr_num_; ++i) {
+    const ElfW(Phdr)* phdr = &phdr_table_[i];
+
+    if (phdr->p_type != PT_LOAD) {
+      continue;
+    }
+
+    // Segment addresses in memory.
+    ElfW(Addr) seg_start = phdr->p_vaddr + load_bias_;
+    ElfW(Addr) seg_end = seg_start + phdr->p_memsz;
+
+    ElfW(Addr) seg_page_start = compat_page_start(seg_start);
+    ElfW(Addr) seg_page_end = compat_page_end(seg_end);
+
+    ElfW(Addr) seg_file_end = seg_start + phdr->p_filesz;
+
+    // File offsets.
+    ElfW(Addr) file_start = phdr->p_offset;
+    ElfW(Addr) file_end = file_start + phdr->p_filesz;
+
+    ElfW(Addr) file_page_start = compat_page_start(file_start);
+    ElfW(Addr) file_length = file_end - file_page_start;
+
+    if (file_size_ <= 0) {
+      DL_ERR("\"%s\" invalid file size: %" PRId64, name_.c_str(), file_size_);
+      return false;
+    }
+
+    if (file_start + phdr->p_filesz > static_cast<size_t>(file_size_)) {
+      DL_ERR(
+          "invalid ELF file \"%s\" load segment[%zd]:"
+          " p_offset (%p) + p_filesz (%p) ( = %p) past end of file (0x%" PRIx64 ")",
+          name_.c_str(), i, reinterpret_cast<void*>(phdr->p_offset),
+          reinterpret_cast<void*>(phdr->p_filesz),
+          reinterpret_cast<void*>(file_start + phdr->p_filesz), file_size_);
+      return false;
+    }
+
+    if (file_length != 0) {
+      int prot = PFLAGS_TO_PROT(phdr->p_flags);
+      if ((prot & (PROT_EXEC | PROT_WRITE)) == (PROT_EXEC | PROT_WRITE)) {
+        // W + E PT_LOAD segments are not allowed in O.
+        if (get_application_target_sdk_version() >= 26) {
+          DL_ERR_AND_LOG("\"%s\": W+E load segments are not allowed", name_.c_str());
+          return false;
+        }
+        DL_WARN_documented_change(26, "writable-and-executable-segments-enforced-for-api-level-26",
+                                  "\"%s\" has load segments that are both writable and executable",
+                                  name_.c_str());
+        add_dlwarning(name_.c_str(), "W+E load segments");
+      }
+
+      if (lseek(fd_, file_offset_ + file_page_start, SEEK_SET) == -1) {
+        DL_ERR_AND_LOG("\"%s\" failed lseek LOAD segment %zu: %m", name_.c_str(), i);
+        return false;
+      }
+
+      if (read(fd_, reinterpret_cast<void*>(seg_page_start), file_length) == -1) {
+        DL_ERR_AND_LOG("\"%s\" failed read LOAD segment %zu: %m", name_.c_str(), i);
+        return false;
+      }
+    }
+
+    // NOTE: if the segment is writable, and does not end on a page boundary,
+    // usually need to zero-fill it until the page limit; however in this case the
+    // mapping is anonymous, so it is a COW-ed from the zero page.
+
+    seg_file_end = compat_page_end(seg_file_end);
+
+    // NOTE: We do not need to handle .bss since the mapping reservation is
+    // anonymous and RW to begin with.
+  }
+
   return true;
 }
 
