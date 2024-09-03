@@ -1038,12 +1038,139 @@ bool ElfReader::LoadSegments() {
   return true;
 }
 
+static inline bool contains_relro_prefix(const ElfW(Phdr) * phdr, const ElfW(Phdr) * relro) {
+  return relro && phdr->p_type == PT_LOAD && phdr->p_vaddr == relro->p_vaddr;
+}
+
+/*
+ * Returns true if the ELF contains at most 1 RELRO segment; and populates @relro_phdr
+ * with the relro phdr or nullptr if none.
+ *
+ * Returns false if more than 1 RELRO segmetns are found.
+ */
+static bool at_most_single_relro_segment(const ElfW(Phdr) * phdr_table, size_t phdr_count,
+                                         const ElfW(Phdr) * *relro_phdr) {
+  const ElfW(Phdr)* relro = nullptr;
+  for (size_t i = 0; i < phdr_count; ++i) {
+    const ElfW(Phdr)* phdr = &phdr_table[i];
+
+    if (phdr->p_type != PT_GNU_RELRO) {
+      continue;
+    }
+
+    if (relro == nullptr) {
+      relro = phdr;
+    } else {
+      return false;  // Multiple RELRO segments found.
+    }
+  }
+
+  *relro_phdr = relro;
+
+  return true;
+}
+
+/*
+ * In 16KiB compatibility mode ELFs with the following segment layout
+ * can be loaded successfully:
+ *
+ *         ┌────────────┬─────────────────────────┬────────────┐
+ *         │            │                         │            │
+ *         │  (RO|RX)*  │   (RW - RELRO prefix)?  │    (RW)*   │
+ *         │            │                         │            │
+ *         └────────────┴─────────────────────────┴────────────┘
+ *
+ * In other words, camptible layouts have:
+ *         - zero or more RO or RX segments;
+ *         - followed by zero or one RELRO prefix;
+ *         - followed by zero or more RW segments (this can include the RW
+ *           suffix from the segment containing the RELRO prefix, if any)
+ *
+ * In 16KiB compat mode, after relocaton, the ELF is layout in vitual
+ * memory is as shown below:
+ *         ┌──────────────────────────────────────┬────────────┐
+ *         │                                      │            │
+ *         │                (RX)?                 │    (RW)?   │
+ *         │                                      │            │
+ *         └──────────────────────────────────────┴────────────┘
+ *
+ * In compat mode:
+ *         - the RO and RX segments along with the RELRO prefix are protected
+ *           as RX;
+ *         - and the RW segments along with RW suffix from the relro segment,
+ *           if any; are RW protected.
+ *
+ * This allows for the single RX|RW permission boundary to be aligned with
+ * a 16KiB page boundary; since a single page cannot share multiple
+ * permissions.
+ *
+ * get_rx_rw_boundary() identifies compatible ELFs and populates @vaddr
+ * with the boundary between RX|RW portions.
+ *
+ * Returns true if the ELF can be loaded in compat mode, else false.
+ */
+static bool get_rx_rw_boundary(const ElfW(Phdr) * phdr_table, size_t phdr_count, ElfW(Addr) * vaddr,
+                               const char* name) {
+  const ElfW(Phdr)* relro_phdr = nullptr;
+
+  if (!at_most_single_relro_segment(phdr_table, phdr_count, &relro_phdr)) {
+    DL_WARN("\"%s\": Compat loading failed: Multiple RELRO segments found", name);
+    return false;
+  }
+
+  ElfW(Phdr)* last_rw = nullptr;
+  ElfW(Phdr)* first_rw = nullptr;
+
+  for (size_t i = 0; i < phdr_count; ++i) {
+    const ElfW(Phdr)* curr = &phdr_table[i];
+    const ElfW(Phdr)* prev = (i > 0) ? &phdr_table[i - 1] : nullptr;
+
+    if (curr->p_type != PT_LOAD) {
+      continue;
+    }
+
+    int prot = PFLAGS_TO_PROT(curr->p_flags);
+
+    if (prot & PROT_WRITE) {
+      if (!first_rw) {
+        first_rw = const_cast<ElfW(Phdr)*>(curr);
+      } else {
+        if (contains_relro_prefix(curr, relro_phdr)) {
+          DL_WARN("\"%s\": Compat loading failed: RELRO is not in the first RW segment", name);
+          return false;
+        }
+      }
+
+      if (last_rw && last_rw != prev) {
+        DL_WARN("\"%s\": Compat loading failed: There are multiple non-adjacent RW segments", name);
+        return false;
+      } else {
+        last_rw = const_cast<ElfW(Phdr)*>(curr);
+      }
+    }
+  }
+
+  if (contains_relro_prefix(first_rw, relro_phdr)) {
+    *vaddr = compat_page_end(relro_phdr->p_vaddr + relro_phdr->p_memsz);
+  } else {
+    *vaddr = compat_page_start(first_rw->p_vaddr);
+  }
+
+  return true;
+}
+
 /*
  * Loads ELF builts for 4KiB page size (max-page-size=4096), on a 16KiB page-sized device.
  *
  * Returns true if success, else false.
  */
 bool ElfReader::LoadSegments16KiBCompat() {
+  ElfW(Addr) rx_rw_boundary;
+
+  if (!get_rx_rw_boundary(phdr_table_, phdr_num_, &rx_rw_boundary, name_.c_str())) {
+    return false;
+  }
+
   for (size_t i = 0; i < phdr_num_; ++i) {
     const ElfW(Phdr)* phdr = &phdr_table_[i];
 
