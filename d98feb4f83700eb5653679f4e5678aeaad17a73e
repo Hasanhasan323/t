@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89d90572_2b5f5acd",
+        "filename": "linker/testdata/elf_max_page_size_4kib.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:23:21Z",
+      "side": 1,
+      "message": "I\u0027m assuming this is a standard test setup here?\n\nYou might include large, linearly independ values here, e.g. 1, 10, 100, 1000\n\nthen, in the function, +\u003d 1, 10, 100, 1000 as well\n\nwhich reduces the probability of a coincidence.",
+      "range": {
+        "startLine": 29,
+        "startChar": 0,
+        "endLine": 32,
+        "endChar": 13
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "aee6d203_d711b347",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/testdata/elf_max_page_size_4kib.h",
+              "range": {
+                "startLine": 29,
+                "startChar": 0,
+                "endLine": 33,
+                "endChar": 0
+              },
+              "replacement": "#define RO0 10\n#define RO1 100\n#define RW0 1000\n#define RW1 10000\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d98feb4f83700eb5653679f4e5678aeaad17a73e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
