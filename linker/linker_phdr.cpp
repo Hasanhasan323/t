@@ -1160,6 +1160,15 @@ static bool get_rx_rw_boundary(const ElfW(Phdr) * phdr_table, size_t phdr_count,
 }
 
 /*
+ * Returns the offset/shift needed to align @vaddr to a page boundary.
+ */
+static inline ElfW(Addr) perm_boundary_offset(const ElfW(Addr) addr) {
+  ElfW(Addr) offset = page_offset(addr);
+
+  return offset ? page_size() - page_offset(addr) : 0;
+}
+
+/*
  * Loads ELF builts for 4KiB page size (max-page-size=4096), on a 16KiB page-sized device.
  *
  * Returns true if success, else false.
@@ -1170,6 +1179,9 @@ bool ElfReader::LoadSegments16KiBCompat() {
   if (!get_rx_rw_boundary(phdr_table_, phdr_num_, &rx_rw_boundary, name_.c_str())) {
     return false;
   }
+
+  // Adjust the load_bias to position the RX|RW boundary on a page boundary
+  load_bias_ += perm_boundary_offset(rx_rw_boundary);
 
   for (size_t i = 0; i < phdr_num_; ++i) {
     const ElfW(Phdr)* phdr = &phdr_table_[i];
