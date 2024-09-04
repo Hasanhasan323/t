@@ -1,0 +1,214 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d45e064_c1268e00",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1041,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:48:24Z",
+      "side": 1,
+      "message": "why does this function name need to be relro specific, could it be more generic, like \u0027contains_phdr_prefix\u0027?",
+      "range": {
+        "startLine": 1041,
+        "startChar": 28,
+        "endLine": 1041,
+        "endChar": 34
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "07cea0ef_b1c8929a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 1041,
+                "startChar": 0,
+                "endLine": 1043,
+                "endChar": 0
+              },
+              "replacement": "static inline bool contains_relro_prefix(const ElfW(Phdr) * phdr, const ElfW(Phdr) * ph) {\n  return ph \u0026\u0026 phdr-\u003ep_type \u003d\u003d PT_LOAD \u0026\u0026 phdr-\u003ep_vaddr \u003d\u003d ph-\u003ep_vaddr;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6df046e1_5a8cfd1a",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1042,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:48:24Z",
+      "side": 1,
+      "message": "why is PT_LOAD needed here?",
+      "range": {
+        "startLine": 1042,
+        "startChar": 18,
+        "endLine": 1042,
+        "endChar": 41
+      },
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cfbe928b_a3d5f2dd",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:48:24Z",
+      "side": 1,
+      "message": "Create a different error message for this case, as we may be able to resolve a small % of them. So, that way, if developers are hitting it a lot, we\u0027ll know and can look in more detail?",
+      "range": {
+        "startLine": 1064,
+        "startChar": 21,
+        "endLine": 1064,
+        "endChar": 54
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ac147ac6_0499f46b",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 1064,
+                "startChar": 0,
+                "endLine": 1065,
+                "endChar": 0
+              },
+              "replacement": "      return false;  // Multiple RELRO segments found. This is not supported.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7976d10_eed4fe03",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1117,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:48:24Z",
+      "side": 1,
+      "message": "or 0 found?",
+      "range": {
+        "startLine": 1117,
+        "startChar": 44,
+        "endLine": 1117,
+        "endChar": 58
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c9db4239_6bfda9d6",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 1117,
+                "startChar": 0,
+                "endLine": 1118,
+                "endChar": 0
+              },
+              "replacement": "    DL_WARN(\"\\\"%s\\\": Compat loading failed: Multiple RELRO segments found or 0\", name);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fe3413f_602963a2",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1134,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:48:24Z",
+      "side": 1,
+      "message": "it may not be specified as readable, or it may also be executable. Do we want to limit these cases? It\u0027s better if we start with a log for weird cases, as there is no cost for the error today, and it will give us the data to investigate.\n\nOtherwise instead of \u0027first_rw\u0027 it should be \u0027first_writeable\u0027 and \u0027first RW\u0027 -\u003e \u0027first writeable\u0027?\n\nWDYT?",
+      "range": {
+        "startLine": 1134,
+        "startChar": 15,
+        "endLine": 1134,
+        "endChar": 25
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "51675acb_47e48e68",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 1134,
+                "startChar": 0,
+                "endLine": 1135,
+                "endChar": 0
+              },
+              "replacement": "    if (prot \u0026 PROT_WRITE) { // PROT_WRITE is a subset of PROT_EXEC\n"
+            }
+          ]
+        }
+      ],
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb63889c_3affbd73",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1154,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:48:24Z",
+      "side": 1,
+      "message": "can this overflow?",
+      "range": {
+        "startLine": 1154,
+        "startChar": 29,
+        "endLine": 1154,
+        "endChar": 71
+      },
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
