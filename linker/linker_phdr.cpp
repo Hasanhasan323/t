@@ -1183,6 +1183,17 @@ bool ElfReader::LoadSegments16KiBCompat() {
   // Adjust the load_bias to position the RX|RW boundary on a page boundary
   load_bias_ += perm_boundary_offset(rx_rw_boundary);
 
+  // RW region (.data, .bss ...)
+  ElfW(Addr) rw_start = load_bias_ + rx_rw_boundary;
+  ElfW(Addr) rw_size = load_size_ - (rw_start - reinterpret_cast<ElfW(Addr)>(load_start_));
+
+  CHECK(rw_start % kPageSize == 0);
+  CHECK(rw_size % kPageSize == 0);
+
+  // Compat RELRO (RX) region (.text, .data.relro, ...)
+  compat_relro_start_ = reinterpret_cast<ElfW(Addr)>(load_start_);
+  compat_relro_size_ = load_size_ - rw_size;
+
   for (size_t i = 0; i < phdr_num_; ++i) {
     const ElfW(Phdr)* phdr = &phdr_table_[i];
 
@@ -1479,6 +1490,28 @@ int phdr_table_protect_gnu_relro(const ElfW(Phdr)* phdr_table, size_t phdr_count
                                  ElfW(Addr) load_bias, bool should_pad_segments) {
   return _phdr_table_set_gnu_relro_prot(phdr_table, phdr_count, load_bias, PROT_READ,
                                         should_pad_segments);
+}
+
+/*
+ * Used internally by phdr_table_protect_gnu_relro_16kib_compat.
+ */
+static inline int _phdr_table_set_gnu_relro_prot_16kib_compat(ElfW(Addr) start, ElfW(Addr) size,
+                                                              int prot_flags) {
+  return mprotect(reinterpret_cast<void*>(start), size, prot_flags);
+}
+
+/*
+ * Apply RX protection to the compat relro region of the ELF being loaded in
+ * 16KiB compat mode.
+ *
+ * Input:
+ *   start  -> start address of the compat relro region.
+ *   size   -> size of the compat relro region in bytes.
+ * Return:
+ *   0 on success, -1 on failure (error code in errno).
+ */
+int phdr_table_protect_gnu_relro_16kib_compat(ElfW(Addr) start, ElfW(Addr) size) {
+  return _phdr_table_set_gnu_relro_prot_16kib_compat(start, size, PROT_READ | PROT_EXEC);
 }
 
 /* Serialize the GNU relro segments to the given file descriptor. This can be
