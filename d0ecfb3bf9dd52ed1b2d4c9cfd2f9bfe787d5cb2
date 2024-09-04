@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "556e20a6_b7ed5003",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-04T22:39:31Z",
+      "side": 1,
+      "message": "Hi @cferris@google.com,\n\nDo you think we can make the unwinder handle this case? \n\nIf so, do you suggest any other format that might be easier to work with for unwinding?\n\nThanks, \nKalesh",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 113
+      },
+      "revId": "d0ecfb3bf9dd52ed1b2d4c9cfd2f9bfe787d5cb2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
