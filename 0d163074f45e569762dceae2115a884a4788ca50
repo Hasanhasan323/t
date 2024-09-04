@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93ceac9c_f0c82325",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:38:19Z",
+      "side": 1,
+      "message": "nit: offset",
+      "range": {
+        "startLine": 1168,
+        "startChar": 32,
+        "endLine": 1168,
+        "endChar": 49
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "cf90d2ca_a954971a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 1168,
+                "startChar": 0,
+                "endLine": 1169,
+                "endChar": 0
+              },
+              "replacement": "  return offset ? page_size() - offset : 0;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "0d163074f45e569762dceae2115a884a4788ca50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
