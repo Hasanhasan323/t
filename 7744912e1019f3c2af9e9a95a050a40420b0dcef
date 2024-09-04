@@ -1,6 +1,47 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9365cde_bc662b84",
+        "filename": "linker/linker_16kib_app_compat_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:23:35Z",
+      "side": 1,
+      "message": "nit: call it twice, if you edit this again?",
+      "range": {
+        "startLine": 72,
+        "startChar": 14,
+        "endLine": 72,
+        "endChar": 25
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "1f3cf545_eb43231c",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_16kib_app_compat_test.cpp",
+              "range": {
+                "startLine": 74,
+                "startChar": 0,
+                "endLine": 74,
+                "endChar": 0
+              },
+              "replacement": "\n    res \u003d loader_test();\n    ASSERT_EQ(res, TEST_RESULT);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "7744912e1019f3c2af9e9a95a050a40420b0dcef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "0b212b06_16fbc455",
