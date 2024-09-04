@@ -1,0 +1,68 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "977f920d_ca64bba0",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1075,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:26:05Z",
+      "side": 1,
+      "message": "can this overflow?",
+      "range": {
+        "startLine": 1075,
+        "startChar": 8,
+        "endLine": 1075,
+        "endChar": 35
+      },
+      "revId": "5d7ab966458ab62310030692f9aacdaadd5e6f84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "770ecef7_8343def1",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1092,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:26:05Z",
+      "side": 1,
+      "message": "is this logic duplicated with somewhere else? should we keep it defined in one place?",
+      "range": {
+        "startLine": 1088,
+        "startChar": 0,
+        "endLine": 1092,
+        "endChar": 9
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "d4c86a1f_4ca8d46d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 951,
+                "startChar": 0,
+                "endLine": 952,
+                "endChar": 0
+              },
+              "replacement": "        // W + E PT_LOAD segments are not allowed in O+.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "5d7ab966458ab62310030692f9aacdaadd5e6f84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
