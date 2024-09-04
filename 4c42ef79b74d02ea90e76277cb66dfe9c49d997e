@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70b0063a_f8cdfb8d",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:16:27Z",
+      "side": 1,
+      "message": "should we do this for any min align?",
+      "range": {
+        "startLine": 186,
+        "startChar": 86,
+        "endLine": 186,
+        "endChar": 95
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "41b2f0b3_93f4c322",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 186,
+                "startChar": 0,
+                "endLine": 188,
+                "endChar": 0
+              },
+              "replacement": "  if (phdr_table_get_minimum_alignment(phdr_table_, phdr_num_) \u003d\u003d 0x1000) {\n    // This prop needs to be read on 16KiB devices for each ELF where min_palign is 4KiB\n    // or less.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4c42ef79b74d02ea90e76277cb66dfe9c49d997e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
