@@ -1,0 +1,137 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "881b7762_dda42927",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:28:53Z",
+      "side": 1,
+      "message": "nit: kCompatForPageSize? or similar, to emphasize this is the size that compat is used for.\n\nThere are also several places in earlier CLs we use explicit 4096 or 16384, we may want to use a value like this?",
+      "range": {
+        "startLine": 161,
+        "startChar": 24,
+        "endLine": 161,
+        "endChar": 39
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "b5d7cfb7_e49f329b",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 161,
+                "startChar": 0,
+                "endLine": 162,
+                "endChar": 0
+              },
+              "replacement": "static constexpr size_t kCompatForPageSize \u003d 0x1000;\n"
+            },
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 709,
+                "startChar": 0,
+                "endLine": 710,
+                "endChar": 0
+              },
+              "replacement": "    load_size_ \u003d page_end(load_size_ + (kPageSize - kCompatForPageSize));\n"
+            }
+          ]
+        }
+      ],
+      "revId": "0eec31cdfb64384a92b92d3ae3bd693f62febbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93d5145a_6c766c34",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 706,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:28:53Z",
+      "side": 1,
+      "message": "up to, but sometimes, we may only need 0, 4, or 8 (not 12) extra KB?",
+      "range": {
+        "startLine": 706,
+        "startChar": 7,
+        "endLine": 706,
+        "endChar": 65
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "eed02ac2_f38d73df",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 706,
+                "startChar": 0,
+                "endLine": 709,
+                "endChar": 0
+              },
+              "replacement": "    // Only kPageSize-kCompatPageSize additional space is needed, but reservation\n    // is done with mmap which can only give page sized multiple reservations, so\n    // page-align the required size. This may result in reserving more space than\n    // needed, but this is not a problem.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "0eec31cdfb64384a92b92d3ae3bd693f62febbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d53f7266_1c6b0eef",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 750,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-04T22:28:53Z",
+      "side": 1,
+      "message": "could this be next to the mprotect that sets it as executable or similar? I\u0027m assuming there are other alternative calls we shouldn\u0027t make if we\u0027re making these",
+      "range": {
+        "startLine": 749,
+        "startChar": 4,
+        "endLine": 750,
+        "endChar": 42
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "1a79047d_1fd94f8d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 749,
+                "startChar": 0,
+                "endLine": 752,
+                "endChar": 0
+              },
+              "replacement": "    // In compat mode make the initial mapping RW since the ELF contents will be\n    // read into it; instead of mapped over it.\n    mprotect(reinterpret_cast\u003cvoid*\u003e(start), load_size_, PROT_READ | PROT_WRITE); // NOLINT\n"
+            }
+          ]
+        }
+      ],
+      "revId": "0eec31cdfb64384a92b92d3ae3bd693f62febbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
