@@ -1267,6 +1267,9 @@ bool ElfReader::LoadSegments16KiBCompat() {
     // anonymous and RW to begin with.
   }
 
+  std::string compat_name = name_ + " (compat loaded)";
+  prctl(PR_SET_VMA, PR_SET_VMA_ANON_NAME, load_start_, load_size_, compat_name.c_str());
+
   return true;
 }
 
