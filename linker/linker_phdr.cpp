@@ -1169,6 +1169,10 @@ bool ElfReader::SetupCompatPermissionBoundary() {
   compat_relro_start_ = reinterpret_cast<ElfW(Addr)>(load_start_);
   compat_relro_size_ = load_size_ - rw_size;
 
+  // Label the ELF VMA, since compat mode uses anonymous mappings.
+  std::string compat_name = name_ + " (compat loaded)";
+  prctl(PR_SET_VMA, PR_SET_VMA_ANON_NAME, load_start_, load_size_, compat_name.c_str());
+
   return true;
 }
 
