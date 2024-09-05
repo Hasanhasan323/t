@@ -158,6 +158,14 @@ static const size_t kPageSize = page_size();
  */
 static const size_t kPmdSize = (kPageSize / sizeof(uint64_t)) * kPageSize;
 
+/*
+ * NOTE: The compat(legacy) page size (4096) must be used when aligning
+ * the 4KiB segments for loading (reading). The larger 16KiB page size
+ * will lead to overwriting adjacent segments since the ELF's segment(s)
+ * are not 16KiB aligned.
+ */
+static constexpr size_t kCompatPageSize = 0x1000;
+
 ElfReader::ElfReader()
     : did_read_(false), did_load_(false), fd_(-1), file_offset_(0), file_size_(0), phdr_num_(0),
       phdr_table_(nullptr), shdr_table_(nullptr), shdr_num_(0), dynamic_(nullptr), strtab_(nullptr),
@@ -961,7 +969,7 @@ bool ElfReader::MapBssSection(const ElfW(Phdr)* phdr, ElfW(Addr) seg_page_end,
 }
 
 bool ElfReader::LoadSegments() {
-  size_t seg_align = kPageSize;
+  size_t seg_align = should_use_16kib_app_compat_ ? kCompatPageSize : kPageSize;
 
   size_t min_palign = phdr_table_get_minimum_alignment(phdr_table_, phdr_num_);
   // Only enforce this on 16 KB systems. Apps may rely on undefined behavior
