@@ -16,6 +16,23 @@
       "message": "(i also found that the [duplicate!] \"ignoring very long library path\" errors are just copy \u0026 paste from before the code was using std::string /facepalm ... but that too seems like something to be fixed after we\u0027ve done the basics, and i think this is roughly the \"MVP\" for better $LD_DEBUG...)",
       "revId": "f08d0eb764fbf700d789c442dbb22b1ef0738739",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04d38638_61e9b6d9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-09-05T23:38:13Z",
+      "side": 1,
+      "message": "Yeah, it seems like an improvement.",
+      "revId": "f08d0eb764fbf700d789c442dbb22b1ef0738739",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
