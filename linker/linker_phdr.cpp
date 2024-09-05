@@ -1082,10 +1082,6 @@ bool ElfReader::SingleRelroSegment(const ElfW(Phdr)** relro_phdr) {
  * Returns true if the ELF can be loaded in compat mode, else false.
  */
 bool ElfReader::CompatRxRwBoundary(ElfW(Addr)* vaddr) {
-  if (!should_use_16kib_app_compat_) {
-    return true;
-  }
-
   const ElfW(Phdr)* relro_phdr = nullptr;
   if (!SingleRelroSegment(&relro_phdr)) {
     DL_WARN("\"%s\": Compat loading failed: Multiple RELRO segments found", name_.c_str());
@@ -1140,6 +1136,42 @@ bool ElfReader::CompatRxRwBoundary(ElfW(Addr)* vaddr) {
   return true;
 }
 
+/*
+ * Returns the offset/shift needed to align @vaddr to a page boundary.
+ */
+static inline ElfW(Addr) perm_boundary_offset(const ElfW(Addr) addr) {
+  ElfW(Addr) offset = page_offset(addr);
+
+  return offset ? page_size() - offset : 0;
+}
+
+bool ElfReader::SetupCompatPermissionBoundary() {
+  if (!should_use_16kib_app_compat_) {
+    return true;
+  }
+
+  ElfW(Addr) rx_rw_boundary;  // Permission bounadry for compat mode
+  if (!CompatRxRwBoundary(&rx_rw_boundary)) {
+    return false;
+  }
+
+  // Adjust the load_bias to position the RX|RW boundary on a page boundary
+  load_bias_ += perm_boundary_offset(rx_rw_boundary);
+
+    // RW region (.data, .bss ...)
+  ElfW(Addr) rw_start = load_bias_ + rx_rw_boundary;
+  ElfW(Addr) rw_size = load_size_ - (rw_start - reinterpret_cast<ElfW(Addr)>(load_start_));
+
+  CHECK(rw_start % kPageSize == 0);
+  CHECK(rw_size % kPageSize == 0);
+
+  // Compat RELRO (RX) region (.text, .data.relro, ...)
+  compat_relro_start_ = reinterpret_cast<ElfW(Addr)>(load_start_);
+  compat_relro_size_ = load_size_ - rw_size;
+
+  return true;
+}
+
 bool ElfReader::LoadSegments() {
   size_t seg_align = should_use_16kib_app_compat_ ? kCompatPageSize : kPageSize;
 
@@ -1153,8 +1185,7 @@ bool ElfReader::LoadSegments() {
     return false;
   }
 
-  ElfW(Addr) rx_rw_boundary;  // Permission bounadry for compat mode
-  if (!CompatRxRwBoundary(&rx_rw_boundary)) {
+  if (!SetupCompatPermissionBoundary()) {
     return false;
   }
 

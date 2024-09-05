@@ -78,6 +78,7 @@ class ElfReader {
                                    ElfW(Addr) seg_file_end);
   [[nodiscard]] bool CompatRxRwBoundary(ElfW(Addr)* vaddr);
   [[nodiscard]] bool SingleRelroSegment(const ElfW(Phdr)** relro_phdr);
+  [[nodiscard]] bool SetupCompatPermissionBoundary();
   [[nodiscard]] bool LoadSegments();
   [[nodiscard]] bool FindPhdr();
   [[nodiscard]] bool FindGnuPropertySection();
