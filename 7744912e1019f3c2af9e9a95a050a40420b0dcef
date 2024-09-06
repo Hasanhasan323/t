@@ -81,6 +81,30 @@
       ],
       "revId": "7744912e1019f3c2af9e9a95a050a40420b0dcef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb381419_fc784c96",
+        "filename": "linker/linker_16kib_app_compat_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-06T14:45:49Z",
+      "side": 1,
+      "message": "fwiw, most bionic tests have to run isolated anyway because they inherently screw up so much global state that there\u0027s no public api to recover, so not cleaning up is fine in general... but in this case i think this belongs in the `if (app_compat_enabled)` case, since `if (handle)` is just a less-readable way of saying what you\u0027ve already said. (and then asserting that you can successfully dlclose() in compat mode is clearly a useful test.)",
+      "parentUuid": "0b212b06_16fbc455",
+      "range": {
+        "startLine": 84,
+        "startChar": 0,
+        "endLine": 86,
+        "endChar": 3
+      },
+      "revId": "7744912e1019f3c2af9e9a95a050a40420b0dcef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
