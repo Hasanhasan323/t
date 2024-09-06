@@ -235,10 +235,11 @@ TEST(stdio_ext, __fsetlocking) {
   fclose(fp);
 }
 
-static void LockingByCallerHelper(std::atomic<pid_t>* pid) {
+static void* LockingByCallerHelper(std::atomic<pid_t>* pid) {
   *pid = gettid();
   flockfile(stdout);
   funlockfile(stdout);
+  return nullptr;
 }
 
 TEST(stdio_ext, __fsetlocking_BYCALLER) {
@@ -247,8 +248,7 @@ TEST(stdio_ext, __fsetlocking_BYCALLER) {
   flockfile(stdout);
   pthread_t thread;
   std::atomic<pid_t> pid(0);
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-                              reinterpret_cast<void* (*)(void*)>(LockingByCallerHelper), &pid));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, LockingByCallerHelper, &pid));
   WaitUntilThreadSleep(pid);
   funlockfile(stdout);
 
