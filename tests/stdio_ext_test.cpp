@@ -247,8 +247,7 @@ TEST(stdio_ext, __fsetlocking_BYCALLER) {
   flockfile(stdout);
   pthread_t thread;
   std::atomic<pid_t> pid(0);
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-                              reinterpret_cast<void* (*)(void*)>(LockingByCallerHelper), &pid));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, LockingByCallerHelper, &pid));
   WaitUntilThreadSleep(pid);
   funlockfile(stdout);
 
