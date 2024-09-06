@@ -40,6 +40,30 @@
       ],
       "revId": "4c42ef79b74d02ea90e76277cb66dfe9c49d997e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "52507944_a22f35a9",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:23:35Z",
+      "side": 1,
+      "message": "Technically I think we could, but a min align less than the page size (4kb) normally wouldn\u0027t be able to load. For simplicity I limited it to these 4kb for Android ELFS.",
+      "parentUuid": "70b0063a_f8cdfb8d",
+      "range": {
+        "startLine": 186,
+        "startChar": 86,
+        "endLine": 186,
+        "endChar": 95
+      },
+      "revId": "4c42ef79b74d02ea90e76277cb66dfe9c49d997e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
