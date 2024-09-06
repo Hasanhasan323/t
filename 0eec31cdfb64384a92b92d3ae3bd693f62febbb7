@@ -52,6 +52,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8a65a16_cfb13e40",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:22:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "881b7762_dda42927",
+      "range": {
+        "startLine": 161,
+        "startChar": 24,
+        "endLine": 161,
+        "endChar": 39
+      },
+      "revId": "0eec31cdfb64384a92b92d3ae3bd693f62febbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "93d5145a_6c766c34",
@@ -93,6 +117,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1498865_f6f08681",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 706,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:22:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "93d5145a_6c766c34",
+      "range": {
+        "startLine": 706,
+        "startChar": 7,
+        "endLine": 706,
+        "endChar": 65
+      },
+      "revId": "0eec31cdfb64384a92b92d3ae3bd693f62febbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d53f7266_1c6b0eef",
@@ -130,6 +178,30 @@
           ]
         }
       ],
+      "revId": "0eec31cdfb64384a92b92d3ae3bd693f62febbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da97154d_409a3542",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 750,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:22:33Z",
+      "side": 1,
+      "message": "That is done in a later patch, I can add a comment there.",
+      "parentUuid": "d53f7266_1c6b0eef",
+      "range": {
+        "startLine": 749,
+        "startChar": 4,
+        "endLine": 750,
+        "endChar": 42
+      },
       "revId": "0eec31cdfb64384a92b92d3ae3bd693f62febbb7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
