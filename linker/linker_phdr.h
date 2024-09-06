@@ -39,6 +39,18 @@
 #include "linker_mapped_file_fragment.h"
 #include "linker_note_gnu_property.h"
 
+#define MAYBE_MAP_FLAG(x, from, to)  (((x) & (from)) ? (to) : 0)
+#define PFLAGS_TO_PROT(x)            (MAYBE_MAP_FLAG((x), PF_X, PROT_EXEC) | \
+                                      MAYBE_MAP_FLAG((x), PF_R, PROT_READ) | \
+                                      MAYBE_MAP_FLAG((x), PF_W, PROT_WRITE))
+/*
+ * NOTE: The compat(legacy) page size (4096) must be used when aligning
+ * the 4KiB segments for loading (reading). The larger 16KiB page size
+ * will lead to overwriting adjacent segments since the ELF's segment(s)
+ * are not 16KiB aligned.
+ */
+static constexpr size_t kCompatForPageSize = 0x1000;
+
 class ElfReader {
  public:
   ElfReader();
