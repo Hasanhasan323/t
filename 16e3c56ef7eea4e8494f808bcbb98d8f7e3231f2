@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a30b96b1_d34ed3d2",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1051,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-06T14:50:58Z",
+      "side": 1,
+      "message": "at a high level, since none of this stuff seems likely to be generally useful, i think it would be good to keep it all in its own file rather than adding it in with the normal case code...",
+      "revId": "16e3c56ef7eea4e8494f808bcbb98d8f7e3231f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
