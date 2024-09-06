@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5920f7be_2e52a063",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:18:24Z",
+      "side": 1,
+      "message": "Yes it was only for following the exisitng style. Folded into caller.",
+      "parentUuid": "6d845a5d_a1e5bfac",
+      "range": {
+        "startLine": 1494,
+        "startChar": 0,
+        "endLine": 1501,
+        "endChar": 1
+      },
+      "revId": "4589d47b265dede9e82272c873c3a01f66bd7c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7f89c022_894ba080",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-09-04T22:36:41Z",
       "side": 1,
       "message": "mark it as read-only first, then verify the executable part is not changed, then mark it as read + exec?",
+      "range": {
+        "startLine": 1514,
+        "startChar": 66,
+        "endLine": 1514,
+        "endChar": 87
+      },
+      "revId": "4589d47b265dede9e82272c873c3a01f66bd7c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "800497f3_7b21d5a4",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1514,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:18:24Z",
+      "side": 1,
+      "message": "Presumably if the attacker could modify the loaded segments at this point then they would be able to modify the RELRO segment (which we cannot make RO at this time -- only after relocation). So we are not sure this verification adds much protection.\n\nFrom the discussion in go/16kb-app-compat\n\nThere is already precedence for this where the loader is switching `.text` between executable and writable permissions (`process_relocation_impl`); without such verification.",
+      "parentUuid": "7f89c022_894ba080",
       "range": {
         "startLine": 1514,
         "startChar": 66,
