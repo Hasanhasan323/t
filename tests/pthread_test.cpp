@@ -981,8 +981,7 @@ static void test_pthread_rwlock_reader_wakeup_writer(std::function<int (pthread_
   wakeup_arg.lock_function = lock_function;
 
   pthread_t thread;
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-    reinterpret_cast<void* (*)(void*)>(pthread_rwlock_wakeup_helper), &wakeup_arg));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, pthread_rwlock_wakeup_helper, &wakeup_arg));
   WaitUntilThreadSleep(wakeup_arg.tid);
   ASSERT_EQ(RwlockWakeupHelperArg::LOCK_WAITING, wakeup_arg.progress);
 
@@ -1048,8 +1047,7 @@ static void test_pthread_rwlock_writer_wakeup_reader(std::function<int (pthread_
   wakeup_arg.lock_function = lock_function;
 
   pthread_t thread;
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-    reinterpret_cast<void* (*)(void*)>(pthread_rwlock_wakeup_helper), &wakeup_arg));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, pthread_rwlock_wakeup_helper, &wakeup_arg));
   WaitUntilThreadSleep(wakeup_arg.tid);
   ASSERT_EQ(RwlockWakeupHelperArg::LOCK_WAITING, wakeup_arg.progress);
 
@@ -1141,8 +1139,7 @@ static void pthread_rwlock_timedrdlock_timeout_helper(
   wakeup_arg.clock = clock;
 
   pthread_t thread;
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-      reinterpret_cast<void* (*)(void*)>(pthread_rwlock_wakeup_timeout_helper), &wakeup_arg));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, pthread_rwlock_wakeup_timeout_helper, &wakeup_arg));
   WaitUntilThreadSleep(wakeup_arg.tid);
   ASSERT_EQ(RwlockWakeupHelperArg::LOCK_WAITING, wakeup_arg.progress);
 
@@ -1209,8 +1206,7 @@ static void pthread_rwlock_timedwrlock_timeout_helper(
   wakeup_arg.clock = clock;
 
   pthread_t thread;
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-      reinterpret_cast<void* (*)(void*)>(pthread_rwlock_wakeup_timeout_helper), &wakeup_arg));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, pthread_rwlock_wakeup_timeout_helper, &wakeup_arg));
   WaitUntilThreadSleep(wakeup_arg.tid);
   ASSERT_EQ(RwlockWakeupHelperArg::LOCK_WAITING, wakeup_arg.progress);
 
@@ -1292,15 +1288,13 @@ class RwlockKindTestHelper {
   void CreateWriterThread(pthread_t& thread, std::atomic<pid_t>& tid) {
     tid = 0;
     ThreadArg* arg = new ThreadArg(this, tid);
-    ASSERT_EQ(0, pthread_create(&thread, nullptr,
-                                reinterpret_cast<void* (*)(void*)>(WriterThreadFn), arg));
+    ASSERT_EQ(0, pthread_create(&thread, nullptr, WriterThreadFn, arg));
   }
 
   void CreateReaderThread(pthread_t& thread, std::atomic<pid_t>& tid) {
     tid = 0;
     ThreadArg* arg = new ThreadArg(this, tid);
-    ASSERT_EQ(0, pthread_create(&thread, nullptr,
-                                reinterpret_cast<void* (*)(void*)>(ReaderThreadFn), arg));
+    ASSERT_EQ(0, pthread_create(&thread, nullptr, ReaderThreadFn, arg));
   }
 
  private:
@@ -1578,8 +1572,7 @@ class pthread_CondWakeupTest : public ::testing::Test {
       std::function<int(pthread_cond_t* cond, pthread_mutex_t* mutex)> wait_function) {
     progress = INITIALIZED;
     this->wait_function = wait_function;
-    ASSERT_EQ(0, pthread_create(&thread, nullptr, reinterpret_cast<void* (*)(void*)>(WaitThreadFn),
-                                this));
+    ASSERT_EQ(0, pthread_create(&thread, nullptr, WaitThreadFn, this));
     while (progress != WAITING) {
       usleep(5000);
     }
@@ -1970,9 +1963,7 @@ static void pthread_attr_getstack_18908062_helper(void*) {
 // [stack_base, stack_base + stack_size). see b/18908062.
 TEST(pthread, pthread_attr_getstack_18908062) {
   pthread_t t;
-  ASSERT_EQ(0, pthread_create(&t, nullptr,
-            reinterpret_cast<void* (*)(void*)>(pthread_attr_getstack_18908062_helper),
-            nullptr));
+  ASSERT_EQ(0, pthread_create(&t, nullptr, pthread_attr_getstack_18908062_helper, nullptr));
   ASSERT_EQ(0, pthread_join(t, nullptr));
 }
 
@@ -2281,8 +2272,7 @@ class MutexWakeupHelper {
     tid = 0;
 
     pthread_t thread;
-    ASSERT_EQ(0, pthread_create(&thread, nullptr,
-      reinterpret_cast<void* (*)(void*)>(MutexWakeupHelper::thread_fn), this));
+    ASSERT_EQ(0, pthread_create(&thread, nullptr, MutexWakeupHelper::thread_fn, this));
 
     WaitUntilThreadSleep(tid);
     ASSERT_EQ(LOCK_WAITING, progress);
@@ -2379,8 +2369,7 @@ public:
     child_tid = 0;
 
     pthread_t thread;
-    ASSERT_EQ(0, pthread_create(&thread, nullptr,
-              reinterpret_cast<void* (*)(void*)>(PIMutexWakeupHelper::thread_fn), this));
+    ASSERT_EQ(0, pthread_create(&thread, nullptr, PIMutexWakeupHelper::thread_fn, this));
 
     WaitUntilThreadSleep(child_tid);
     ASSERT_EQ(LOCK_CHILD_READY, progress);
@@ -2811,8 +2800,7 @@ TEST(pthread, pthread_barrier_smoke) {
   for (size_t i = 0; i < threads.size(); ++i) {
     args[i].id = i;
     args[i].data = &data;
-    ASSERT_EQ(0, pthread_create(&threads[i], nullptr,
-                                reinterpret_cast<void* (*)(void*)>(BarrierTestHelper), &args[i]));
+    ASSERT_EQ(0, pthread_create(&threads[i], nullptr, BarrierTestHelper, &args[i]));
   }
   for (size_t i = 0; i < threads.size(); ++i) {
     ASSERT_EQ(0, pthread_join(threads[i], nullptr));
@@ -2838,8 +2826,7 @@ TEST(pthread, pthread_barrier_destroy) {
   BarrierDestroyTestArg arg;
   arg.tid = 0;
   arg.barrier = &barrier;
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-                              reinterpret_cast<void* (*)(void*)>(BarrierDestroyTestHelper), &arg));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, BarrierDestroyTestHelper, &arg));
   WaitUntilThreadSleep(arg.tid);
   ASSERT_EQ(EBUSY, pthread_barrier_destroy(&barrier));
   ASSERT_EQ(PTHREAD_BARRIER_SERIAL_THREAD, pthread_barrier_wait(&barrier));
@@ -2884,9 +2871,7 @@ TEST(pthread, pthread_barrier_check_ordering) {
     args[i].array = array;
     args[i].array_length = THREAD_COUNT;
     args[i].id = i;
-    ASSERT_EQ(0, pthread_create(&threads[i], nullptr,
-                                reinterpret_cast<void* (*)(void*)>(BarrierOrderingTestHelper),
-                                &args[i]));
+    ASSERT_EQ(0, pthread_create(&threads[i], nullptr, BarrierOrderingTestHelper, &args[i]));
   }
   for (size_t i = 0; i < THREAD_COUNT; ++i) {
     ASSERT_EQ(0, pthread_join(threads[i], nullptr));
