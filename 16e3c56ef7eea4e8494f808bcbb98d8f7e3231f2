@@ -34,6 +34,24 @@
       "parentUuid": "a30b96b1_d34ed3d2",
       "revId": "16e3c56ef7eea4e8494f808bcbb98d8f7e3231f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "26aa2e3c_31ff75e7",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1051,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T21:58:42Z",
+      "side": 1,
+      "message": "Done in aosp/3254646",
+      "parentUuid": "dec63a8e_4bf6cec3",
+      "revId": "16e3c56ef7eea4e8494f808bcbb98d8f7e3231f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
