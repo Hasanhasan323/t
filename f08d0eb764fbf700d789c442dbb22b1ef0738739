@@ -33,6 +33,24 @@
       "message": "Yeah, it seems like an improvement.",
       "revId": "f08d0eb764fbf700d789c442dbb22b1ef0738739",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c8d7f8b_948fffa0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-06T21:28:24Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "3df571a0_c77fcd59",
+      "revId": "f08d0eb764fbf700d789c442dbb22b1ef0738739",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
