@@ -79,7 +79,7 @@ struct PtyReader_28979140_Arg {
   std::atomic<bool> matched;
 };
 
-static void PtyReader_28979140(PtyReader_28979140_Arg* arg) {
+static void* PtyReader_28979140(PtyReader_28979140_Arg* arg) {
   arg->finished = false;
   cpu_set_t cpus;
   ASSERT_EQ(0, sched_getaffinity(0, sizeof(cpu_set_t), &cpus));
@@ -101,6 +101,7 @@ static void PtyReader_28979140(PtyReader_28979140_Arg* arg) {
   }
   close(arg->fd);
   arg->finished = true;
+  return nullptr;
 }
 
 TEST(pty, bug_28979140) {
@@ -139,9 +140,7 @@ TEST(pty, bug_28979140) {
   arg.fd = tty;
   arg.data_count = TEST_DATA_COUNT;
   arg.matched = true;
-  ASSERT_EQ(0, pthread_create(&thread, nullptr,
-                              reinterpret_cast<void*(*)(void*)>(PtyReader_28979140),
-                              &arg));
+  ASSERT_EQ(0, pthread_create(&thread, nullptr, PtyReader_28979140, &arg));
 
   CPU_ZERO(&cpus);
   CPU_SET(arg.main_cpu_id, &cpus);
