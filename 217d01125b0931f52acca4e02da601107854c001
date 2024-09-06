@@ -42,6 +42,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc6c17ed_295020a2",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1041,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:20:55Z",
+      "side": 1,
+      "message": "Made more generic",
+      "parentUuid": "2d45e064_c1268e00",
+      "range": {
+        "startLine": 1041,
+        "startChar": 28,
+        "endLine": 1041,
+        "endChar": 34
+      },
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6df046e1_5a8cfd1a",
@@ -55,6 +79,30 @@
       "writtenOn": "2024-09-04T22:48:24Z",
       "side": 1,
       "message": "why is PT_LOAD needed here?",
+      "range": {
+        "startLine": 1042,
+        "startChar": 18,
+        "endLine": 1042,
+        "endChar": 41
+      },
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27c7cbaa_67188cfb",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1042,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:20:55Z",
+      "side": 1,
+      "message": "Removed",
+      "parentUuid": "6df046e1_5a8cfd1a",
       "range": {
         "startLine": 1042,
         "startChar": 18,
@@ -106,6 +154,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d1d1870_5fd58493",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1064,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:20:55Z",
+      "side": 1,
+      "message": "The error is logged later. See `CompatRxRwBoundary()`",
+      "parentUuid": "cfbe928b_a3d5f2dd",
+      "range": {
+        "startLine": 1064,
+        "startChar": 21,
+        "endLine": 1064,
+        "endChar": 54
+      },
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a7976d10_eed4fe03",
@@ -143,6 +215,30 @@
           ]
         }
       ],
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd50a5c9_c4979732",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1117,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:20:55Z",
+      "side": 1,
+      "message": "It also handles zero relro segment (nullptr).",
+      "parentUuid": "a7976d10_eed4fe03",
+      "range": {
+        "startLine": 1117,
+        "startChar": 44,
+        "endLine": 1117,
+        "endChar": 58
+      },
       "revId": "217d01125b0931f52acca4e02da601107854c001",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -188,6 +284,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0fd439d_4a7ee890",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1134,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:20:55Z",
+      "side": 1,
+      "message": "Updated it to check RW. \n\nThe violation for writable \u0026\u0026 executable is checked later on. See LoadSegments()",
+      "parentUuid": "2fe3413f_602963a2",
+      "range": {
+        "startLine": 1134,
+        "startChar": 15,
+        "endLine": 1134,
+        "endChar": 25
+      },
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb63889c_3affbd73",
@@ -201,6 +321,30 @@
       "writtenOn": "2024-09-04T22:48:24Z",
       "side": 1,
       "message": "can this overflow?",
+      "range": {
+        "startLine": 1154,
+        "startChar": 29,
+        "endLine": 1154,
+        "endChar": 71
+      },
+      "revId": "217d01125b0931f52acca4e02da601107854c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c3cfee5_b4465669",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1154,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:20:55Z",
+      "side": 1,
+      "message": "Added overflow check",
+      "parentUuid": "fb63889c_3affbd73",
       "range": {
         "startLine": 1154,
         "startChar": 29,
