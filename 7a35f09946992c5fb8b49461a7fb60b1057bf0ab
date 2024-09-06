@@ -22,6 +22,30 @@
       },
       "revId": "7a35f09946992c5fb8b49461a7fb60b1057bf0ab",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28b786f9_febf6b3b",
+        "filename": "libc/bionic/pthread_mutex.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 1494236
+      },
+      "writtenOn": "2024-09-06T18:28:12Z",
+      "side": 1,
+      "message": "I was assuming that a negative tid in the futex owner field means we have other problems -- \n\nBut point taken, sorry for all the complicatedness.",
+      "parentUuid": "52ee7a93_e8c010e8",
+      "range": {
+        "startLine": 185,
+        "startChar": 23,
+        "endLine": 185,
+        "endChar": 25
+      },
+      "revId": "7a35f09946992c5fb8b49461a7fb60b1057bf0ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
