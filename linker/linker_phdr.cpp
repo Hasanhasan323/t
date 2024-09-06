@@ -903,6 +903,8 @@ bool ElfReader::MapSegment(size_t seg_idx, size_t len) {
 
   int prot = PFLAGS_TO_PROT(phdr->p_flags);
 
+  CHECK(should_use_16kib_app_compat_ == false);
+
   void* seg_addr = mmap64(start, len, prot, MAP_FIXED | MAP_PRIVATE, fd_, offset);
 
   if (seg_addr == MAP_FAILED) {
@@ -914,6 +916,40 @@ bool ElfReader::MapSegment(size_t seg_idx, size_t len) {
   if ((phdr->p_flags & PF_X) && phdr->p_align == kPmdSize &&
       get_transparent_hugepages_supported()) {
     madvise(seg_addr, len, MADV_HUGEPAGE);
+  }
+
+  return true;
+}
+
+bool ElfReader::CompatMapSegment(size_t seg_idx, size_t len) {
+  const ElfW(Phdr)* phdr = &phdr_table_[seg_idx];
+
+  // NOTE: The compat(legacy) page size (4096) must be used when aligning
+  // the 4KiB segments for loading (reading). The larger 16KiB page size
+  // will lead to overwriting adjacent segments since the ELF's segment(s)
+  // are not 16KiB aligned.
+
+  void* start = reinterpret_cast<void*>(align_down(phdr->p_vaddr + load_bias_, kCompatPageSize));
+
+  // The ELF could be being loaded directly from a zipped APK,
+  // the zip offset must be added to find the segment offset.
+  const ElfW(Addr) offset = file_offset_ + align_down(phdr->p_offset, kCompatPageSize);
+
+  int prot = PFLAGS_TO_PROT(phdr->p_flags);
+
+  CHECK(should_use_16kib_app_compat_ == true);
+
+  // Since the 4KiB max-page-size ELF is not properly aligned, loading it by
+  // directly mmapping the ELF file is not feasible.
+  // Instead, read the ELF contents into the anonymous RW mapping.
+  if (lseek(fd_, offset, SEEK_SET) == -1) {
+    DL_ERR("Compat loading: \"%s\" failed to lseek LOAD segment %zu: %m", name_.c_str(), seg_idx);
+    return false;
+  }
+
+  if (read(fd_, start, len) == -1) {
+    DL_ERR("Compat loading: \"%s\" failed to read LOAD segment %zu: %m", name_.c_str(), seg_idx);
+    return false;
   }
 
   return true;
@@ -1251,8 +1287,14 @@ bool ElfReader::LoadSegments() {
       }
 
       // Pass the file_length, since it may have been extended by _extend_load_segment_vma().
-      if (!MapSegment(i, file_length)) {
-        return false;
+      if (should_use_16kib_app_compat_) {
+        if (!CompatMapSegment(i, file_length)) {
+          return false;
+        }
+      } else {
+        if (!MapSegment(i, file_length)) {
+          return false;
+        }
       }
     }
 
