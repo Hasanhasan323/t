@@ -40,6 +40,30 @@
       ],
       "revId": "0d163074f45e569762dceae2115a884a4788ca50",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8882b830_daab6a3d",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1168,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:18:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "93ceac9c_f0c82325",
+      "range": {
+        "startLine": 1168,
+        "startChar": 32,
+        "endLine": 1168,
+        "endChar": 49
+      },
+      "revId": "0d163074f45e569762dceae2115a884a4788ca50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
