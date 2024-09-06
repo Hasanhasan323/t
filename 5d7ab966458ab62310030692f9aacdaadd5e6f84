@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8d972057_aa7b1e2b",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1075,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:23:01Z",
+      "side": 1,
+      "message": "I guess it can if the ELF is malformed. This is code I copied from LoadSegments. If needed I\u0027ll add that check in a separate patch.",
+      "parentUuid": "977f920d_ca64bba0",
+      "range": {
+        "startLine": 1075,
+        "startChar": 8,
+        "endLine": 1075,
+        "endChar": 35
+      },
+      "revId": "5d7ab966458ab62310030692f9aacdaadd5e6f84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "770ecef7_8343def1",
@@ -61,6 +85,30 @@
           ]
         }
       ],
+      "revId": "5d7ab966458ab62310030692f9aacdaadd5e6f84",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebaa3951_601c8e95",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1092,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-06T18:23:01Z",
+      "side": 1,
+      "message": "Refactored the code so that we can reuse a singe LoadSegments instead of deplicating some logic.",
+      "parentUuid": "770ecef7_8343def1",
+      "range": {
+        "startLine": 1088,
+        "startChar": 0,
+        "endLine": 1092,
+        "endChar": 9
+      },
       "revId": "5d7ab966458ab62310030692f9aacdaadd5e6f84",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
