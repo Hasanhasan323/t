@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9d1ceda_f9266561",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 981,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-07T00:52:33Z",
+      "side": 1,
+      "message": "These names are no longer accurate here. Elliott/Ryan probably have a better idea, but what about \u0027seg_elf_aligned_start\u0027? since it\u0027s the start of the section according to ELF alignment?",
+      "range": {
+        "startLine": 981,
+        "startChar": 19,
+        "endLine": 981,
+        "endChar": 29
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "cb036c3d_dd8900b3",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 981,
+                "startChar": 0,
+                "endLine": 983,
+                "endChar": 0
+              },
+              "replacement": "    ElfW(Addr) seg_elf_aligned_start \u003d align_down(seg_start, seg_align);\n    ElfW(Addr) seg_elf_aligned_end \u003d align_up(seg_end, seg_align);\n"
+            },
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 990,
+                "startChar": 0,
+                "endLine": 992,
+                "endChar": 0
+              },
+              "replacement": "    ElfW(Addr) file_elf_aligned_start \u003d align_down(file_start, seg_align);\n    ElfW(Addr) file_length \u003d file_end - file_elf_aligned_start;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "ea48b812cd595c03d005b08c1b4c833318dd18f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
