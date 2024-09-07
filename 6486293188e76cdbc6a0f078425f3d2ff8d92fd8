@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58688091_383564b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1081223
+      },
+      "writtenOn": "2024-09-07T08:36:09Z",
+      "side": 1,
+      "message": "fyi this change got mistakenly removed after merging 24Q3 (https://android-review.googlesource.com/c/platform/bionic/+/3257974)",
+      "revId": "6486293188e76cdbc6a0f078425f3d2ff8d92fd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
