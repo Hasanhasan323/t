@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17add892_8fc5fb45",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-07T00:57:56Z",
+      "side": 1,
+      "message": "use \u0027kForCompatPageSize\u0027 or \u0027kCompatPageSize\u0027 - I might have suggested the wrong word order before",
+      "range": {
+        "startLine": 167,
+        "startChar": 25,
+        "endLine": 167,
+        "endChar": 34
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "217ccb0d_1bd5d388",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 167,
+                "startChar": 0,
+                "endLine": 168,
+                "endChar": 0
+              },
+              "replacement": "static constexpr size_t kForCompatPageSize \u003d 0x1000;\n"
+            },
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 972,
+                "startChar": 0,
+                "endLine": 973,
+                "endChar": 0
+              },
+              "replacement": "  size_t seg_align \u003d should_use_16kib_app_compat_ ? kForCompatPageSize : kPageSize;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "2c92c40b673af85b2a1b67a05c5b571bbfe355db",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
