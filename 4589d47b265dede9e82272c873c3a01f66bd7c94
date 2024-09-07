@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1dceb38_e2735c80",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1501,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-07T01:03:43Z",
+      "side": 1,
+      "message": "I assume there must be a reason though? I do think following the same convention makes sense, but I\u0027m curious why.",
+      "parentUuid": "5920f7be_2e52a063",
+      "range": {
+        "startLine": 1494,
+        "startChar": 0,
+        "endLine": 1501,
+        "endChar": 1
+      },
+      "revId": "4589d47b265dede9e82272c873c3a01f66bd7c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7f89c022_894ba080",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "Presumably if the attacker could modify the loaded segments at this point then they would be able to modify the RELRO segment (which we cannot make RO at this time -- only after relocation). So we are not sure this verification adds much protection.\n\nFrom the discussion in go/16kb-app-compat\n\nThere is already precedence for this where the loader is switching `.text` between executable and writable permissions (`process_relocation_impl`); without such verification.",
       "parentUuid": "7f89c022_894ba080",
+      "range": {
+        "startLine": 1514,
+        "startChar": 66,
+        "endLine": 1514,
+        "endChar": 87
+      },
+      "revId": "4589d47b265dede9e82272c873c3a01f66bd7c94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1677e8fc_468bc03a",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1514,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-07T01:03:43Z",
+      "side": 1,
+      "message": "Ack, but I\u0027m suggesting for sanity reasons, not for security reasons.",
+      "parentUuid": "800497f3_7b21d5a4",
       "range": {
         "startLine": 1514,
         "startChar": 66,
