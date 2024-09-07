@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f0b52c0_7f533703",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1034,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-07T00:50:46Z",
+      "side": 1,
+      "message": "I get it\u0027s for consistent style, but what about this?\n\n```\nreturn MapBssSection(...);\n```",
+      "range": {
+        "startLine": 1030,
+        "startChar": 4,
+        "endLine": 1034,
+        "endChar": 14
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "859988bf_1274f876",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 1030,
+                "startChar": 0,
+                "endLine": 1033,
+                "endChar": 0
+              },
+              "replacement": "    if (!MapBssSection(phdr, seg_page_end, seg_file_end)) return false;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "138a9555f31d4a67eee17830979765b6d3d5673e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
