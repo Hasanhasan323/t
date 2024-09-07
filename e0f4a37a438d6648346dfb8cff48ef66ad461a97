@@ -1,0 +1,45 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "796fda38_4a263f2c",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-09-07T00:49:46Z",
+      "side": 1,
+      "message": "nit: is CHECK_LE available here? for slightly better log?",
+      "range": {
+        "startLine": 906,
+        "startChar": 0,
+        "endLine": 906,
+        "endChar": 30
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "25138845_4b185736",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 906,
+                "startChar": 0,
+                "endLine": 907,
+                "endChar": 0
+              },
+              "replacement": "  CHECK_LE(pad_start, pad_end);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "e0f4a37a438d6648346dfb8cff48ef66ad461a97",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
