@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "442d1cc4_c4eab989",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3618844
+      },
+      "writtenOn": "2024-09-07T07:25:16Z",
+      "side": 1,
+      "message": "Armindo Pedro Chibomane",
+      "revId": "ea06b0dec2b2c41ca5aa32dd4e9185dd8769cf18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
