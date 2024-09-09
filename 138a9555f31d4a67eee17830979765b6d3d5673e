@@ -40,6 +40,30 @@
       ],
       "revId": "138a9555f31d4a67eee17830979765b6d3d5673e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bd666b5_19f11256",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1034,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-09T13:15:40Z",
+      "side": 1,
+      "message": "yeah, given that MapBssSection() does its own error logging, \"same line or braces\" applies, and either style would be fine here.",
+      "parentUuid": "6f0b52c0_7f533703",
+      "range": {
+        "startLine": 1030,
+        "startChar": 4,
+        "endLine": 1034,
+        "endChar": 14
+      },
+      "revId": "138a9555f31d4a67eee17830979765b6d3d5673e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
