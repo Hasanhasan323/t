@@ -50,6 +50,30 @@
       ],
       "revId": "ea48b812cd595c03d005b08c1b4c833318dd18f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d033f240_629edef0",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 981,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-09T18:15:38Z",
+      "side": 1,
+      "message": "I still think of it as \"page\" alignment, since we\u0027re really trying to find the alignment that will work with mmap. In the compat case, we are pretending that the system page size is 4kb, otherwise the elf will not be layed-out correctly in the VA space.\n\nLet me know if we still need a better name.",
+      "parentUuid": "f9d1ceda_f9266561",
+      "range": {
+        "startLine": 981,
+        "startChar": 19,
+        "endLine": 981,
+        "endChar": 29
+      },
+      "revId": "ea48b812cd595c03d005b08c1b4c833318dd18f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
