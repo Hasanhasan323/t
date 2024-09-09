@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e630178_958c68f5",
+        "filename": "tests/pthread_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 961,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-09T12:06:59Z",
+      "side": 1,
+      "message": "the `no matching function for call to \u0027pthread_create\u0027` errors you\u0027re seeing is because the cast was there to work around the fact that pthread_create() wants a function that returns `void*`, but this function returns `void`. so if you want to get rid of the cast, you\u0027ll also have to change this (and `return nullptr;` from this function so that this function still compiles :-) ).",
+      "revId": "360f813ef8c5601f2af535d959117323b3b5eb3c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
