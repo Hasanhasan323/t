@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5b5cec1_9673a9ef",
+        "filename": "libc/include/pthread.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-10T22:27:56Z",
+      "side": 1,
+      "message": "you\u0027re right that the _argument_ to this function pointer can be null (as demonstrated by the fact that the final argument to this function -- which we forgot to name! -- is marked nullable, as is the equivalent in thrd_create()), and the _return value_ can be null (as you\u0027ve seen in your recent cl returning null from several of these functions), but the function pointer itself can\u0027t be null ... we\u0027re going to unconditionally jump to it!\n\nshouldn\u0027t this be\n```\nint pthread_create(pthread_t* _Nonnull __pthread_ptr, pthread_attr_t const* _Nullable __attr, void* _Nullable (* _Nonnull __start_routine)(void* _Nullable), void* _Nullable __arg);\n```\n?",
+      "range": {
+        "startLine": 145,
+        "startChar": 113,
+        "endLine": 145,
+        "endChar": 122
+      },
+      "revId": "8ec7ec1750d1c4aab90be8ee3d455d7fa0669a9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
