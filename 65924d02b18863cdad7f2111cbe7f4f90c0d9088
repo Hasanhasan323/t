@@ -22,6 +22,30 @@
       },
       "revId": "65924d02b18863cdad7f2111cbe7f4f90c0d9088",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82152383_42d9af7b",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 899,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-10T20:53:43Z",
+      "side": 1,
+      "message": "The test added in linker-unit-tests checks the bss variables were zero.",
+      "parentUuid": "8df30422_a94fe1ce",
+      "range": {
+        "startLine": 899,
+        "startChar": 0,
+        "endLine": 899,
+        "endChar": 79
+      },
+      "revId": "65924d02b18863cdad7f2111cbe7f4f90c0d9088",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
