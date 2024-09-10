@@ -16,6 +16,24 @@
       "message": "fyi this change got mistakenly removed after merging 24Q3 (https://android-review.googlesource.com/c/platform/bionic/+/3257974)",
       "revId": "6486293188e76cdbc6a0f078425f3d2ff8d92fd8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9635a6ad_b57b5d11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087625
+      },
+      "writtenOn": "2024-09-10T17:55:44Z",
+      "side": 1,
+      "message": "Thanks for noticing this. We are re-applying this change in https://android-review.git.corp.google.com/c/platform/bionic/+/3261399.",
+      "parentUuid": "58688091_383564b7",
+      "revId": "6486293188e76cdbc6a0f078425f3d2ff8d92fd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
