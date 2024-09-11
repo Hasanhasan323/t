@@ -22,6 +22,30 @@
       },
       "revId": "bf316d1b63e1ebf04635daec7d8f318a8ede6278",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b39cf268_a9330097",
+        "filename": "linker/linker_auxv.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-11T16:29:07Z",
+      "side": 1,
+      "message": "no, it\u0027s a \"this one isn\u0027t like the others\" problem ... this is basically \"AT_MAX\". (which feels like something that would only be useful inside the kernel?)",
+      "parentUuid": "e031e4cd_6efdf6c0",
+      "range": {
+        "startLine": 97,
+        "startChar": 0,
+        "endLine": 97,
+        "endChar": 57
+      },
+      "revId": "bf316d1b63e1ebf04635daec7d8f318a8ede6278",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
