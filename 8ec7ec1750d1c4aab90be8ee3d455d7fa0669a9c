@@ -22,6 +22,30 @@
       },
       "revId": "8ec7ec1750d1c4aab90be8ee3d455d7fa0669a9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "931902f6_b8001b86",
+        "filename": "libc/include/pthread.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 1890456
+      },
+      "writtenOn": "2024-09-11T01:15:34Z",
+      "side": 1,
+      "message": "Yes, we should keep the function pointer itself `Nonnull`!",
+      "parentUuid": "d5b5cec1_9673a9ef",
+      "range": {
+        "startLine": 145,
+        "startChar": 113,
+        "endLine": 145,
+        "endChar": 122
+      },
+      "revId": "8ec7ec1750d1c4aab90be8ee3d455d7fa0669a9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
