@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a36c093a_533234ce",
+        "filename": "libc/arch-x86/dynamic_function_dispatch.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 170,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-12T13:43:29Z",
+      "side": 0,
+      "message": "oh, this diff is from another \"consolidate atom\" CL in my tree. will clean up depending on your pref on my other comment",
+      "range": {
+        "startLine": 168,
+        "startChar": 0,
+        "endLine": 170,
+        "endChar": 0
+      },
+      "revId": "8949959a8368b609eb79c4bea1f50b5f15963d94",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
