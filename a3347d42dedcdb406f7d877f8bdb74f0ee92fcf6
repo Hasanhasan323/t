@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e72de93_374011fc",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-12T18:06:00Z",
+      "side": 1,
+      "message": "Fix date",
+      "revId": "a3347d42dedcdb406f7d877f8bdb74f0ee92fcf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35a144ed_903aabe7",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-12T18:06:00Z",
+      "side": 1,
+      "message": "not sure if we need utils.h. Check what this exports.",
+      "revId": "a3347d42dedcdb406f7d877f8bdb74f0ee92fcf6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
