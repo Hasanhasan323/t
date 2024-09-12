@@ -22,6 +22,30 @@
       },
       "revId": "3451c75ab79660bb57710c3a27ed940231ded242",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5922ad6_464618ba",
+        "filename": "libc/arch-x86/string/ssse3-wcscat-atom.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-12T13:48:06Z",
+      "side": 1,
+      "message": "eh, even if we do do that, better done in a separate change. (and since i don\u0027t expect anyone to really _use_ x86 ever again, i don\u0027t really care about any of this --- i mostly just didn\u0027t want anyone wasting their time thinking we should have assembler wcscat for arm64/riscv64/x86-64 :-) )",
+      "parentUuid": "3124143c_386b0021",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 2
+      },
+      "revId": "3451c75ab79660bb57710c3a27ed940231ded242",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
