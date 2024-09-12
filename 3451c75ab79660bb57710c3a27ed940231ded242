@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3124143c_386b0021",
+        "filename": "libc/arch-x86/string/ssse3-wcscat-atom.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-12T13:41:02Z",
+      "side": 1,
+      "message": "(given b/366003821#comment2, i\u0027m also happy to point these at a bsd impl while i\u0027m here. just LMK your preference)",
+      "range": {
+        "startLine": 1,
+        "startChar": 0,
+        "endLine": 1,
+        "endChar": 2
+      },
+      "revId": "3451c75ab79660bb57710c3a27ed940231ded242",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
