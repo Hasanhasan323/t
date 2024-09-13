@@ -44,6 +44,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e3c1a233_c3690516",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-13T23:07:02Z",
+      "side": 1,
+      "message": "I went to sleep last night, laying in bed, suddenly remembering I didn\u0027t use any constrefs in this CL before I sent it. True Story.\n\nAnyways, I get a type error when I use `std::string_view`, because it\u0027s not a valid type for `std::basic_stringstream`. Feel free to poke me in the right direction here.",
+      "parentUuid": "3660f374_3199eb6e",
+      "range": {
+        "startLine": 24,
+        "startChar": 72,
+        "endLine": 24,
+        "endChar": 83
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "15d05c4c_987c528b",
         "filename": "tests/cpu_target_features_test.cpp",
         "patchSetId": 5
@@ -55,6 +79,30 @@
       "writtenOn": "2024-09-13T15:58:53Z",
       "side": 1,
       "message": "nit: if we\u0027re going to have the inner `{}` anyway, why not move `buf` above the `count` loop?",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 0
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7927be8_9bcb36c7",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-13T23:07:02Z",
+      "side": 1,
+      "message": "I was, at one point, thinking of setting up a quick RAII for the pipe so on scope exit it closes. But I realised that was overkill for a test. The inner `{}` were there because of that. I just removed the `{}`, and reordered the variables so they\u0027re nearer to their users.",
+      "parentUuid": "15d05c4c_987c528b",
       "range": {
         "startLine": 47,
         "startChar": 0,
@@ -88,6 +136,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c66ce78_57189a5c",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-13T23:07:02Z",
+      "side": 1,
+      "message": "Done. Wasn\u0027t quite sure what you meant by \"calling code\" here, but I implemented it anyways.",
+      "parentUuid": "9c8ae138_7fee5ddb",
+      "range": {
+        "startLine": 52,
+        "startChar": 0,
+        "endLine": 52,
+        "endChar": 16
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c67e5ca5_3c3b6bab",
@@ -101,6 +173,30 @@
       "writtenOn": "2024-09-13T15:58:53Z",
       "side": 1,
       "message": "is it worth checking `ferror` here?",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 17
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "012bc2f2_7ae09150",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-13T23:07:02Z",
+      "side": 1,
+      "message": "Do mean the errno AND ferror here? I\u0027ll just do both.",
+      "parentUuid": "c67e5ca5_3c3b6bab",
       "range": {
         "startLine": 61,
         "startChar": 0,
@@ -152,6 +248,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "00ae7cf4_f6ea7ebc",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-13T23:07:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "042ed2d2_21b1d9cc",
+      "range": {
+        "startLine": 66,
+        "startChar": 27,
+        "endLine": 66,
+        "endChar": 30
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "26b099c1_809d54e9",
@@ -165,6 +285,30 @@
       "writtenOn": "2024-09-13T15:58:53Z",
       "side": 1,
       "message": "these all have ~identical bodies. would it be worth another helper?\n\n```\nvoid checkMacroEquals(std::span\u003cstd::pair\u003cconst char *, const char *\u003e\u003e key_values) {\n  auto parsed_result \u003d parseTargetFeatureOutput();\n  EXPECT_TRUE(parsed_result.has_value()) \u003c\u003c \"Could not parse CPU target features.\";\n  for (auto\u0026\u0026 [k, v] : *parsed_result) {\n    if (auto\u0026 actual_value \u003d actual_key_values[k]) {\n      EXPECT_STREQ(actual_value.c_str(), v) \u003c\u003c \"Value mismatch for \" \u003c\u003c k; \n    } else {\n      ADD_FAILURE() \u003c\u003c \"No mapping found for \" \u003c\u003c k;\n    }\n  }\n}\n```\n\nor are you thinking these bodies will diverge over time?",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 0
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbabcfbe_0c362ea2",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-13T23:07:02Z",
+      "side": 1,
+      "message": "Not... really.\n\nAlso I had no idea you could destructure unordered maps like that:\n\n```\nfor (auto\u0026\u0026 [k, v] : *parsed_result)\n```\nNeat.\n\nDone.",
+      "parentUuid": "26b099c1_809d54e9",
       "range": {
         "startLine": 74,
         "startChar": 0,
