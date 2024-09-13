@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c2c8e2b_2fb61121",
+        "filename": "libc/include/android/versioning.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-09-13T21:23:23Z",
+      "side": 1,
+      "message": "Well it\u0027s \"I don\u0027t want to write these giant walls of text twice, go look here\". I elaborated slightly.",
+      "parentUuid": "3324de90_09a0e8a9",
+      "range": {
+        "startLine": 19,
+        "startChar": 65,
+        "endLine": 20,
+        "endChar": 23
+      },
+      "revId": "a6054b701a4487b72806556452519ed2c9c61d28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "62104eca_9ac36233",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "68d167e5_2402eb58",
+        "filename": "libc/include/android/versioning.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-09-13T21:23:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62104eca_9ac36233",
+      "range": {
+        "startLine": 24,
+        "startChar": 16,
+        "endLine": 24,
+        "endChar": 24
+      },
+      "revId": "a6054b701a4487b72806556452519ed2c9c61d28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d794fc24_1f060e1c",
@@ -60,6 +108,24 @@
       "writtenOn": "2024-08-29T12:43:00Z",
       "side": 1,
       "message": "...alternatively, move the first comment to here? i think it would flow pretty well here?",
+      "revId": "a6054b701a4487b72806556452519ed2c9c61d28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be555302_9334b603",
+        "filename": "libc/include/android/versioning.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-09-13T21:23:23Z",
+      "side": 1,
+      "message": "The first comment was attached to __ANDROID_UNAVAILABLE_SYMBOLS_ARE_WEAK__, not __BUILTIN_AVAILABLE. Added the missing @macro.",
+      "parentUuid": "d794fc24_1f060e1c",
       "revId": "a6054b701a4487b72806556452519ed2c9c61d28",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
