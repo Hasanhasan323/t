@@ -1,0 +1,178 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3660f374_3199eb6e",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-13T15:58:53Z",
+      "side": 1,
+      "message": "nit: `std::string_view` please (or `const std::string \u0026`)",
+      "range": {
+        "startLine": 24,
+        "startChar": 72,
+        "endLine": 24,
+        "endChar": 83
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "62fa1e47_700b58f1",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tests/cpu_target_features_test.cpp",
+              "range": {
+                "startLine": 24,
+                "startChar": 0,
+                "endLine": 25,
+                "endChar": 0
+              },
+              "replacement": "std::unordered_map\u003cstd::string, std::optional\u003cstd::string\u003e\u003e splitString(const std::string \u0026in) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15d05c4c_987c528b",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-13T15:58:53Z",
+      "side": 1,
+      "message": "nit: if we\u0027re going to have the inner `{}` anyway, why not move `buf` above the `count` loop?",
+      "range": {
+        "startLine": 47,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 0
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c8ae138_7fee5ddb",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-13T15:58:53Z",
+      "side": 1,
+      "message": "nit: i don\u0027t know what prevaling style in Android is, but on critical failures like this, i\u0027d try to be more descriptive on what went wrong.\n\ne.g.,\n\n```\nif (!pipe) {\n  err(1, \"popening cpu-target-features\");\n}\n```\n\n(parse-or-die also means the calling code could be simplified somewhat)",
+      "range": {
+        "startLine": 52,
+        "startChar": 0,
+        "endLine": 52,
+        "endChar": 16
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c67e5ca5_3c3b6bab",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-13T15:58:53Z",
+      "side": 1,
+      "message": "is it worth checking `ferror` here?",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 17
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "042ed2d2_21b1d9cc",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-13T15:58:53Z",
+      "side": 1,
+      "message": "nit: `const\u0026`",
+      "range": {
+        "startLine": 66,
+        "startChar": 27,
+        "endLine": 66,
+        "endChar": 30
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "dc8e6b30_6f66ad33",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tests/cpu_target_features_test.cpp",
+              "range": {
+                "startLine": 66,
+                "startChar": 0,
+                "endLine": 67,
+                "endChar": 0
+              },
+              "replacement": "void displayTargetFeatures(const std::unordered_map\u003cstd::string, std::optional\u003cstd::string\u003e\u003e\u0026 defines) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26b099c1_809d54e9",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-13T15:58:53Z",
+      "side": 1,
+      "message": "these all have ~identical bodies. would it be worth another helper?\n\n```\nvoid checkMacroEquals(std::span\u003cstd::pair\u003cconst char *, const char *\u003e\u003e key_values) {\n  auto parsed_result \u003d parseTargetFeatureOutput();\n  EXPECT_TRUE(parsed_result.has_value()) \u003c\u003c \"Could not parse CPU target features.\";\n  for (auto\u0026\u0026 [k, v] : *parsed_result) {\n    if (auto\u0026 actual_value \u003d actual_key_values[k]) {\n      EXPECT_STREQ(actual_value.c_str(), v) \u003c\u003c \"Value mismatch for \" \u003c\u003c k; \n    } else {\n      ADD_FAILURE() \u003c\u003c \"No mapping found for \" \u003c\u003c k;\n    }\n  }\n}\n```\n\nor are you thinking these bodies will diverge over time?",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 0
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
