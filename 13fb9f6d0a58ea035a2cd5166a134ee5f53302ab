@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c94b516_6f471e85",
+        "filename": "libc/include/android/versioning.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-13T21:41:24Z",
+      "side": 1,
+      "message": "newer than",
+      "range": {
+        "startLine": 22,
+        "startChar": 33,
+        "endLine": 22,
+        "endChar": 39
+      },
+      "revId": "13fb9f6d0a58ea035a2cd5166a134ee5f53302ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
