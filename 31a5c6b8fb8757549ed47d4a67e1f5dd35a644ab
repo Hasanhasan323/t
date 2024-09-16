@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9b47502_d86647c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-16T22:39:04Z",
+      "side": 1,
+      "message": "lgtm with a few more nits addressed",
+      "revId": "31a5c6b8fb8757549ed47d4a67e1f5dd35a644ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43b1a8aa_333acf34",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-16T22:39:04Z",
+      "side": 1,
+      "message": "no need for the optional anymore",
+      "range": {
+        "startLine": 46,
+        "startChar": 0,
+        "endLine": 46,
+        "endChar": 74
+      },
+      "revId": "31a5c6b8fb8757549ed47d4a67e1f5dd35a644ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ecf7596_2b964782",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-16T22:39:04Z",
+      "side": 1,
+      "message": "world\u0027s smallest nit: i think this can be an array instead\n```suggestion\n  std::pair\u003cconst char*, const char*\u003e defines[] \u003d {{\"__AES__\", \"1\"}, {\"__CRC32__\", \"1\"}};\n```",
+      "range": {
+        "startLine": 96,
+        "startChar": 2,
+        "endLine": 96,
+        "endChar": 50
+      },
+      "revId": "31a5c6b8fb8757549ed47d4a67e1f5dd35a644ab",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

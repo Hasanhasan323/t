@@ -66,6 +66,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "537c0183_707afdf1",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-16T22:39:04Z",
+      "side": 1,
+      "message": "Good point\n\nApparently there\u0027s https://en.cppreference.com/w/cpp/ranges/lazy_split_view, but I\u0027m also fine if we want to keep what\u0027s here. `const string \u0026` is just as non-copying as `string_view` :)",
+      "parentUuid": "e3c1a233_c3690516",
+      "range": {
+        "startLine": 24,
+        "startChar": 72,
+        "endLine": 24,
+        "endChar": 83
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "15d05c4c_987c528b",
@@ -197,6 +221,30 @@
       "side": 1,
       "message": "Do mean the errno AND ferror here? I\u0027ll just do both.",
       "parentUuid": "c67e5ca5_3c3b6bab",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 17
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "daedb6f7_2902cd69",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-16T22:39:04Z",
+      "side": 1,
+      "message": "Eh, I forgot `pclose` has its own suite of things to check. WDYT of\n\n```\nif (int status \u003d pclose(pipe); status \u003d\u003d -1) {\n  err(1, \"failed to close cpu-target-features process pipe\");\n} else if (status !\u003d 0) {\n  errx(1, \"child exited with code %d\", status);\n}\n```\n\n(\u0026 discarding the `errno` check)?\n\nDefinitely a decent amount of code to check things that will almost definitely not happen, but writing it now probably beats debugging a distantly obscure message in N ${time_unit}s.",
+      "parentUuid": "012bc2f2_7ae09150",
       "range": {
         "startLine": 61,
         "startChar": 0,
