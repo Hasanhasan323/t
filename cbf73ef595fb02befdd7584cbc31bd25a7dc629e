@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b29a3407_d834c021",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-17T19:02:40Z",
+      "side": 1,
+      "message": "why is the dynamic version fine? should/can we just be more like that?",
+      "revId": "cbf73ef595fb02befdd7584cbc31bd25a7dc629e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0dc16d51_310e1868",
+        "filename": "libc/private/KernelArgumentBlock.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-17T19:02:40Z",
+      "side": 1,
+      "message": "if we\u0027re going to have to make this change anyway, should we then just move the KernelArgumentBlock up from `__real_libc_init` to `__libc_init`?",
+      "revId": "cbf73ef595fb02befdd7584cbc31bd25a7dc629e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
