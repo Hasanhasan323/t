@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "275dfe54_46ce653d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-09-17T19:19:09Z",
+      "side": 1,
+      "message": "It\u0027s a completely different code path with different ordering.",
+      "parentUuid": "b29a3407_d834c021",
+      "revId": "cbf73ef595fb02befdd7584cbc31bd25a7dc629e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0dc16d51_310e1868",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-09-17T19:02:40Z",
       "side": 1,
       "message": "if we\u0027re going to have to make this change anyway, should we then just move the KernelArgumentBlock up from `__real_libc_init` to `__libc_init`?",
+      "revId": "cbf73ef595fb02befdd7584cbc31bd25a7dc629e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1be3e55_d80f5571",
+        "filename": "libc/private/KernelArgumentBlock.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-09-17T19:19:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0dc16d51_310e1868",
       "revId": "cbf73ef595fb02befdd7584cbc31bd25a7dc629e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
