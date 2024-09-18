@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c3128c6_93c88b0c",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1189,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-18T20:31:14Z",
+      "side": 0,
+      "message": "note these won\u0027t _precisely_ line up with file deletions, since some of the still-kept .S files sneakily `#include` some of the ones removed from this bp file. :/",
+      "range": {
+        "startLine": 1189,
+        "startChar": 0,
+        "endLine": 1189,
+        "endChar": 53
+      },
+      "revId": "3f39551a905a79f974942796af15e1d31fa6b4a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
