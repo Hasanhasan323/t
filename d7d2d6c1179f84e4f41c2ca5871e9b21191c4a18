@@ -255,6 +255,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc32e43b_637ae24f",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-18T17:09:07Z",
+      "side": 1,
+      "message": "Yeah that\u0027s fair. Done.",
+      "parentUuid": "daedb6f7_2902cd69",
+      "range": {
+        "startLine": 61,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 17
+      },
+      "revId": "d7d2d6c1179f84e4f41c2ca5871e9b21191c4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "042ed2d2_21b1d9cc",
