@@ -1025,7 +1025,7 @@ bool ElfReader::LoadSegments() {
 
     ZeroFillSegment(phdr);
 
-    DropPaddingPages(phdr, seg_file_end);
+    // DropPaddingPages(phdr, seg_file_end);
 
     if (!MapBssSection(phdr, seg_page_end, seg_file_end)) {
       return false;
