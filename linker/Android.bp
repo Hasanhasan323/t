@@ -408,11 +408,11 @@ sh_binary {
 // Used to generate binaries that can be backed by transparent hugepages.
 cc_defaults {
     name: "linker_hugepage_aligned",
-    arch: {
-        arm64: {
+    target: {
+        linux_arm64: {
             ldflags: ["-z max-page-size=0x200000"],
         },
-        x86_64: {
+        linux_x86_64: {
             ldflags: ["-z max-page-size=0x200000"],
         },
     },
