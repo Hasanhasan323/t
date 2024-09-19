@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "757eeaea_cd3d5e9a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:36:23Z",
+      "side": 1,
+      "message": "(read the last comment first, because i think it should let you delete all the other code rather than waste time addressing the nits :-) )",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6be6f21_82924e60",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:36:23Z",
+      "side": 1,
+      "message": "prefer the BSD license in bionic. (sorry, this is different from pretty much everywhere else in Android, where APL2 would be right.)",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ff58875_bd34b028",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:36:23Z",
+      "side": 1,
+      "message": "use android::base::Split from \u003candroid-base/strings.h\u003e?",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1ac109a_f5962429",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:36:23Z",
+      "side": 1,
+      "message": "(always \"re\" for O_CLOEXEC ... we\u0027re supposed to have an ayeaye check for that, but i\u0027m guessing the regex doesn\u0027t include popen()?)",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0de51f8a_3b15bf32",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:36:23Z",
+      "side": 1,
+      "message": "since this will be super cheap anyway, you can probably do something trivial with ExecTestHelper and delete most of this file?\n\nsomething along the lines of\n```\n  ExecTestHelper eth;\n  eth.Run([] { system(\"cpu-target-features\"); }, 0, \"__AES__\u003d1\" );\n  eth.Run([] { system(\"cpu-target-features\"); }, 0, \"__CRC32__\u003d1\" );\n```\nought to work?",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
