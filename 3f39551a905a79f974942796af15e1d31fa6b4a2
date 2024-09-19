@@ -22,6 +22,30 @@
       },
       "revId": "3f39551a905a79f974942796af15e1d31fa6b4a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20d309c2_07416287",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1189,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:08:37Z",
+      "side": 0,
+      "message": "(yeah, that\u0027s confused me many times before!)",
+      "parentUuid": "4c3128c6_93c88b0c",
+      "range": {
+        "startLine": 1189,
+        "startChar": 0,
+        "endLine": 1189,
+        "endChar": 53
+      },
+      "revId": "3f39551a905a79f974942796af15e1d31fa6b4a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

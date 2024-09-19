@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6527dd8d_79106f53",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:08:37Z",
+      "side": 1,
+      "message": "especially because we\u0027ve tried to ensure that memcpy\u003d\u003dmemmove. (i _thought_ we had a test, but maybe not. but maybe so, and just no-one\u0027s testing 32-bit x86 enough to have noticed.)",
+      "revId": "5f44b3f731c28b3f86a997c07bf8e6f675a5d231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58e4c632_d7fd8587",
+        "filename": "libc/arch-x86/string/sse2-memmove-slm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:08:37Z",
+      "side": 1,
+      "message": "(or there\u0027s an ALIAS_SYMBOL macro you can use...)",
+      "revId": "5f44b3f731c28b3f86a997c07bf8e6f675a5d231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
