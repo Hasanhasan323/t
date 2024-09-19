@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11727119_7c9fd6e6",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-19T15:55:30Z",
+      "side": 1,
+      "message": "i notice libhwui is the _only_ user of this ... is it actually of any value?\n\nthat is:\n1. if this is useful, shouldn\u0027t we be using it in more places?\n2. if this isn\u0027t useful, shouldn\u0027t we delete it?\n3. if there\u0027s actually a reason why this is only applicable to libhwui, should we just _move_ it there and acknowledge that no-one\u0027s going to use this more widely?\n\n+timmurray because i think his team were the ones originally interested in this.\n\n(i\u0027m also curious whether this is obsolete with folios. which aiui didn\u0027t make 35 but will be in 36?)",
+      "revId": "a971dbbed0e0af46a5ba901b1e52b01caa4ad427",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
