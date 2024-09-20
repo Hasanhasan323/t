@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "508d0631_37fb618c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-20T18:40:35Z",
+      "side": 1,
+      "message": "Thanks, I was not aware of ExecTestHelper. I\u0027ve cleaned this up thoroughly.",
+      "parentUuid": "757eeaea_cd3d5e9a",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e6be6f21_82924e60",
@@ -70,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "feb332d7_31558bb0",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-20T18:40:35Z",
+      "side": 1,
+      "message": "(Obsolete)",
+      "parentUuid": "3ff58875_bd34b028",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e1ac109a_f5962429",
@@ -87,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8747350d_036b6edd",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-20T18:40:35Z",
+      "side": 1,
+      "message": "(Obsolete)",
+      "parentUuid": "e1ac109a_f5962429",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0de51f8a_3b15bf32",
@@ -100,6 +154,24 @@
       "writtenOn": "2024-09-19T15:36:23Z",
       "side": 1,
       "message": "since this will be super cheap anyway, you can probably do something trivial with ExecTestHelper and delete most of this file?\n\nsomething along the lines of\n```\n  ExecTestHelper eth;\n  eth.Run([] { system(\"cpu-target-features\"); }, 0, \"__AES__\u003d1\" );\n  eth.Run([] { system(\"cpu-target-features\"); }, 0, \"__CRC32__\u003d1\" );\n```\nought to work?",
+      "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "868c96e7_bd05a283",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-20T18:40:35Z",
+      "side": 1,
+      "message": "Thanks, done!",
+      "parentUuid": "0de51f8a_3b15bf32",
       "revId": "21bf5b840927af753eea3ab71e9b698cd9edbf31",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

@@ -16,6 +16,24 @@
       "message": "oops, i guess we want `exit(system(...))`:\n```\nbionic/tests/utils.h:(176) Failure in test cpu_target_features.has_expected_x86_compiler_values\nExpected equality of these values:\n  expected_exit_status\n    Which is: 0\n  (((status) \u0026 0xff00) \u003e\u003e 8)\n    Which is: 1\nTest output:\n__AES__\u003d1\n__AVX__ not defined\n__CRC32__\u003d1\n__POPCNT__\u003d1\n__SHA512__ not defined\n__SHA__ not defined\n```",
       "revId": "64e14d816e59cadbb14a2de90016378429249230",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c8ce80c_43e3acf5",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 11
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-20T18:40:35Z",
+      "side": 1,
+      "message": "Just using execvp instead here, which is simpler and less weird.",
+      "parentUuid": "b88c0ba2_3a59e455",
+      "revId": "64e14d816e59cadbb14a2de90016378429249230",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
