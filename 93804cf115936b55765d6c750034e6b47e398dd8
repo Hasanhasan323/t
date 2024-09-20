@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0fa4989_99cd06df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-09-20T17:42:44Z",
+      "side": 1,
+      "message": "PTAL, I cleaned up Mitch\u0027s patch a bit.",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
