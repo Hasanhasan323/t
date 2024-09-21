@@ -33,6 +33,24 @@
       "message": "Actually I take back my +1. I think tagging these sections doesn\u0027t actually do anything. We use `write` to copy the pages to the FD, and then map that. That loses the PROT_MTE and the tags in memory: https://cs.android.com/android/platform/superproject/main/+/main:bionic/linker/linker_phdr.cpp?q\u003dsymbol:phdr_table_serialize_gnu_relro%20file:bionic%2Flinker%2Flinker_phdr.cpp\u0026ss\u003dandroid%2Fplatform%2Fsuperproject%2Fmain\n\nSo I think we should just skip tagging those?",
       "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28b0cef5_7eaad593",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-09-21T00:02:19Z",
+      "side": 1,
+      "message": "Not this CL. That was supposed to go on https://r.android.com/c/3236258/12.",
+      "parentUuid": "f362f072_1ac142bf",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
