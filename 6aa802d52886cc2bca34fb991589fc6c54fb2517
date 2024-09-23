@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5a8b31c_e5342e99",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-23T21:10:53Z",
+      "side": 1,
+      "message": "Couldn\u0027t get tests running locally easily on an emulator or using the script, so I just iterated with LLVM IR.\n\nThere were two issues here:\n\n1. `strlen`\u0027s result was unused, so LLVM optimized the call out entirely.\n2. When the call wasn\u0027t optimized out, LLVM couldn\u0027t figure out `__bos(string_contents)`, because `EXPECT_FORTIFY_DEATH` is a noinline lambda, and `string_contents` was made available to that lambda through a `struct` containing a `const char *`.\n\nI was able to refactor to both simplify this test and (visually) make it DTRT. Let\u0027s see how TreeHugger feels now...",
+      "parentUuid": "ef6c1d70_ea84a209",
+      "revId": "6aa802d52886cc2bca34fb991589fc6c54fb2517",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "594fbdf2_8142d117",
