@@ -69,6 +69,24 @@
       "parentUuid": "58e4c632_d7fd8587",
       "revId": "5f44b3f731c28b3f86a997c07bf8e6f675a5d231",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7f54889_bf368900",
+        "filename": "libc/arch-x86/string/sse2-memmove-slm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 557,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-23T17:34:52Z",
+      "side": 1,
+      "message": "no, that\u0027s a good enough excuse for divergence, especially since this is x86 rather than x86-64 so i assume even intel won\u0027t care about it any more :-)\n\n(in general i\u0027ve not cleaned up the x86/x86-64 files as much as the others because (a) my x86 is atrocious and (b) it\u0027s never been clear to me whether there\u0027s some upstream intel source that these might one day be reconciled with [in which case i should minimize divergence to reduce merge conflicts].)\n\nat this point though, i suspect all the x86/x86-64 assembler will be deleted and replaced with llvm-libc alternatives within the next 12 months anyway, so \"triple meh\" :-)",
+      "parentUuid": "0f7c2c66_54969f0c",
+      "revId": "5f44b3f731c28b3f86a997c07bf8e6f675a5d231",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
