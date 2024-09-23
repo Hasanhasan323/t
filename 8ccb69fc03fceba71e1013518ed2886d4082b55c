@@ -52,6 +52,24 @@
       "parentUuid": "0365403f_98401ba2",
       "revId": "8ccb69fc03fceba71e1013518ed2886d4082b55c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47b881f7_3df42f3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-09-23T19:51:03Z",
+      "side": 1,
+      "message": "Looks like +2 by Kalesh, so I assume that means this is okay.",
+      "parentUuid": "2fc23d7f_aba5ca8d",
+      "revId": "8ccb69fc03fceba71e1013518ed2886d4082b55c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
