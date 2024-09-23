@@ -70,6 +70,24 @@
       "parentUuid": "2fc23d7f_aba5ca8d",
       "revId": "8ccb69fc03fceba71e1013518ed2886d4082b55c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2cae813_c0e088f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-23T22:58:45Z",
+      "side": 1,
+      "message": "I missed removing it in aosp/3256265. (It\u0027s not used in later patches) Thanks Chris",
+      "parentUuid": "47b881f7_3df42f3e",
+      "revId": "8ccb69fc03fceba71e1013518ed2886d4082b55c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
