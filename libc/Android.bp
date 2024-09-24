@@ -517,6 +517,15 @@ cc_library_static {
         "upstream-netbsd/lib/libc/include",
     ],
 
+    arch: {
+        x86_64: {
+            exclude_srcs: [
+                // Provided by llvm-libc.
+                "upstream-netbsd/lib/libc/stdlib/bsearch.c",
+            ],
+        },
+    },
+
     name: "libc_netbsd",
 }
 
@@ -672,10 +681,7 @@ cc_library_static {
         },
         x86_64: {
             srcs: [
-                "upstream-openbsd/lib/libc/string/memchr.c",
-                "upstream-openbsd/lib/libc/string/memrchr.c",
-                "upstream-openbsd/lib/libc/string/strlcat.c",
-                "upstream-openbsd/lib/libc/string/strlcpy.c",
+                // x86_64 has custom or llvm-libc implementations of all of
             ],
         },
     },
@@ -1237,11 +1243,9 @@ cc_library_static {
                 "arch-x86_64/string/sse4-memcmp-slm.S",
                 "arch-x86_64/string/ssse3-strcmp-slm.S",
                 "arch-x86_64/string/ssse3-strncmp-slm.S",
-
-                "bionic/strchr.cpp",
-                "bionic/strchrnul.cpp",
-                "bionic/strnlen.cpp",
-                "bionic/strrchr.cpp",
+            ],
+            whole_static_libs: [
+                "//external/llvm-libc:llvmlibc",
             ],
         },
     },
