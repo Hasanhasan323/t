@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e51762dc_7693412c",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 1232,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-24T18:17:06Z",
+      "side": 1,
+      "message": "(i plan to also clean up the old .S impls if this turns out well, even if it\u0027s probably not worthwhile to provide -v3 versions of them)",
+      "range": {
+        "startLine": 1227,
+        "startChar": 0,
+        "endLine": 1232,
+        "endChar": 0
+      },
+      "revId": "f8cba2bfb4fb35f2dd76a2ea879e04b2fbaa3e30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
