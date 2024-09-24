@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "bbfc1f75_725ed482",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-09-24T19:57:53Z",
+      "side": 1,
+      "message": "```\nchar *strchr_implementation(const char *src, int c) {\n  char ch \u003d static_cast\u003cchar\u003e(c);\n  for (; *src \u0026\u0026 *src !\u003d ch; ++src)\n    ;\n  if (*src \u003d\u003d ch) {\n    return const_cast\u003cchar *\u003e(src);\n  }\n  return nullptr;\n}\n```\n\n^ that\u0027s the strchr implementation. it looks ... fine? \n\nif `ch \u003d\u003d 0`, it should break out at the end of the string due to `*src \u003d\u003d 0`. `*src \u003d\u003d ch` should then kick in and `*src` should be returned.",
+      "parentUuid": "04d9a7ec_27a39b69",
+      "revId": "f8cba2bfb4fb35f2dd76a2ea879e04b2fbaa3e30",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "e51762dc_7693412c",
         "filename": "libc/Android.bp",
         "patchSetId": 1
