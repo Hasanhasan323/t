@@ -471,7 +471,6 @@ cc_library_static {
         "upstream-netbsd/lib/libc/regex/regerror.c",
         "upstream-netbsd/lib/libc/regex/regexec.c",
         "upstream-netbsd/lib/libc/regex/regfree.c",
-        "upstream-netbsd/lib/libc/stdlib/bsearch.c",
         "upstream-netbsd/lib/libc/stdlib/drand48.c",
         "upstream-netbsd/lib/libc/stdlib/erand48.c",
         "upstream-netbsd/lib/libc/stdlib/jrand48.c",
@@ -502,6 +501,16 @@ cc_library_static {
         "upstream-netbsd/android/include",
         "upstream-netbsd/lib/libc/include",
     ],
+
+    arch: {
+        x86: {
+            srcs: [
+                // TODO(b/378117947): move this to llvm-libc's bsearch once
+                // llvm-libc has official support for x86.
+                "upstream-netbsd/lib/libc/stdlib/bsearch.c",
+            ],
+        },
+    },
 
     name: "libc_netbsd",
 }
@@ -626,8 +635,6 @@ cc_library_static {
                 "upstream-openbsd/lib/libc/string/memchr.c",
                 "upstream-openbsd/lib/libc/string/memrchr.c",
                 "upstream-openbsd/lib/libc/string/stpncpy.c",
-                "upstream-openbsd/lib/libc/string/strlcat.c",
-                "upstream-openbsd/lib/libc/string/strlcpy.c",
                 "upstream-openbsd/lib/libc/string/strncat.c",
                 "upstream-openbsd/lib/libc/string/strncmp.c",
                 "upstream-openbsd/lib/libc/string/strncpy.c",
@@ -637,8 +644,6 @@ cc_library_static {
             srcs: [
                 "upstream-openbsd/lib/libc/string/strcat.c",
                 "upstream-openbsd/lib/libc/string/stpncpy.c",
-                "upstream-openbsd/lib/libc/string/strlcat.c",
-                "upstream-openbsd/lib/libc/string/strlcpy.c",
                 "upstream-openbsd/lib/libc/string/strncat.c",
                 "upstream-openbsd/lib/libc/string/strncpy.c",
             ],
@@ -647,8 +652,6 @@ cc_library_static {
             srcs: [
                 "upstream-openbsd/lib/libc/string/memrchr.c",
                 "upstream-openbsd/lib/libc/string/stpncpy.c",
-                "upstream-openbsd/lib/libc/string/strlcat.c",
-                "upstream-openbsd/lib/libc/string/strlcpy.c",
             ],
         },
         x86: {
@@ -658,10 +661,7 @@ cc_library_static {
         },
         x86_64: {
             srcs: [
-                "upstream-openbsd/lib/libc/string/memchr.c",
-                "upstream-openbsd/lib/libc/string/memrchr.c",
-                "upstream-openbsd/lib/libc/string/strlcat.c",
-                "upstream-openbsd/lib/libc/string/strlcpy.c",
+                // x86_64 has custom or llvm-libc implementations of all of
             ],
         },
     },
@@ -1099,6 +1099,9 @@ cc_library_static {
                 "bionic/strnlen.cpp",
                 "bionic/strrchr.cpp",
             ],
+            whole_static_libs: [
+                "//external/llvm-libc:llvmlibc",
+            ],
         },
         arm64: {
             srcs: [
@@ -1109,6 +1112,9 @@ cc_library_static {
                 "arch-arm64/bionic/vfork.S",
                 "arch-arm64/oryon/memcpy-nt.S",
                 "arch-arm64/oryon/memset-nt.S",
+            ],
+            whole_static_libs: [
+                "//external/llvm-libc:llvmlibc",
             ],
         },
 
@@ -1154,6 +1160,9 @@ cc_library_static {
 
                 "bionic/strchrnul.cpp",
                 "bionic/strrchr.cpp",
+            ],
+            whole_static_libs: [
+                "//external/llvm-libc:llvmlibc",
             ],
         },
 
@@ -1215,11 +1224,9 @@ cc_library_static {
                 "arch-x86_64/string/sse4-memcmp-slm.S",
                 "arch-x86_64/string/ssse3-strcmp-slm.S",
                 "arch-x86_64/string/ssse3-strncmp-slm.S",
-
-                "bionic/strchr.cpp",
-                "bionic/strchrnul.cpp",
-                "bionic/strnlen.cpp",
-                "bionic/strrchr.cpp",
+            ],
+            whole_static_libs: [
+                "//external/llvm-libc:llvmlibc",
             ],
         },
     },
