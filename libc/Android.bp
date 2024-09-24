@@ -672,10 +672,7 @@ cc_library_static {
         },
         x86_64: {
             srcs: [
-                "upstream-openbsd/lib/libc/string/memchr.c",
-                "upstream-openbsd/lib/libc/string/memrchr.c",
-                "upstream-openbsd/lib/libc/string/strlcat.c",
-                "upstream-openbsd/lib/libc/string/strlcpy.c",
+                // x86_64 has custom or llvm-libc implementations of all of these.
             ],
         },
     },
@@ -1224,8 +1221,10 @@ cc_library_static {
                 "arch-x86_64/bionic/syscall.S",
                 "arch-x86_64/bionic/vfork.S",
 
+                // TODO(b/368083939): It would be nice to migrate these to
+                // llvm-libc, especially the ones that have hand-optimized-asm
+                // implementations on ARM.
                 "arch-x86_64/string/avx2-memset-kbl.S",
-                "arch-x86_64/string/sse2-memmove-slm.S",
                 "arch-x86_64/string/sse2-memset-slm.S",
                 "arch-x86_64/string/sse2-stpcpy-slm.S",
                 "arch-x86_64/string/sse2-stpncpy-slm.S",
@@ -1234,14 +1233,13 @@ cc_library_static {
                 "arch-x86_64/string/sse2-strlen-slm.S",
                 "arch-x86_64/string/sse2-strncat-slm.S",
                 "arch-x86_64/string/sse2-strncpy-slm.S",
-                "arch-x86_64/string/sse4-memcmp-slm.S",
                 "arch-x86_64/string/ssse3-strcmp-slm.S",
                 "arch-x86_64/string/ssse3-strncmp-slm.S",
-
-                "bionic/strchr.cpp",
-                "bionic/strchrnul.cpp",
-                "bionic/strnlen.cpp",
-                "bionic/strrchr.cpp",
+            ],
+            whole_static_libs: [
+                "//external/llvm-libc:llvmlibc-x86_64-builtins",
+                "//external/llvm-libc:llvmlibc-x86_64-opt-baseline",
+                "//external/llvm-libc:llvmlibc-x86_64-opt-v3",
             ],
         },
     },
