@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1bbe194a_42f22189",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-24T17:36:28Z",
+      "side": 0,
+      "message": "(alternatively, if a test name starts with `DISABLED_` it does what you\u0027d guess :-) )",
+      "range": {
+        "startLine": 58,
+        "startChar": 26,
+        "endLine": 58,
+        "endChar": 58
+      },
+      "revId": "b975a72959e02e9f9863c1ad9fa593f3e4c312de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
