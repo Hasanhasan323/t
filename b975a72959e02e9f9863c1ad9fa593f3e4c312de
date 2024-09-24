@@ -22,6 +22,30 @@
       },
       "revId": "b975a72959e02e9f9863c1ad9fa593f3e4c312de",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e70c78db_c5e8332f",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1873222
+      },
+      "writtenOn": "2024-09-24T17:37:29Z",
+      "side": 0,
+      "message": "Would you prefer that? I don\u0027t know if Android\u0027s style guide approves of disabled code :). Generally in ChromeOS we say \"it\u0027s still in the git history, we can find it\".\n\nUp to you!",
+      "parentUuid": "1bbe194a_42f22189",
+      "range": {
+        "startLine": 58,
+        "startChar": 26,
+        "endLine": 58,
+        "endChar": 58
+      },
+      "revId": "b975a72959e02e9f9863c1ad9fa593f3e4c312de",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
