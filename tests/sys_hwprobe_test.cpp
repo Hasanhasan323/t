@@ -116,7 +116,7 @@ TEST(sys_hwprobe, __riscv_hwprobe) {
 }
 
 TEST(sys_hwprobe, __riscv_hwprobe_syscall_vdso) {
-#if defined(__riscv) && __has_include(<sys/hwprobe.h>)
+#if defined(__riscv) && __has_include(<sys/hwprobe.h>) && defined(SYS_riscv_hwprobe)
   riscv_hwprobe probes_vdso[] = {{.key = RISCV_HWPROBE_KEY_IMA_EXT_0},
                                  {.key = RISCV_HWPROBE_KEY_CPUPERF_0}};
   ASSERT_EQ(0, __riscv_hwprobe(probes_vdso, 2, 0, nullptr, 0));
