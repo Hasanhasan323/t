@@ -672,8 +672,8 @@ cc_library_static {
         },
         x86_64: {
             srcs: [
-                "upstream-openbsd/lib/libc/string/memchr.c",
-                "upstream-openbsd/lib/libc/string/memrchr.c",
+                // x86_64 has custom or llvm-libc implementations of most of
+                // these.
                 "upstream-openbsd/lib/libc/string/strlcat.c",
                 "upstream-openbsd/lib/libc/string/strlcpy.c",
             ],
@@ -1238,10 +1238,10 @@ cc_library_static {
                 "arch-x86_64/string/ssse3-strcmp-slm.S",
                 "arch-x86_64/string/ssse3-strncmp-slm.S",
 
-                "bionic/strchr.cpp",
-                "bionic/strchrnul.cpp",
-                "bionic/strnlen.cpp",
                 "bionic/strrchr.cpp",
+            ],
+            whole_static_libs: [
+                "//external/llvm-libc:llvmlibc-builtins",
             ],
         },
     },
