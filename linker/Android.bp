@@ -485,6 +485,7 @@ cc_test {
         "linker_gnu_hash_test.cpp",
         "linker_crt_pad_segment_test.cpp",
         "linker_16kib_app_compat_test.cpp",
+        "linker_4kib_page_compat_test.cpp",
 
         // Parts of the linker that we're testing.
         ":elf_note_sources",
@@ -505,11 +506,17 @@ cc_test {
         "libbase",
         "liblog_for_runtime_apex",
         "libprocinfo", // For procinfo::MappedFileSize()
+        "libmeminfo",
+    ],
+
+    shared_libs: [
+        "liblog",
     ],
 
     data_libs: [
         "crt_pad_segment_disabled",
         "crt_pad_segment_enabled",
+        "elf_max_page_size_16kib",
         "elf_max_page_size_4kib",
         "no_crt_pad_segment",
     ],
