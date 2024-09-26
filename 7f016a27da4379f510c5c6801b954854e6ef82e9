@@ -1,0 +1,107 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "400f5c18_009a3f61",
+        "filename": "linker/testdata/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T15:40:35Z",
+      "side": 1,
+      "message": "(these are global defaults. no need to repeat them.)",
+      "range": {
+        "startLine": 42,
+        "startChar": 4,
+        "endLine": 45,
+        "endChar": 6
+      },
+      "revId": "7f016a27da4379f510c5c6801b954854e6ef82e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97530ed6_c1856b34",
+        "filename": "linker/testdata/elf_max_page_size.c",
+        "patchSetId": 7
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T15:40:35Z",
+      "side": 1,
+      "message": "either choose a different value that\u0027s obviously arbitrary, or explain why this needs to be 16KiB (in the context of 16KiB page support, this choice looks like it might be meaningful).",
+      "range": {
+        "startLine": 36,
+        "startChar": 31,
+        "endLine": 36,
+        "endChar": 37
+      },
+      "revId": "7f016a27da4379f510c5c6801b954854e6ef82e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "14c52854_7d568534",
+        "filename": "linker/testdata/elf_max_page_size.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T15:40:35Z",
+      "side": 1,
+      "message": "s/ADDEND/INCREMENT/ since this is nothing to do with linker relocations but \"addend\" makes it seem like deeper magic than it actually is.",
+      "range": {
+        "startLine": 36,
+        "startChar": 12,
+        "endLine": 36,
+        "endChar": 18
+      },
+      "revId": "7f016a27da4379f510c5c6801b954854e6ef82e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0987e098_b7a08be9",
+        "filename": "linker/testdata/elf_max_page_size.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T15:40:35Z",
+      "side": 1,
+      "message": "don\u0027t do things like this. they just make grepping harder.\n\n(it would have helped if these two changes were in one, too. you keep breaking things up into pieces that are too small to review because we can\u0027t see where you\u0027re going yet.)",
+      "revId": "7f016a27da4379f510c5c6801b954854e6ef82e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df2d1961_02ae87f5",
+        "filename": "linker/testdata/elf_max_page_size.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T15:40:35Z",
+      "side": 1,
+      "message": "just hard-code this too. if you\u0027re not happy with \"loader_test\" as a name, that\u0027s a sign you might want to rename it \"loader_test_func\", not that you should give it two separate names :-)",
+      "revId": "7f016a27da4379f510c5c6801b954854e6ef82e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
