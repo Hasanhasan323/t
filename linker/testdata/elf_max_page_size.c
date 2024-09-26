@@ -33,7 +33,7 @@ const int ro1 = RO1;
 int rw0 = RW0;
 
 /* Force some padding alignment */
-int rw1 __attribute__((aligned(65536))) = RW1;
+int rw1 __attribute__((aligned(0x4000))) = RW1;
 
 int bss0, bss1;
 

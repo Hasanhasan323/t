@@ -42,3 +42,9 @@ cc_library_shared {
     srcs: ["elf_max_page_size.c"],
     ldflags: ["-z max-page-size=0x1000"],
 }
+
+cc_library_shared {
+    name: "elf_max_page_size_16kib",
+    srcs: ["elf_max_page_size.c"],
+    ldflags: ["-z max-page-size=0x4000"],
+}
