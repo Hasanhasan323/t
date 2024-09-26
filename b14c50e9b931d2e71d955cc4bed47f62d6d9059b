@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "662f6d9b_2c5eca18",
+        "filename": "linker/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T16:33:15Z",
+      "side": 1,
+      "message": "liblog is ndk, so static probably doesn\u0027t make sense?",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "374ad373_ee30ff04",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T16:33:15Z",
+      "side": 1,
+      "message": "(usual comments about \"no single-use constants\" --- they just make code less readable.)",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a2126a2_7d8bd571",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T16:33:15Z",
+      "side": 1,
+      "message": "at _three_ copies of this function, it\u0027s definitely time for a test_utils.h :-)",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6179a25a_e42dacb3",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T16:33:15Z",
+      "side": 1,
+      "message": "we can\u0027t say anything useful about the content at each call site?",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1cbbddba_3809bbf8",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-26T16:33:15Z",
+      "side": 1,
+      "message": "ah, i\u0027d probably move this comment up to the function itself... it did seem like a weird thing to want to do out of context.",
+      "range": {
+        "startLine": 238,
+        "startChar": 14,
+        "endLine": 238,
+        "endChar": 26
+      },
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
