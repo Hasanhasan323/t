@@ -15,6 +15,8 @@
 
 #pragma once
 
+#pragma comment(lib, "m")
+
 #include <sys/cdefs.h>
 #include <limits.h>
 
