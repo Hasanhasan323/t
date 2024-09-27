@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba63439a_32ffd2f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-27T11:28:57Z",
+      "side": 1,
+      "message": "so, yeah, as i feared, soong doesn\u0027t like the \"let\u0027s automatically add the the library if you include the header\" trick. i guess we could always make it opt-in or opt-out via #define so each build system could choose for itself...\n\n+ccross in case he\u0027s ever thought about this.",
+      "revId": "a20916d062572cc3ed2403c7bf48e49615bb6317",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
