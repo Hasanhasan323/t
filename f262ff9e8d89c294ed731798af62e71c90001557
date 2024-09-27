@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49c8d9d2_c3258967",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1114194
+      },
+      "writtenOn": "2024-09-27T16:29:47Z",
+      "side": 1,
+      "message": "s/C/C++/",
+      "revId": "f262ff9e8d89c294ed731798af62e71c90001557",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
