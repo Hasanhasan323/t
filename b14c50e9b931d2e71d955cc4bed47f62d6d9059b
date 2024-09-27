@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa19e3b7_58a12fb1",
+        "filename": "linker/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-27T21:32:38Z",
+      "side": 1,
+      "message": "Moved to shared.",
+      "parentUuid": "662f6d9b_2c5eca18",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "374ad373_ee30ff04",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-09-26T16:33:15Z",
       "side": 1,
       "message": "(usual comments about \"no single-use constants\" --- they just make code less readable.)",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a0c3757_54690b13",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-27T21:32:38Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "374ad373_ee30ff04",
       "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -52,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c738fc4d_f6a7e7c6",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-27T21:32:38Z",
+      "side": 1,
+      "message": "Moved to the header file :)",
+      "parentUuid": "3a2126a2_7d8bd571",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6179a25a_e42dacb3",
@@ -69,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e0d781a_1c95e485",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-27T21:32:38Z",
+      "side": 1,
+      "message": "Added comment to explain the intention",
+      "parentUuid": "6179a25a_e42dacb3",
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1cbbddba_3809bbf8",
@@ -82,6 +154,30 @@
       "writtenOn": "2024-09-26T16:33:15Z",
       "side": 1,
       "message": "ah, i\u0027d probably move this comment up to the function itself... it did seem like a weird thing to want to do out of context.",
+      "range": {
+        "startLine": 238,
+        "startChar": 14,
+        "endLine": 238,
+        "endChar": 26
+      },
+      "revId": "b14c50e9b931d2e71d955cc4bed47f62d6d9059b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "790d63be_79f3d58c",
+        "filename": "linker/linker_4kib_page_compat_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-27T21:32:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1cbbddba_3809bbf8",
       "range": {
         "startLine": 238,
         "startChar": 14,
