@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe495b3e_fb65b8ef",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-27T12:03:46Z",
+      "side": 1,
+      "message": "time for a DoNotOptimize.h that this and utils.h can share?",
+      "revId": "749491a4f5f609c0eb1fadf129f7456765b30f69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89978eef_538a09a8",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-27T12:03:46Z",
+      "side": 1,
+      "message": "i don\u0027t think you need any comment any more --- that\u0027s another reason to love DoNotOptimize :-)",
+      "revId": "749491a4f5f609c0eb1fadf129f7456765b30f69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
