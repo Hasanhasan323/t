@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb762697_6499338b",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-27T22:03:48Z",
+      "side": 1,
+      "message": "i see you doubled down on cleanliness by not just transitively including it in \"utils.h\" like i lazily suggested --- all is right with the world again :-)",
+      "parentUuid": "34395271_8164ee16",
+      "revId": "749491a4f5f609c0eb1fadf129f7456765b30f69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "89978eef_538a09a8",
