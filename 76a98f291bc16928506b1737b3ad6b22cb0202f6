@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a7216f7_3b6a43c8",
+        "filename": "linker/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-27T21:47:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "808c055c_c0ccbca8",
+      "revId": "76a98f291bc16928506b1737b3ad6b22cb0202f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b581961f_085edaf9",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-09-26T16:01:03Z",
       "side": 1,
       "message": "this whole file looks very familiar, yet you\u0027ve made little/no use of all these macros to remove the duplication? it feels like this is the wrong way round: these two files should just set a couple of macros or instantiate a template and the \"meat\" should be in a file that\u0027s included?",
+      "revId": "76a98f291bc16928506b1737b3ad6b22cb0202f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bc55179_1696a858",
+        "filename": "linker/linker_16kib_app_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-27T21:47:04Z",
+      "side": 1,
+      "message": "Removed the one time use macros and moved the common bits to the shared header file.",
+      "parentUuid": "b581961f_085edaf9",
       "revId": "76a98f291bc16928506b1737b3ad6b22cb0202f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
