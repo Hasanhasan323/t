@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "34395271_8164ee16",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-09-27T18:54:42Z",
+      "side": 1,
+      "message": "Always stopping me from being lazy, eh?\n\nThat\u0027s the right choice and I\u0027ve done it now.",
+      "parentUuid": "fe495b3e_fb65b8ef",
+      "revId": "749491a4f5f609c0eb1fadf129f7456765b30f69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "89978eef_538a09a8",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-09-27T12:03:46Z",
       "side": 1,
       "message": "i don\u0027t think you need any comment any more --- that\u0027s another reason to love DoNotOptimize :-)",
+      "revId": "749491a4f5f609c0eb1fadf129f7456765b30f69",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f727cf44_d9b9d646",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-09-27T18:54:42Z",
+      "side": 1,
+      "message": "Definitely should have just nuked the comment. It\u0027s gone now.",
+      "parentUuid": "89978eef_538a09a8",
       "revId": "749491a4f5f609c0eb1fadf129f7456765b30f69",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
