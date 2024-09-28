@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02a546c8_f11a0826",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-09-28T00:22:25Z",
+      "side": 1,
+      "message": "Apparently we don\u0027t build an x86_64 target in presubmit. So now this include the fix of moving the header file out of an ifndef section.",
+      "revId": "aad7abbd31a93a43da3163331d5ceb02d7c09fcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
