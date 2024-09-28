@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f831172e_dbbdc140",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-09-28T01:45:25Z",
+      "side": 1,
+      "message": "I\u0027ve squahed this into the other 2 patches. So abandoning it.",
+      "revId": "7f016a27da4379f510c5c6801b954854e6ef82e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "400f5c18_009a3f61",
