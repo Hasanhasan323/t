@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "713f61b3_482e9c2e",
+        "filename": "linker/testdata/elf_max_page_size.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T21:05:01Z",
+      "side": 1,
+      "message": "well, i didn\u0027t mean _this_ header :-)\n\njust add a \"linker_test_utils.h\" or something so all the tests that want this generic test functionality can use it.\n\ni\u0027m kind of surprised there isn\u0027t already (a) such a file and (b) this function in it! looks like they\u0027re using GetTestLibRoot() instead... is there a reason this test has to be here like this rather than with the others? (i think the other tests in this directory are of linker _internals_ whereas this is a test of linker _behavior_ that should be part of CTS [and thus in bionic/tests/ instead]?)",
+      "revId": "2f20ae23c5d930ab6db99ef199213df8d59fb9e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
