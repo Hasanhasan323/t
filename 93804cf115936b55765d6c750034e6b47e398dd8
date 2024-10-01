@@ -70,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "db062c52_9c85ff40",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0b178d1a_4a04bc0d",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f67a1d2a_50e3f2cf",
@@ -87,6 +105,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5191a2ff_0b20e86d",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f67a1d2a_50e3f2cf",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7c369d5a_16d90507",
@@ -100,6 +136,30 @@
       "writtenOn": "2024-10-01T12:39:20Z",
       "side": 1,
       "message": "variable",
+      "range": {
+        "startLine": 102,
+        "startChar": 52,
+        "endLine": 102,
+        "endChar": 61
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d81b3231_7072a3ac",
+        "filename": "libc/platform/bionic/macros.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c369d5a_16d90507",
       "range": {
         "startLine": 102,
         "startChar": 52,
@@ -133,6 +193,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ceb4704_bc19cebe",
+        "filename": "libc/platform/bionic/macros.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5b64d960_35cfe114",
+      "range": {
+        "startLine": 116,
+        "startChar": 39,
+        "endLine": 116,
+        "endChar": 50
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1dce1704_d85ac940",
@@ -150,6 +234,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7bd2227_7a64a307",
+        "filename": "libc/platform/bionic/mte.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1dce1704_d85ac940",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "43731806_da4ea582",
@@ -163,6 +265,30 @@
       "writtenOn": "2024-10-01T12:39:20Z",
       "side": 1,
       "message": "global variables",
+      "range": {
+        "startLine": 114,
+        "startChar": 37,
+        "endLine": 114,
+        "endChar": 40
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "979c0ade_ae2b0afd",
+        "filename": "linker/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "43731806_da4ea582",
       "range": {
         "startLine": 114,
         "startChar": 37,
@@ -196,6 +322,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f62b5361_84911520",
+        "filename": "linker/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Mitch added this, I am not sure. I reworded this.",
+      "parentUuid": "d0a2741d_7ad95b24",
+      "range": {
+        "startLine": 116,
+        "startChar": 11,
+        "endLine": 116,
+        "endChar": 28
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7fa142f5_3684a32b",
@@ -209,6 +359,30 @@
       "writtenOn": "2024-10-01T12:39:20Z",
       "side": 1,
       "message": "(same)",
+      "range": {
+        "startLine": 664,
+        "startChar": 25,
+        "endLine": 664,
+        "endChar": 29
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb611226_809825bf",
+        "filename": "linker/linker_main.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7fa142f5_3684a32b",
       "range": {
         "startLine": 664,
         "startChar": 25,
@@ -242,6 +416,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "441512c4_c2f0b8a2",
+        "filename": "linker/linker_main.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99266789_0254fb2e",
+      "range": {
+        "startLine": 74,
+        "startChar": 25,
+        "endLine": 74,
+        "endChar": 29
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aafe33b9_be1ee852",
@@ -255,6 +453,30 @@
       "writtenOn": "2024-10-01T12:39:20Z",
       "side": 1,
       "message": "i don\u0027t think any of this tells us anything the names don\u0027t already? (if you haven\u0027t worked out \"phdr\" is \"program header\", you\u0027re going to struggle with almost every file in this directory :-) )",
+      "range": {
+        "startLine": 1117,
+        "startChar": 3,
+        "endLine": 1120,
+        "endChar": 29
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9eb1e01_11dbd0d6",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1120,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aafe33b9_be1ee852",
       "range": {
         "startLine": 1117,
         "startChar": 3,
@@ -282,6 +504,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b33082d3_175a3871",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1141,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "216dfadc_84a31e6f",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ded4e07_96b97180",
@@ -295,6 +535,24 @@
       "writtenOn": "2024-10-01T12:39:20Z",
       "side": 1,
       "message": "(same)",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "498e1f81_a948054d",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1172,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ded4e07_96b97180",
       "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -322,6 +580,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b6a5063_7e9b7019",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "https://source.android.com/docs/core/architecture/kernel/android-common#feature-and-launch-kernels",
+      "parentUuid": "8253d874_9e5d4810",
+      "range": {
+        "startLine": 1200,
+        "startChar": 43,
+        "endLine": 1201,
+        "endChar": 30
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5fbb2afb_551f11d7",
@@ -335,6 +617,30 @@
       "writtenOn": "2024-10-01T12:39:20Z",
       "side": 1,
       "message": "is it? unless we know we _have_ to support this, i\u0027d rather not...",
+      "range": {
+        "startLine": 468,
+        "startChar": 53,
+        "endLine": 469,
+        "endChar": 88
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c4e0685_d152e3fe",
+        "filename": "linker/linker_soinfo.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T18:10:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5fbb2afb_551f11d7",
       "range": {
         "startLine": 468,
         "startChar": 53,
