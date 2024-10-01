@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f46df5c4_84c8425d",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T20:14:39Z",
+      "side": 1,
+      "message": "needs",
+      "range": {
+        "startLine": 396,
+        "startChar": 44,
+        "endLine": 396,
+        "endChar": 48
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "763faf19_28a2eaa2",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T20:14:39Z",
+      "side": 1,
+      "message": "present",
+      "range": {
+        "startLine": 404,
+        "startChar": 36,
+        "endLine": 404,
+        "endChar": 44
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0bf42302_91c742cb",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1120,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T20:14:39Z",
+      "side": 1,
+      "message": "still useless?",
+      "range": {
+        "startLine": 1117,
+        "startChar": 3,
+        "endLine": 1120,
+        "endChar": 29
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ba4ca4cd_eb55eca9",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T20:14:39Z",
+      "side": 1,
+      "message": "is this true? that\u0027s true for devices _launched_ with that API level, but not upgraded to it?\n\nshould there be a uname() check that just skips this? or do we have some other reason to know that MTE devices couldn\u0027t have shipped with kernels too old?",
+      "range": {
+        "startLine": 1199,
+        "startChar": 43,
+        "endLine": 1199,
+        "endChar": 63
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c347ea77_7a5e1c22",
+        "filename": "linker/linker_soinfo.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T20:14:39Z",
+      "side": 1,
+      "message": "which NDK?\n\ndo we have any reason to believe anyone shipped such a binary?",
+      "range": {
+        "startLine": 469,
+        "startChar": 90,
+        "endLine": 469,
+        "endChar": 97
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
