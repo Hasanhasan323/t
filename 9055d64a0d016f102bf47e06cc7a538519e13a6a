@@ -56,6 +56,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "dc3dba7f_9ccc19f2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T20:43:07Z",
+      "side": 1,
+      "message": "yeah, \"sufficient unto the day\" and all that :-)",
+      "parentUuid": "fe127268_ad70b233",
+      "revId": "9055d64a0d016f102bf47e06cc7a538519e13a6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "c0b9320d_52d7792c",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
