@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9faccb14_43a107cf",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T20:19:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f46df5c4_84c8425d",
+      "range": {
+        "startLine": 396,
+        "startChar": 44,
+        "endLine": 396,
+        "endChar": 48
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "763faf19_28a2eaa2",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-10-01T20:14:39Z",
       "side": 1,
       "message": "present",
+      "range": {
+        "startLine": 404,
+        "startChar": 36,
+        "endLine": 404,
+        "endChar": 44
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79d7bbb2_a53a534d",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 404,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T20:19:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "763faf19_28a2eaa2",
       "range": {
         "startLine": 404,
         "startChar": 36,
@@ -70,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfaa88d5_8b407bdc",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1120,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T20:19:14Z",
+      "side": 1,
+      "message": "Ah, I fixed _the other one_ :)",
+      "parentUuid": "0bf42302_91c742cb",
+      "range": {
+        "startLine": 1117,
+        "startChar": 3,
+        "endLine": 1120,
+        "endChar": 29
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ba4ca4cd_eb55eca9",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-10-01T20:14:39Z",
       "side": 1,
       "message": "is this true? that\u0027s true for devices _launched_ with that API level, but not upgraded to it?\n\nshould there be a uname() check that just skips this? or do we have some other reason to know that MTE devices couldn\u0027t have shipped with kernels too old?",
+      "range": {
+        "startLine": 1199,
+        "startChar": 43,
+        "endLine": 1199,
+        "endChar": 63
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c36e43f_c0deca42",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T20:19:14Z",
+      "side": 1,
+      "message": "Right, https://source.android.com/docs/core/architecture/kernel/android-common#feature-and-launch-kernels\n\nandroid-4.19-stable is the oldest supported.\n\nSo it seems we need to persist this.\n\nSorry, I should have double checked Mitch\u0027s comment here.",
+      "parentUuid": "ba4ca4cd_eb55eca9",
       "range": {
         "startLine": 1199,
         "startChar": 43,
