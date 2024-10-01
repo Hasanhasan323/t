@@ -258,6 +258,30 @@
       },
       "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3da53ef_fa2e65ad",
+        "filename": "linker/linker_soinfo.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T20:27:01Z",
+      "side": 1,
+      "message": "yeah, \"is there anything in Play?\" is the my problem/not my problem mark... :-)",
+      "parentUuid": "2f5b9617_4ba66ba9",
+      "range": {
+        "startLine": 469,
+        "startChar": 90,
+        "endLine": 469,
+        "endChar": 97
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
