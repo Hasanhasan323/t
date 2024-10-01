@@ -51,6 +51,298 @@
       "parentUuid": "f362f072_1ac142bf",
       "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b178d1a_4a04bc0d",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "...?",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f67a1d2a_50e3f2cf",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 403,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "why?",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c369d5a_16d90507",
+        "filename": "libc/platform/bionic/macros.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 102,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "variable",
+      "range": {
+        "startLine": 102,
+        "startChar": 52,
+        "endLine": 102,
+        "endChar": 61
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5b64d960_35cfe114",
+        "filename": "libc/platform/bionic/macros.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "there are global variables",
+      "range": {
+        "startLine": 116,
+        "startChar": 39,
+        "endLine": 116,
+        "endChar": 50
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1dce1704_d85ac940",
+        "filename": "libc/platform/bionic/mte.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "worth saying why it exists then?",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "43731806_da4ea582",
+        "filename": "linker/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "global variables",
+      "range": {
+        "startLine": 114,
+        "startChar": 37,
+        "endLine": 114,
+        "endChar": 40
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0a2741d_7ad95b24",
+        "filename": "linker/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 116,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "tens? hundreds?",
+      "range": {
+        "startLine": 116,
+        "startChar": 11,
+        "endLine": 116,
+        "endChar": 28
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fa142f5_3684a32b",
+        "filename": "linker/linker_main.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "(same)",
+      "range": {
+        "startLine": 664,
+        "startChar": 25,
+        "endLine": 664,
+        "endChar": 29
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99266789_0254fb2e",
+        "filename": "linker/linker_main.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "(nit: we consistently use dst in bionic headers.)",
+      "range": {
+        "startLine": 74,
+        "startChar": 25,
+        "endLine": 74,
+        "endChar": 29
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aafe33b9_be1ee852",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1120,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "i don\u0027t think any of this tells us anything the names don\u0027t already? (if you haven\u0027t worked out \"phdr\" is \"program header\", you\u0027re going to struggle with almost every file in this directory :-) )",
+      "range": {
+        "startLine": 1117,
+        "startChar": 3,
+        "endLine": 1120,
+        "endChar": 29
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "216dfadc_84a31e6f",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1141,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "shouldn\u0027t this whole function be #if __aarch64__ and a no-op otherwise?",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ded4e07_96b97180",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1172,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "(same)",
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8253d874_9e5d4810",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 1201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "what\u0027s Android 14 got to do with anything? (also, prefer api levels to what have effectively become marketing names.)",
+      "range": {
+        "startLine": 1200,
+        "startChar": 43,
+        "endLine": 1201,
+        "endChar": 30
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5fbb2afb_551f11d7",
+        "filename": "linker/linker_soinfo.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-01T12:39:20Z",
+      "side": 1,
+      "message": "is it? unless we know we _have_ to support this, i\u0027d rather not...",
+      "range": {
+        "startLine": 468,
+        "startChar": 53,
+        "endLine": 469,
+        "endChar": 88
+      },
+      "revId": "93804cf115936b55765d6c750034e6b47e398dd8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
