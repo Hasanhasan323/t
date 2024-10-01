@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a481cc5_52017d89",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1096846
+      },
+      "writtenOn": "2024-10-01T16:06:29Z",
+      "side": 1,
+      "message": "\u003e can you show us the diff?\n\nhttps://paste.googleplex.com/5281416641511424?raw\u003d\nJust enum and preprocessor definitions. IIUC, that diff isn\u0027t a product of my changes -- just change in the upstream tree that hasn\u0027t been synced yet.\n\n\u003e (and does the tree still build with that diff?)\n\nI thought I tested before, but I guess not, because it doesn\u0027t build. But again, I don\u0027t think that\u0027s my fault; I think we\u0027re choking on this:\n\nhttps://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id\u003d216203bdc2280d8fc5baf60707eee2051de1426e\n\nhttps://paste.googleplex.com/5478063463989248",
+      "parentUuid": "8288f0ad_c9c6faf2",
+      "revId": "9055d64a0d016f102bf47e06cc7a538519e13a6a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "c0b9320d_52d7792c",
