@@ -191,6 +191,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "014abc71_8122ccfd",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-01T20:19:59Z",
+      "side": 1,
+      "message": "Now actually correct link https://source.android.com/docs/core/architecture/kernel/android-common#compatibility-matrix",
+      "parentUuid": "2c36e43f_c0deca42",
+      "range": {
+        "startLine": 1199,
+        "startChar": 43,
+        "endLine": 1199,
+        "endChar": 63
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c347ea77_7a5e1c22",
         "filename": "linker/linker_soinfo.cpp",
         "patchSetId": 13
