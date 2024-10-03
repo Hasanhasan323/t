@@ -213,6 +213,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de7045fc_82be1420",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-03T22:00:21Z",
+      "side": 1,
+      "message": "Done. Provided storage for the strings, which I think is preferable over having different behavior on old kernels.",
+      "parentUuid": "014abc71_8122ccfd",
+      "range": {
+        "startLine": 1199,
+        "startChar": 43,
+        "endLine": 1199,
+        "endChar": 63
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c347ea77_7a5e1c22",
@@ -274,6 +298,30 @@
       "side": 1,
       "message": "yeah, \"is there anything in Play?\" is the my problem/not my problem mark... :-)",
       "parentUuid": "2f5b9617_4ba66ba9",
+      "range": {
+        "startLine": 469,
+        "startChar": 90,
+        "endLine": 469,
+        "endChar": 97
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c4b546f_0820550b",
+        "filename": "linker/linker_soinfo.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-03T22:00:21Z",
+      "side": 1,
+      "message": "probably not. it still seems unnecessary to break apps, even if they are just for debug, if people don\u0027t update the NDK but the platform. i just talked to people who wanted to turn on memtag-globals because they didn\u0027t know the platform support wasn\u0027t there this week.",
+      "parentUuid": "c3da53ef_fa2e65ad",
       "range": {
         "startLine": 469,
         "startChar": 90,
