@@ -816,6 +816,7 @@ cc_test_library {
         "execinfo_test.cpp",
         "link_test.cpp",
         "page_size_16kib_compat_test.cpp",
+        "page_size_4kib_compat_test.cpp",
         "pthread_dlfcn_test.cpp",
     ],
     static_libs: [
@@ -972,6 +973,7 @@ cc_defaults {
         "libtest_dt_runpath_d",
         "libtest_dt_runpath_x",
         "libtest_dt_runpath_y",
+        "libtest_elf_max_page_size_16kib",
         "libtest_elf_max_page_size_4kib",
         "libtest_elftls_dynamic",
         "libtest_elftls_dynamic_filler_1",
