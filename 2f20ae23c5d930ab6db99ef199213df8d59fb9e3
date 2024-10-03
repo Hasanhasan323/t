@@ -34,6 +34,24 @@
       "parentUuid": "713f61b3_482e9c2e",
       "revId": "2f20ae23c5d930ab6db99ef199213df8d59fb9e3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22f7aff4_a19390bb",
+        "filename": "linker/testdata/elf_max_page_size.h",
+        "patchSetId": 10
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-03T20:19:47Z",
+      "side": 1,
+      "message": "Moved to bionic cts tests, and reused GetTestLibRoot()",
+      "parentUuid": "227f75e3_256d1d3f",
+      "revId": "2f20ae23c5d930ab6db99ef199213df8d59fb9e3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
