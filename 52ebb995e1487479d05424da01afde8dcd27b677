@@ -16,6 +16,24 @@
       "message": "does this make sense though? i thought (and the comment above seems to confirm) that the whole point here was that you need ld.gold to generate these, and r21 was the last NDK that had ld.gold?\n\ncertainly doesn\u0027t seem to be in r27, for example:\n```\n~/Downloads/android-ndk-r27$ find . -name *gold*\n./sources/third_party/googletest/test/googletest-output-test-golden-lin.txt\n~/Downloads/android-ndk-r27$ \n```",
       "revId": "52ebb995e1487479d05424da01afde8dcd27b677",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a4ad081_bb696cec",
+        "filename": "tests/prebuilt-elf-files/gen-libtest_invalid-local-tls.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-04T14:41:32Z",
+      "side": 1,
+      "message": "I removed the comment. I was trying to use the latest NDK and set the $CC to the values below in order to generate the shared libraries using ld.gold.\n\n```\n/usr/bin/aarch64-linux-gnu-ld.gold\n/usr/bin/ld.gold\n```\n\nthanks",
+      "parentUuid": "efbaab32_13110b6e",
+      "revId": "52ebb995e1487479d05424da01afde8dcd27b677",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
