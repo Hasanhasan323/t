@@ -34,6 +34,24 @@
       "parentUuid": "efbaab32_13110b6e",
       "revId": "52ebb995e1487479d05424da01afde8dcd27b677",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1eabbc56_93bb9f10",
+        "filename": "tests/prebuilt-elf-files/gen-libtest_invalid-local-tls.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T16:12:18Z",
+      "side": 1,
+      "message": "ah, sneaky. that _might_ be useful one day, but i suspect we\u0027ll never be back here anyway...",
+      "parentUuid": "5a4ad081_bb696cec",
+      "revId": "52ebb995e1487479d05424da01afde8dcd27b677",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
