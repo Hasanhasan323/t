@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4be0527a_c810b649",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 22
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-04T19:24:40Z",
+      "side": 1,
+      "message": "Did some changes: \n\n* don\u0027t do anything if MTE is disabled\n* remove code for is_linker, because that is very fraught; the linker relocates itself in `relocate_linker`, so any code in `soinfo::relocate` doesn\u0027t actually run",
+      "revId": "8822f4035ccdd4b2fb1f40a27666117efeb88749",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
