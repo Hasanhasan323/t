@@ -16,6 +16,24 @@
       "message": "messed up whitespace?",
       "revId": "6bd737821250f9868674638fe04cbf22e785627b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30318434_ff6f2767",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 20
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-04T17:55:32Z",
+      "side": 1,
+      "message": "ah yeah, clang-format :(",
+      "parentUuid": "4ede5f6c_3d92f5b9",
+      "revId": "6bd737821250f9868674638fe04cbf22e785627b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
