@@ -330,6 +330,30 @@
       },
       "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "777652da_cef60418",
+        "filename": "linker/linker_soinfo.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T13:48:03Z",
+      "side": 1,
+      "message": "yeah, but then we\u0027re stuck with this extra complexity (that\u0027s _probably_ never been used) basically forever... i think if we\u0027re going this way we should at least include the specific NDK version that first fixed this, so our successors in the late 2030s can reason about when they can remove this.\n\nbut i\u0027d rather just not do this and wait to have an actual motivating case.",
+      "parentUuid": "7c4b546f_0820550b",
+      "range": {
+        "startLine": 469,
+        "startChar": 90,
+        "endLine": 469,
+        "endChar": 97
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
