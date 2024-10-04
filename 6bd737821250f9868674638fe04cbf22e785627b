@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ede5f6c_3d92f5b9",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 20
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T17:53:07Z",
+      "side": 1,
+      "message": "messed up whitespace?",
+      "revId": "6bd737821250f9868674638fe04cbf22e785627b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
