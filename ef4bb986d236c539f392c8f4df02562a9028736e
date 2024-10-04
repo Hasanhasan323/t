@@ -1,0 +1,301 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcea6b99_09393902",
+        "filename": "tests/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "you\u0027re not wrong according to the ascii table, but sorting 4 before 16 probably makes more sense logically :-)",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64b0286e_3c3099bb",
+        "filename": "tests/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "|sort",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55e4158b_78ff2704",
+        "filename": "tests/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "(same)",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22bda9ca_b7f8c6d2",
+        "filename": "tests/libs/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "(see! you know 16 \u003e 4 :-) )",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f94085e6_6a270633",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "it\u0027s nothing to do with the OS, right?",
+      "range": {
+        "startLine": 31,
+        "startChar": 52,
+        "endLine": 31,
+        "endChar": 60
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1d1a17e_2fbffc81",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "since this is a fact about the library you\u0027re loading, rather than the code in the file, it probably belongs in the .h file?\n\n(and maybe add comments in the .c file pointing out the different segments, since that is something which you later rely on in court^Wtests.)",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a7395c1_1f3689b4",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "no need for distractions like this in tests. (or if there is some subtle reason why we _need_ this, add the missing comment! ReadFileToString() will read in 4KiB chunks anyway.)",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f2f8944_06d748c2",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "this seems weird? don\u0027t you want to keep going anyway, and assert after iteration finishes naturally that you didn\u0027t hit any unexpected load segments?",
+      "range": {
+        "startLine": 75,
+        "startChar": 4,
+        "endLine": 77,
+        "endChar": 5
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3f07769_ce0f22a8",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "these are only used once each, right? just use lambdas for clarity?",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "abc61a43_2a926598",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "this is a weird thing to say. don\u0027t you just mean \"will fail with ENOMEM\", since any intermediate kernel state is not observable?",
+      "range": {
+        "startLine": 102,
+        "startChar": 28,
+        "endLine": 104,
+        "endChar": 41
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b8d5b1e_09f9d758",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "it\u0027s a bit weird to ask for this in a test, since there is no RTLD_LAZY on Android...",
+      "range": {
+        "startLine": 197,
+        "startChar": 37,
+        "endLine": 197,
+        "endChar": 46
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99cab7ae_1ed90016",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "again with the 5. (and the duplication. as long as the function\u0027s void, you can have assertions in a function you call out to and share.)",
+      "range": {
+        "startLine": 207,
+        "startChar": 25,
+        "endLine": 207,
+        "endChar": 26
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc29398c_9d48e647",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "well, obviously they\u0027re not the _same_ --- you\u0027ve just mutated them. CompareVmaNamesAndRanges() or something?",
+      "range": {
+        "startLine": 229,
+        "startChar": 38,
+        "endLine": 229,
+        "endChar": 42
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d36f1884_23e89b92",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "missing preposition",
+      "range": {
+        "startLine": 231,
+        "startChar": 5,
+        "endLine": 231,
+        "endChar": 8
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1818b349_b3aa24bd",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T18:33:02Z",
+      "side": 1,
+      "message": "or just dlopen() with RTLD_NODELETE and delete all the code for this?",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
