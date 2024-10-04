@@ -16,6 +16,24 @@
       "message": "Reverted to original version of the change.\n\nWe cannot just avoid tagging the relro page (though we still probably should, because it will get file-mapped as non-PROT_MTE, so it\u0027s pointless, but that\u0027s for another day) because that doesn\u0027t avoid pointers to other tagged globals being stored there.",
       "revId": "d3c263c8776dac5047ba1c84717ef6f54c43d050",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3149790f_eae7a611",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-04T19:48:01Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "2bbfb222_df7fe5a1",
+      "revId": "d3c263c8776dac5047ba1c84717ef6f54c43d050",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
