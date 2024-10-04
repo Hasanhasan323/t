@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efbaab32_13110b6e",
+        "filename": "tests/prebuilt-elf-files/gen-libtest_invalid-local-tls.sh",
+        "patchSetId": 4
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-04T12:55:43Z",
+      "side": 1,
+      "message": "does this make sense though? i thought (and the comment above seems to confirm) that the whole point here was that you need ld.gold to generate these, and r21 was the last NDK that had ld.gold?\n\ncertainly doesn\u0027t seem to be in r27, for example:\n```\n~/Downloads/android-ndk-r27$ find . -name *gold*\n./sources/third_party/googletest/test/googletest-output-test-golden-lin.txt\n~/Downloads/android-ndk-r27$ \n```",
+      "revId": "52ebb995e1487479d05424da01afde8dcd27b677",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
