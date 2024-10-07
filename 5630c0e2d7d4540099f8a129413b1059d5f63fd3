@@ -34,6 +34,24 @@
       "parentUuid": "32fe70a8_fb0979d9",
       "revId": "5630c0e2d7d4540099f8a129413b1059d5f63fd3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f954c145_dc348656",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1021512
+      },
+      "writtenOn": "2024-10-07T04:20:53Z",
+      "side": 1,
+      "message": "Also for what it\u0027s worth, Arm does use .align 6 in Arm and Arm64 at AOR:\n\nhttps://github.com/ARM-software/optimized-routines/blob/master/string/aarch64/asmdefs.h#L62-L70\n\nhttps://github.com/ARM-software/optimized-routines/blob/master/string/arm/asmdefs.h#L448-L456",
+      "parentUuid": "e819a98e_62ac5f6f",
+      "revId": "5630c0e2d7d4540099f8a129413b1059d5f63fd3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
