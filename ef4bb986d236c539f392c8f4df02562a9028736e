@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7616db57_6e55972d",
+        "filename": "tests/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 819,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fcea6b99_09393902",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "64b0286e_3c3099bb",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f070ba09_14f231a4",
+        "filename": "tests/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64b0286e_3c3099bb",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "55e4158b_78ff2704",
@@ -48,6 +84,24 @@
       "writtenOn": "2024-10-04T18:33:02Z",
       "side": 1,
       "message": "(same)",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "34ede887_65113860",
+        "filename": "tests/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55e4158b_78ff2704",
       "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -92,6 +146,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "58b98ae2_5821f1d0",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Updated the comment to clarify the intention.",
+      "parentUuid": "f94085e6_6a270633",
+      "range": {
+        "startLine": 31,
+        "startChar": 52,
+        "endLine": 31,
+        "endChar": 60
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1d1a17e_2fbffc81",
@@ -109,6 +187,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5d4e8e0_c47fc7d6",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Removed TEST_LIB_NR_LOAD_SEGMENTS. Updated test to not depend on this",
+      "parentUuid": "f1d1a17e_2fbffc81",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4a7395c1_1f3689b4",
@@ -122,6 +218,24 @@
       "writtenOn": "2024-10-04T18:33:02Z",
       "side": 1,
       "message": "no need for distractions like this in tests. (or if there is some subtle reason why we _need_ this, add the missing comment! ReadFileToString() will read in 4KiB chunks anyway.)",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3324dff0_45c33697",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Acknowledged. Removed",
+      "parentUuid": "4a7395c1_1f3689b4",
       "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -149,6 +263,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b075719c_a7be9611",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "We only want to look at the maps between the first and last load segment of the test elf. Updated this to not depend on TEST_LIB_NR_LOAD_SEGMENTS",
+      "parentUuid": "8f2f8944_06d748c2",
+      "range": {
+        "startLine": 75,
+        "startChar": 4,
+        "endLine": 77,
+        "endChar": 5
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e3f07769_ce0f22a8",
@@ -166,6 +304,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5276053d_b57d1488",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e3f07769_ce0f22a8",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "abc61a43_2a926598",
@@ -179,6 +335,30 @@
       "writtenOn": "2024-10-04T18:33:02Z",
       "side": 1,
       "message": "this is a weird thing to say. don\u0027t you just mean \"will fail with ENOMEM\", since any intermediate kernel state is not observable?",
+      "range": {
+        "startLine": 102,
+        "startChar": 28,
+        "endLine": 104,
+        "endChar": 41
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02f7d753_23a36676",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Done. Removed kernel specifics",
+      "parentUuid": "abc61a43_2a926598",
       "range": {
         "startLine": 102,
         "startChar": 28,
@@ -212,6 +392,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "73582093_84395560",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Updated to NODELETE",
+      "parentUuid": "8b8d5b1e_09f9d758",
+      "range": {
+        "startLine": 197,
+        "startChar": 37,
+        "endLine": 197,
+        "endChar": 46
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "99cab7ae_1ed90016",
@@ -225,6 +429,30 @@
       "writtenOn": "2024-10-04T18:33:02Z",
       "side": 1,
       "message": "again with the 5. (and the duplication. as long as the function\u0027s void, you can have assertions in a function you call out to and share.)",
+      "range": {
+        "startLine": 207,
+        "startChar": 25,
+        "endLine": 207,
+        "endChar": 26
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17b2c66c_bafe02d7",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Moved to header. Changed to 2 iterations and added comment.",
+      "parentUuid": "99cab7ae_1ed90016",
       "range": {
         "startLine": 207,
         "startChar": 25,
@@ -258,6 +486,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b7df128_2b18a7f4",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fc29398c_9d48e647",
+      "range": {
+        "startLine": 229,
+        "startChar": 38,
+        "endLine": 229,
+        "endChar": 42
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d36f1884_23e89b92",
@@ -281,6 +533,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4137436f_b4e70f4f",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d36f1884_23e89b92",
+      "range": {
+        "startLine": 231,
+        "startChar": 5,
+        "endLine": 231,
+        "endChar": 8
+      },
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1818b349_b3aa24bd",
@@ -294,6 +570,24 @@
       "writtenOn": "2024-10-04T18:33:02Z",
       "side": 1,
       "message": "or just dlopen() with RTLD_NODELETE and delete all the code for this?",
+      "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01c80ca1_5fb68b16",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-08T04:15:30Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "1818b349_b3aa24bd",
       "revId": "ef4bb986d236c539f392c8f4df02562a9028736e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
