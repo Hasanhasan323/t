@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88c61692_a9249511",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-10-08T20:22:46Z",
+      "side": 1,
+      "message": "The only change is a visibility change. Maybe in the future you plan to do more, but I don\u0027t think making this library more visible is the right solution.\n\nAdding enh in case I\u0027m misreading this.",
+      "revId": "9018e5fcd19dca8024a409a7fa210e886cfcff38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
