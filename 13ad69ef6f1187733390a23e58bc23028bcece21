@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c789f49_7f95b32d",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-08T23:52:59Z",
+      "side": 1,
+      "message": "The memory for the VMA name needs to live as long as the VMA. e.g.: https://android.googlesource.com/platform/bionic/+/refs/tags/android-15.0.0_r1/libc/bionic/pthread_create.cpp#337",
+      "revId": "13ad69ef6f1187733390a23e58bc23028bcece21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e631166f_1cd64a4b",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-08T23:52:59Z",
+      "side": 1,
+      "message": "`CHECK(should_use_16kib_app_compat_);`",
+      "revId": "13ad69ef6f1187733390a23e58bc23028bcece21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
