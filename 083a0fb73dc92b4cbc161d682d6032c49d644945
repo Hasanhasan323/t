@@ -378,6 +378,30 @@
       },
       "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6e249ed_b78f5ef1",
+        "filename": "linker/linker_soinfo.cpp",
+        "patchSetId": 13
+      },
+      "lineNbr": 469,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-09T20:02:14Z",
+      "side": 1,
+      "message": "Removed. We can land this for now and reconsider after.",
+      "parentUuid": "68e99ef0_0c34b5a2",
+      "range": {
+        "startLine": 469,
+        "startChar": 90,
+        "endLine": 469,
+        "endChar": 97
+      },
+      "revId": "083a0fb73dc92b4cbc161d682d6032c49d644945",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
