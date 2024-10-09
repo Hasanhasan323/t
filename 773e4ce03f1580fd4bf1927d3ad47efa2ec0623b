@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c4e3dcc_b37b0698",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 166,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T23:28:43Z",
+      "side": 1,
+      "message": "We can include in the test name the expected result:\n\nElfAlignment16KiB_MlockSplitPaddingVmaProducesSameVmas",
+      "range": {
+        "startLine": 166,
+        "startChar": 49,
+        "endLine": 166,
+        "endChar": 69
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "5024dcd1_b2ff7b5c",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tests/page_size_4kib_compat_test.cpp",
+              "range": {
+                "startLine": 166,
+                "startChar": 0,
+                "endLine": 167,
+                "endChar": 0
+              },
+              "replacement": "TEST_F(PageSize4KiBCompatTest, ElfAlignment16KiB_MlockSplitPaddingVmas) {\n"
+            },
+            {
+              "path": "tests/page_size_4kib_compat_test.cpp",
+              "range": {
+                "startLine": 193,
+                "startChar": 0,
+                "endLine": 194,
+                "endChar": 0
+              },
+              "replacement": "TEST_F(PageSize4KiBCompatTest, ElfAlignment16KiB_MprotectSplitPaddingVmas) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "773e4ce03f1580fd4bf1927d3ad47efa2ec0623b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9afcee16_c51e904b",
+        "filename": "tests/page_size_4kib_compat_test.cpp",
+        "patchSetId": 10
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T23:28:43Z",
+      "side": 1,
+      "message": "same as above",
+      "range": {
+        "startLine": 193,
+        "startChar": 31,
+        "endLine": 193,
+        "endChar": 72
+      },
+      "revId": "773e4ce03f1580fd4bf1927d3ad47efa2ec0623b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
