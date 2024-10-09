@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "854d377c_1c847a84",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1157738
+      },
+      "writtenOn": "2024-10-09T23:58:15Z",
+      "side": 1,
+      "message": "Yes, that is correct. Security folks argued that using strings from userspace directly in the kernel is unsafe, so I had to re-implement this feature to copy the string.",
+      "parentUuid": "f1d64f9a_73cd635d",
+      "revId": "13ad69ef6f1187733390a23e58bc23028bcece21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e631166f_1cd64a4b",
