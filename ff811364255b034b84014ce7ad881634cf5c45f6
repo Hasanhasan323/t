@@ -1,0 +1,196 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b74e83c_d6237ffa",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:46:15Z",
+      "side": 1,
+      "message": "s/Firtly/Firstly",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 6
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24fd43be_30734a81",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:46:15Z",
+      "side": 1,
+      "message": "s/camptible/compatible",
+      "range": {
+        "startLine": 34,
+        "startChar": 16,
+        "endLine": 34,
+        "endChar": 25
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d18d10a2_c5d641b7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:46:15Z",
+      "side": 1,
+      "message": "s/is as/as is",
+      "range": {
+        "startLine": 41,
+        "startChar": 7,
+        "endLine": 41,
+        "endChar": 11
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cac7ba4_a4d621f2",
+        "filename": "linker/linker_phdr.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:46:15Z",
+      "side": 1,
+      "message": "I think we should define an enum for the different page sizes.",
+      "range": {
+        "startLine": 47,
+        "startChar": 42,
+        "endLine": 47,
+        "endChar": 48
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "bfde9dd0_8c3ee677",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.h",
+              "range": {
+                "startLine": 47,
+                "startChar": 0,
+                "endLine": 48,
+                "endChar": 0
+              },
+              "replacement": "#define COMPAT_PAGE_SIZE 0x1000\n"
+            }
+          ]
+        }
+      ],
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce66aabc_3762172c",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:46:15Z",
+      "side": 1,
+      "message": "I think a better name could be:\n\nare_segments_vaddr_same()",
+      "range": {
+        "startLine": 45,
+        "startChar": 19,
+        "endLine": 45,
+        "endChar": 42
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "15605fa3_724fadea",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr_16kib_compat.cpp",
+              "range": {
+                "startLine": 45,
+                "startChar": 0,
+                "endLine": 46,
+                "endChar": 0
+              },
+              "replacement": "static inline bool segment_contains_prefix(const ElfW(Phdr)* segment, const ElfW(Phdr)* prefix_segment) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "501c8f05_e292b784",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:46:15Z",
+      "side": 1,
+      "message": "If there are not relro segments, the function is always returning true. It should return false when there are not relro segments.",
+      "range": {
+        "startLine": 73,
+        "startChar": 1,
+        "endLine": 73,
+        "endChar": 14
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "593af71a_ac0f1864",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr_16kib_compat.cpp",
+              "range": {
+                "startLine": 56,
+                "startChar": 0,
+                "endLine": 57,
+                "endChar": 0
+              },
+              "replacement": "  const ElfW(Phdr)* relro \u003d nullptr;  // The first RELRO segment found.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
