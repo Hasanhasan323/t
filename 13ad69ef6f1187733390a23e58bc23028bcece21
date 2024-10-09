@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f1d64f9a_73cd635d",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-09T09:11:11Z",
+      "side": 1,
+      "message": "Hi Ryan, \n\nThanks for the reviews. \n\nI believe this is no longer the case from what I found in the kernel implementation:\n\nhttps://github.com/torvalds/linux/blob/196145c606d0f816fd3926483cb1ff87e09c2c0b/kernel/sys.c#L2351-L2367\n\n@surenb@google.com CMIW maybe that used to be the case in the old implementation? But it was changed when you upstreamed it?",
+      "parentUuid": "9c789f49_7f95b32d",
+      "revId": "13ad69ef6f1187733390a23e58bc23028bcece21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e631166f_1cd64a4b",
         "filename": "linker/linker_phdr_16kib_compat.cpp",
         "patchSetId": 2
@@ -31,6 +49,24 @@
       "writtenOn": "2024-10-08T23:52:59Z",
       "side": 1,
       "message": "`CHECK(should_use_16kib_app_compat_);`",
+      "revId": "13ad69ef6f1187733390a23e58bc23028bcece21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bf5309c_bb472410",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-09T09:11:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e631166f_1cd64a4b",
       "revId": "13ad69ef6f1187733390a23e58bc23028bcece21",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
