@@ -1,0 +1,127 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1bdfb57e_09ada049",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:04:25Z",
+      "side": 1,
+      "message": "We have been using 16384 or 0x4000 in the bionic code. Should we define a enum for page sizes instead?\n\nFor example\n\nenum PageSize {\n   PAGE_SIZE_4KiB,\n   PAGE_SIZE_16KiB,\n}\n\n\n\nhttps://cs.android.com/android/platform/superproject/main/+/main:bionic/linker/linker_phdr.cpp;l\u003d958",
+      "range": {
+        "startLine": 186,
+        "startChar": 19,
+        "endLine": 186,
+        "endChar": 25
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "ebfbdb75_d1932bea",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 186,
+                "startChar": 0,
+                "endLine": 187,
+                "endChar": 0
+              },
+              "replacement": "  if (kPageSize \u003d\u003d PAGE_SIZE_4KB \u0026\u0026 phdr_table_get_minimum_alignment(phdr_table_, phdr_num_) \u003d\u003d PAGE_SIZE_4KB) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e695c1c2_04cd5b09",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1164,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:04:25Z",
+      "side": 1,
+      "message": "For completeness, let\u0027s add\n\nshould_use_16kib_app_compat -\u003e Is the ELF being loaded in 16KiB app compat mode.",
+      "range": {
+        "startLine": 1164,
+        "startChar": 0,
+        "endLine": 1164,
+        "endChar": 81
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "7652776b_32b76e22",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 1165,
+                "startChar": 0,
+                "endLine": 1165,
+                "endChar": 0
+              },
+              "replacement": " *   should_use_16kib_app_compat -\u003e Is the ELF being loaded in 16KiB app compat mode.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e08c0373_fdc6fae0",
+        "filename": "linker/linker_phdr.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1889140
+      },
+      "writtenOn": "2024-10-09T22:04:25Z",
+      "side": 1,
+      "message": "Is this functionality affected when libraries are 4KiB elf aligned in 16kb page size kernel?",
+      "range": {
+        "startLine": 153,
+        "startChar": 0,
+        "endLine": 157,
+        "endChar": 80
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "4a159673_ebb53077",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.h",
+              "range": {
+                "startLine": 153,
+                "startChar": 0,
+                "endLine": 155,
+                "endChar": 0
+              },
+              "replacement": "int phdr_table_serialize_gnu_relro(const ElfW(Phdr)* phdr_table,\n                                   size_t phdr_count, ElfW(Addr) load_bias,\n                                   int fd, size_t* file_offset);\n"
+            }
+          ]
+        }
+      ],
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
