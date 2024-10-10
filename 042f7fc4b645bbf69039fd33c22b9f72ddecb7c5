@@ -22,6 +22,30 @@
       },
       "revId": "042f7fc4b645bbf69039fd33c22b9f72ddecb7c5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75cc32e5_e2570778",
+        "filename": "libc/include/android/versioning.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1978766
+      },
+      "writtenOn": "2024-10-10T20:41:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fda49ef6_fe1a9632",
+      "range": {
+        "startLine": 45,
+        "startChar": 14,
+        "endLine": 45,
+        "endChar": 25
+      },
+      "revId": "042f7fc4b645bbf69039fd33c22b9f72ddecb7c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
