@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fda49ef6_fe1a9632",
+        "filename": "libc/include/android/versioning.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2024-10-10T19:47:56Z",
+      "side": 1,
+      "message": "Looks like I made a typo in the godbolt link I shared - this should be just `diagnostic`.",
+      "range": {
+        "startLine": 45,
+        "startChar": 14,
+        "endLine": 45,
+        "endChar": 25
+      },
+      "revId": "042f7fc4b645bbf69039fd33c22b9f72ddecb7c5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
