@@ -90,6 +90,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4eb3334_cdcacd08",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T17:20:58Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "cba09ad9_1034f5b0",
+      "range": {
+        "startLine": 186,
+        "startChar": 19,
+        "endLine": 186,
+        "endChar": 25
+      },
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e695c1c2_04cd5b09",
