@@ -44,6 +44,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "023af778_81bbc712",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 186,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:18:09Z",
+      "side": 1,
+      "message": "I think we could do that with a follow up patch set, something like the kernel\u0027s size constants?\n\n```\nSZ_4KB  0x1000\nSZ_16KB 0x4000\n```\n\nI\u0027m concerned with reintroducing a `PAGE_SIZE*` macros, since folks historically used the `PAGE_SIZE` macro we just removed as some conveniently large value even if page size / alignment wasn\u0027t really required.",
+      "parentUuid": "1bdfb57e_09ada049",
+      "range": {
+        "startLine": 186,
+        "startChar": 19,
+        "endLine": 186,
+        "endChar": 25
+      },
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e695c1c2_04cd5b09",
         "filename": "linker/linker_phdr.cpp",
         "patchSetId": 2
