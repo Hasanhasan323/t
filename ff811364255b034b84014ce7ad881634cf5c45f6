@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0b2c499_60ff4411",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:26:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6b74e83c_d6237ffa",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 6
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "24fd43be_30734a81",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "063f3211_0ff4011c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:26:06Z",
+      "side": 1,
+      "message": "Thanks for reviews. Done",
+      "parentUuid": "24fd43be_30734a81",
+      "range": {
+        "startLine": 34,
+        "startChar": 16,
+        "endLine": 34,
+        "endChar": 25
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d18d10a2_c5d641b7",
@@ -60,6 +108,30 @@
       "writtenOn": "2024-10-09T22:46:15Z",
       "side": 1,
       "message": "s/is as/as is",
+      "range": {
+        "startLine": 41,
+        "startChar": 7,
+        "endLine": 41,
+        "endChar": 11
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63c8500f_4e966b13",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:26:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d18d10a2_c5d641b7",
       "range": {
         "startLine": 41,
         "startChar": 7,
@@ -111,6 +183,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "04a19772_30a94817",
+        "filename": "linker/linker_phdr.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:26:06Z",
+      "side": 1,
+      "message": "In different contexts the meaning of which values changes, so i\u0027d like to keep it specific to usecase.",
+      "parentUuid": "2cac7ba4_a4d621f2",
+      "range": {
+        "startLine": 47,
+        "startChar": 42,
+        "endLine": 47,
+        "endChar": 48
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce66aabc_3762172c",
@@ -152,6 +248,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e99df3b6_d61210aa",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:26:06Z",
+      "side": 1,
+      "message": "Though this can be generic I\u0027d like to keep the name since it makes it clearer to the reader we are looking for the relro prefix in a segment.",
+      "parentUuid": "ce66aabc_3762172c",
+      "range": {
+        "startLine": 45,
+        "startChar": 19,
+        "endLine": 45,
+        "endChar": 42
+      },
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "501c8f05_e292b784",
@@ -189,6 +309,30 @@
           ]
         }
       ],
+      "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "edab9915_5d611283",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:26:06Z",
+      "side": 1,
+      "message": "In this case we are ok to return true from 0 or 1 relro (at most 1). Renamed the functions to clarify it.",
+      "parentUuid": "501c8f05_e292b784",
+      "range": {
+        "startLine": 73,
+        "startChar": 1,
+        "endLine": 73,
+        "endChar": 14
+      },
       "revId": "ff811364255b034b84014ce7ad881634cf5c45f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
