@@ -107,6 +107,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f366723f_d9f5fba6",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1164,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:24:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e695c1c2_04cd5b09",
+      "range": {
+        "startLine": 1164,
+        "startChar": 0,
+        "endLine": 1164,
+        "endChar": 81
+      },
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e08c0373_fdc6fae0",
@@ -144,6 +168,30 @@
           ]
         }
       ],
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c459413_276f8839",
+        "filename": "linker/linker_phdr.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-10T00:24:21Z",
+      "side": 1,
+      "message": "We don\u0027t use this in that case. I\u0027m couldn\u0027t find any users from code search either? Maybe this can be removed @rprichard@google.com?",
+      "parentUuid": "e08c0373_fdc6fae0",
+      "range": {
+        "startLine": 153,
+        "startChar": 0,
+        "endLine": 157,
+        "endChar": 80
+      },
       "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
