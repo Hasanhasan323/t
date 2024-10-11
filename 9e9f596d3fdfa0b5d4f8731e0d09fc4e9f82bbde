@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "999c8734_dae58c2c",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-11T10:28:47Z",
+      "side": 1,
+      "message": "You are right, simplified it.",
+      "parentUuid": "b1c17860_33d3440b",
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3d0641ba_8df6b6a0",
@@ -48,6 +66,30 @@
       "writtenOn": "2024-10-11T04:27:49Z",
       "side": 1,
       "message": "compatible",
+      "range": {
+        "startLine": 86,
+        "startChar": 19,
+        "endLine": 86,
+        "endChar": 28
+      },
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98e18ac6_44bead6d",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-11T10:28:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3d0641ba_8df6b6a0",
       "range": {
         "startLine": 86,
         "startChar": 19,
@@ -75,6 +117,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4163e3d3_933f3978",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-11T10:28:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea7db188_0d217d09",
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "88bf8f41_d547acac",
@@ -88,6 +148,24 @@
       "writtenOn": "2024-10-11T04:27:49Z",
       "side": 1,
       "message": "I wonder if we could be stricter about the `relro_phdr` check: If `relro_phdr` is non-null here, then `segment_contains_prefix(first_rw, relro_phdr)` must be true (and then the check above isn\u0027t necessary). As-is, if the relro p_vaddr doesn\u0027t match any PT_LOAD R+W segment\u0027s p_vaddr, then I think we ignore the relro segment, but that should probably be an error?",
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a8d2080_b03106db",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-11T10:28:47Z",
+      "side": 1,
+      "message": "Thanks Ryan, good catch. Updated per your suggestion so that if relro is present it must be the prefix of the first RW.",
+      "parentUuid": "88bf8f41_d547acac",
       "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -123,6 +201,24 @@
           ]
         }
       ],
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c892520_154b6a66",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-11T10:28:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e059e0d9_b07a1eba",
       "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
