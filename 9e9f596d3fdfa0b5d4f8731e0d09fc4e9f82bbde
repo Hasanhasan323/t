@@ -1,0 +1,130 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1630d940_d67fdaab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-11T04:27:49Z",
+      "side": 1,
+      "message": "Looks good with some minor comments.",
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1c17860_33d3440b",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 705,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-11T04:27:49Z",
+      "side": 1,
+      "message": "It looks like `phdr_table_get_load_size` rounds `min_vaddr`/`max_vaddr` to `kPageSize`, so load_size_ will also be a multiple of `kPageSize` -- I think this line is equivalent to `load_size_ +\u003d kPageSize`?",
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d0641ba_8df6b6a0",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 86,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-11T04:27:49Z",
+      "side": 1,
+      "message": "compatible",
+      "range": {
+        "startLine": 86,
+        "startChar": 19,
+        "endLine": 86,
+        "endChar": 28
+      },
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea7db188_0d217d09",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 123,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-11T04:27:49Z",
+      "side": 1,
+      "message": "Can these also be `const ElfW(Phdr)*`? (Then maybe we wouldn\u0027t need the `const_cast`s below?)",
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88bf8f41_d547acac",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-11T04:27:49Z",
+      "side": 1,
+      "message": "I wonder if we could be stricter about the `relro_phdr` check: If `relro_phdr` is non-null here, then `segment_contains_prefix(first_rw, relro_phdr)` must be true (and then the check above isn\u0027t necessary). As-is, if the relro p_vaddr doesn\u0027t match any PT_LOAD R+W segment\u0027s p_vaddr, then I think we ignore the relro segment, but that should probably be an error?",
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e059e0d9_b07a1eba",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-11T04:27:49Z",
+      "side": 1,
+      "message": "I wonder if it\u0027d be better to use `pread64` so we don\u0027t modify the offset of the fd? (e.g. like we do in `ElfReader::ReadElfHeader`)",
+      "fixSuggestions": [
+        {
+          "fixId": "bb423df1_8c35396d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr_16kib_compat.cpp",
+              "range": {
+                "startLine": 231,
+                "startChar": 0,
+                "endLine": 237,
+                "endChar": 0
+              },
+              "replacement": "  if (pread64(fd_, start, len, offset) \u003d\u003d -1) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "9e9f596d3fdfa0b5d4f8731e0d09fc4e9f82bbde",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

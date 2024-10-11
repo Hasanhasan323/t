@@ -54,6 +54,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "85e2f675_41c19872",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-10-11T04:27:49Z",
+      "side": 1,
+      "message": "Sounds good then. I think a kernel with the 16KiB pages would also have the newer PR_SET_VMA_ANON_NAME behavior?",
+      "parentUuid": "854d377c_1c847a84",
+      "revId": "13ad69ef6f1187733390a23e58bc23028bcece21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e631166f_1cd64a4b",
