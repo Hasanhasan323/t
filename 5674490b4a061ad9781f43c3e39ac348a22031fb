@@ -242,6 +242,30 @@
       },
       "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b76256e_3bc65a32",
+        "filename": "linker/linker_phdr.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 157,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2024-10-11T08:52:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8c459413_276f8839",
+      "range": {
+        "startLine": 153,
+        "startChar": 0,
+        "endLine": 157,
+        "endChar": 80
+      },
+      "revId": "5674490b4a061ad9781f43c3e39ac348a22031fb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
