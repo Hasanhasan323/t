@@ -32,6 +32,18 @@
 
 extern "C" {
 
+DEFINE_IFUNC_FOR(memmove) {
+  __builtin_cpu_init();
+  if (__builtin_cpu_supports("avx2")) RETURN_FUNC(memmove_func_t, memmove_avx2);
+  RETURN_FUNC(memmove_func_t, memmove_generic);
+}
+MEMMOVE_SHIM()
+
+DEFINE_IFUNC_FOR(memcpy) {
+  return memmove_resolver();
+}
+MEMCPY_SHIM()
+
 DEFINE_IFUNC_FOR(memset) {
   __builtin_cpu_init();
   if (__builtin_cpu_supports("avx2")) RETURN_FUNC(memset_func_t, memset_avx2);
