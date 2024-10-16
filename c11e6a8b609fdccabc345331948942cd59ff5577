@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "56194a4d_e19b1591",
+        "filename": "libc/private/bsd_sys_param.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-16T14:49:36Z",
+      "side": 1,
+      "message": "no need for a comment -- all libc headers should start with #include \u003csys/cdefs.h\u003e anyway -- and prefer to have \u003csys/cdefs.h\u003e as the first include in the file (which admittedly papers over this kind of problem :-/).\n\ni\u0027ve sent out https://android-review.git.corp.google.com/c/platform/bionic/+/3311515 as a cleanup of that in the public headers, since we weren\u0027t even 100% correct there :-(",
+      "range": {
+        "startLine": 20,
+        "startChar": 22,
+        "endLine": 20,
+        "endChar": 42
+      },
+      "revId": "c11e6a8b609fdccabc345331948942cd59ff5577",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
