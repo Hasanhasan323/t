@@ -17,6 +17,7 @@
 #pragma once
 
 #include <inttypes.h>
+#include <sys/cdefs.h> /* __BIONIC_CAST */
 
 /* OpenBSD has these in <sys/param.h>, but "ALIGN" isn't something we want to reserve. */
 #define ALIGNBYTES (sizeof(uintptr_t) - 1)
