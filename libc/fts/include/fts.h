@@ -33,5 +33,17 @@
  * define __INTRODUCED_IN.  Stub it out.
  */
 #define __INTRODUCED_IN(x)
+
+/*
+ * Re-define __BIONIC_CAST since `cdefs.h` points somewhere else in musl,
+ * so we can't reach it, but `bsd_sys_param.h`, which is used by FTS, employs
+ * __BIONIC_CAST
+ */
+#if defined(__cplusplus)
+#define __BIONIC_CAST(_k, _t, _v) (_k<_t>(_v))
+#else
+#define __BIONIC_CAST(_k, _t, _v) ((_t)(_v))
+#endif
+
 #include <bionic/fts.h>
 #undef __INTRODUCED_IN
