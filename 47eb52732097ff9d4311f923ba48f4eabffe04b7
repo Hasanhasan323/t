@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a2be490_f9294f20",
+        "filename": "libc/include/limits.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-16T13:51:33Z",
+      "side": 1,
+      "message": "(if someone wanted an easy llvm change, adding the `|| defined(__BIONIC__)` upstream and then deleting this would be an option...)",
+      "revId": "47eb52732097ff9d4311f923ba48f4eabffe04b7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
