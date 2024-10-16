@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcc56e85_f04dfec9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-10-16T00:00:20Z",
+      "side": 1,
+      "message": "Looks like some copy-paste of other tests that wasn\u0027t strictly necessary.",
+      "revId": "87a5d209f90a2a19aca34c32fe90efc37611605f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
