@@ -16,6 +16,69 @@
       "message": "PTAL...",
       "revId": "24e127052890a40c68760a78c6be4527ff43e818",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec1b6e8d_eb9c8ec9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2024-10-17T03:52:41Z",
+      "side": 1,
+      "message": "FWIW - I just submitted a WG21 proposal to render memory_order_consume and kill_dependency useless and deprecate them. Based on a vote last time, it may now have a chance there.",
+      "revId": "24e127052890a40c68760a78c6be4527ff43e818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5b33fc5_b7a14cfd",
+        "filename": "libc/include/bits/stdatomic.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2024-10-17T03:52:41Z",
+      "side": 1,
+      "message": "It seems a little odd to just define it this way here, but have distinct values for __ATOMIC_CONSUME and __ATOMIC_ACQUIRE. This kind of assumes they\u0027re handled identically. But I can live with it.",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 137,
+        "endChar": 30
+      },
+      "revId": "24e127052890a40c68760a78c6be4527ff43e818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "849a7f69_6872a428",
+        "filename": "tests/headers/posix/stdatomic_h.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2024-10-17T03:52:41Z",
+      "side": 1,
+      "message": "Did you intend to add a kill_dependency use?",
+      "range": {
+        "startLine": 96,
+        "startChar": 3,
+        "endLine": 96,
+        "endChar": 27
+      },
+      "revId": "24e127052890a40c68760a78c6be4527ff43e818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
