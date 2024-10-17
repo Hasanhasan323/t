@@ -124,6 +124,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6f9eed0_3eb53986",
+        "filename": "libc/include/bits/stdatomic.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-17T17:34:55Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "f1677fc5_4073f029",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 137,
+        "endChar": 30
+      },
+      "revId": "24e127052890a40c68760a78c6be4527ff43e818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "849a7f69_6872a428",
