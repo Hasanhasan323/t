@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "68df3d13_13f3ac49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-17T15:51:13Z",
+      "side": 1,
+      "message": "even better, thanks!",
+      "parentUuid": "ec1b6e8d_eb9c8ec9",
+      "revId": "24e127052890a40c68760a78c6be4527ff43e818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a5b33fc5_b7a14cfd",
@@ -60,6 +78,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2722acc4_2f63e67c",
+        "filename": "libc/include/bits/stdatomic.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 137,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-17T15:51:13Z",
+      "side": 1,
+      "message": "yeah, \"isn\u0027t this weird, even though it\u0027s what clang\u0027s \u003cstdatomic.h\u003e has?\" was my main question for you.\n\nthe other thing i wasn\u0027t sure about is what to do about our glibc...\n\nif i just uncomment this, the glibc build still fails:\n```\nbionic/tests/headers/posix/stdatomic_h.c:96:7: error: call to undeclared function \u0027kill_dependency\u0027; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   96 |   i \u003d kill_dependency(i);\n```\n\niirc we (you/pirama) hacked our clang build to clobber the clang header with this header? so the \"clean\" way would be to merge the kill_dependency() addition separately, get a new prebuilt toolchain, then merge these tests.\n\nunless you/pirama strongly prefer that though, i think i\u0027ll go with just putting a `!defined(__GLIBC__)` around the test and bugjuggler a \"revert that hack\" bug on whatever the first \"natural\" toolchain update will pull this in?",
+      "parentUuid": "a5b33fc5_b7a14cfd",
+      "range": {
+        "startLine": 137,
+        "startChar": 0,
+        "endLine": 137,
+        "endChar": 30
+      },
+      "revId": "24e127052890a40c68760a78c6be4527ff43e818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "849a7f69_6872a428",
         "filename": "tests/headers/posix/stdatomic_h.c",
         "patchSetId": 1
@@ -71,6 +113,30 @@
       "writtenOn": "2024-10-17T03:52:41Z",
       "side": 1,
       "message": "Did you intend to add a kill_dependency use?",
+      "range": {
+        "startLine": 96,
+        "startChar": 3,
+        "endLine": 96,
+        "endChar": 27
+      },
+      "revId": "24e127052890a40c68760a78c6be4527ff43e818",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9345a873_b6943a6e",
+        "filename": "tests/headers/posix/stdatomic_h.c",
+        "patchSetId": 1
+      },
+      "lineNbr": 96,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-17T15:51:13Z",
+      "side": 1,
+      "message": "oops. this not compiling was how i found it was missing from our \u003cstdatomic.h\u003e :-)",
+      "parentUuid": "849a7f69_6872a428",
       "range": {
         "startLine": 96,
         "startChar": 3,
