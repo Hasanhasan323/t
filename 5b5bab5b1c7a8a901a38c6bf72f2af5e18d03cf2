@@ -16,6 +16,24 @@
       "message": "FWIW, looking at wg21.link/n4993 the C++ stadatomic.h actually is not supposed to define kill_dependency() [stdatomic.h.syn]. I guess that\u0027s irrelevant here? I\u0027ve forgotten how all the pieces fit together.",
       "revId": "5b5bab5b1c7a8a901a38c6bf72f2af5e18d03cf2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9e86aa2_dc41eb1d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2024-10-18T21:25:27Z",
+      "side": 1,
+      "message": "There are 3 different stdatomic.h - in libc++, libc and clang\u0027s internal headers.  The C++ one included in libc++ is: https://github.com/llvm/llvm-project/blob/b88d94caba518bc63c25fe476c4de3d9b0bbd2c0/libcxx/include/stdatomic.h#L4.  This change touches the libc\u0027s stdatomic.h.  In Android, we also overwrite the compiler\u0027s built-in stdatomic.h with the bionic one.",
+      "parentUuid": "cecc0c6c_134dc319",
+      "revId": "5b5bab5b1c7a8a901a38c6bf72f2af5e18d03cf2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
