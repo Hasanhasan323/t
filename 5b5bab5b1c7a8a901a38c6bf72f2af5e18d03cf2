@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cecc0c6c_134dc319",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2024-10-18T21:19:59Z",
+      "side": 1,
+      "message": "FWIW, looking at wg21.link/n4993 the C++ stadatomic.h actually is not supposed to define kill_dependency() [stdatomic.h.syn]. I guess that\u0027s irrelevant here? I\u0027ve forgotten how all the pieces fit together.",
+      "revId": "5b5bab5b1c7a8a901a38c6bf72f2af5e18d03cf2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
