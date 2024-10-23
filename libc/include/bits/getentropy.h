@@ -38,6 +38,9 @@
 
 __BEGIN_DECLS
 
+// This causes build failures in openssl
+// https://github.com/android/ndk/issues/2081
+#if __ANDROID_API__ >= 28
 /**
  * [getentropy(3)](https://man7.org/linux/man-pages/man3/getentropy.3.html) fills the given buffer
  * with random bytes.
@@ -49,5 +52,6 @@ __BEGIN_DECLS
  * See also arc4random_buf() which is available in all API levels.
  */
 __nodiscard int getentropy(void* _Nonnull __buffer, size_t __buffer_size) __INTRODUCED_IN(28);
+#endif
 
 __END_DECLS
