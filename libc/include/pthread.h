@@ -250,9 +250,23 @@ int pthread_barrierattr_destroy(pthread_barrierattr_t* _Nonnull __attr) __INTROD
 int pthread_barrierattr_getpshared(const pthread_barrierattr_t* _Nonnull __attr, int* _Nonnull __shared) __INTRODUCED_IN(24);
 int pthread_barrierattr_setpshared(pthread_barrierattr_t* _Nonnull __attr, int __shared) __INTRODUCED_IN(24);
 
+// These cause build failures in libuv. Use of these is actually guarded by the
+// existence of PTHREAD_BARRIER_SERIAL_THREAD, but hiding that alone doesn't
+// help because when that happens libuv defines polyfills which will conflict
+// with these decls. Hiding these fixes their build but keeps
+// PTHREAD_BARRIER_SERIAL_THREAD available for people calling via dlsym.
+// https://github.com/android/ndk/issues/2081
+#if __ANDROID_API__ >= 24
 int pthread_barrier_init(pthread_barrier_t* _Nonnull __barrier, const pthread_barrierattr_t* _Nullable __attr, unsigned __count) __INTRODUCED_IN(24);
+#endif
+
+#if __ANDROID_API__ >= 24
 int pthread_barrier_destroy(pthread_barrier_t* _Nonnull __barrier) __INTRODUCED_IN(24);
+#endif
+
+#if __ANDROID_API__ >= 24
 int pthread_barrier_wait(pthread_barrier_t* _Nonnull __barrier) __INTRODUCED_IN(24);
+#endif
 
 int pthread_spin_destroy(pthread_spinlock_t* _Nonnull __spinlock) __INTRODUCED_IN(24);
 int pthread_spin_init(pthread_spinlock_t* _Nonnull __spinlock, int __shared) __INTRODUCED_IN(24);
