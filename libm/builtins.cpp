@@ -14,6 +14,7 @@
  * limitations under the License.
  */
 
+#include <fenv.h>
 #include <math.h>
 
 #include "fpmath.h"
@@ -71,6 +72,23 @@ long lround(double x) { return __builtin_lround(x); }
 long lroundf(float x) { return __builtin_lroundf(x); }
 long long llround(double x) { return __builtin_llround(x); }
 long long llroundf(float x) { return __builtin_llroundf(x); }
+#endif
+
+#if defined(__riscv) && defined(__riscv_zfa)
+#error TODO: with riscv64 Zfa, nearbyint() can come from a builtin!
+#endif
+#if defined(__aarch64__)
+double nearbyint(double x) { return __builtin_nearbyint(x); }
+float nearbyintf(float x) { return __builtin_nearbyintf(x); }
+long double nearbyintl(long double x) {
+  // Save/restore the inexact flag around the call to rintl().
+  fenv_t e;
+  fegetenv(&e);
+  // volatile so clang doesn't reorder the rintl() outside the fegetenv()/fesetenv().
+  volatile long double result = rintl(x);
+  fesetenv(&e);
+  return result;
+}
 #endif
 
 #if defined(__arm__) && (__ARM_ARCH <= 7)
