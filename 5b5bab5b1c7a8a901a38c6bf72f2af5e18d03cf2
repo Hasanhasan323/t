@@ -52,6 +52,24 @@
       "parentUuid": "d9e86aa2_dc41eb1d",
       "revId": "5b5bab5b1c7a8a901a38c6bf72f2af5e18d03cf2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2c5fe33_0b2bce10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-23T14:14:08Z",
+      "side": 1,
+      "message": "(and the other part of this is the reason why we have our own stdatomic.h rather than using the clang one --- we basically start with a \"if c++ and \u003catomic\u003e is available, use that instead\". though i wonder why we don\u0027t then just #include_next the clang one for the else case?)",
+      "parentUuid": "51a017f7_62468b4d",
+      "revId": "5b5bab5b1c7a8a901a38c6bf72f2af5e18d03cf2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
