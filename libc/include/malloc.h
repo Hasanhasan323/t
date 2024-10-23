@@ -76,6 +76,9 @@ __nodiscard void* _Nullable calloc(size_t __item_count, size_t __item_size) __ma
  */
 __nodiscard void* _Nullable realloc(void* _Nullable __ptr, size_t __byte_count) __BIONIC_ALLOC_SIZE(2);
 
+// This causes issues with a polyfill in libconfuse
+// https://github.com/android/ndk/issues/2081
+#if __ANDROID_API__ >= 29
 /**
  * [reallocarray(3)](https://man7.org/linux/man-pages/man3/realloc.3.html) resizes
  * allocated memory on the heap.
@@ -87,18 +90,7 @@ __nodiscard void* _Nullable realloc(void* _Nullable __ptr, size_t __byte_count) 
  * memory on success and returns a null pointer and sets `errno` on failure
  * (but see the notes for malloc()).
  */
-#if __ANDROID_API__ >= 29
-__nodiscard void* _Nullable reallocarray(void* _Nullable __ptr, size_t __item_count, size_t __item_size) __BIONIC_ALLOC_SIZE(2, 3) __INTRODUCED_IN(29);
-#else
-#include <errno.h>
-static __inline __nodiscard void* _Nullable reallocarray(void* _Nullable __ptr, size_t __item_count, size_t __item_size) {
-  size_t __new_size;
-  if (__builtin_mul_overflow(__item_count, __item_size, &__new_size)) {
-    errno = ENOMEM;
-    return NULL;
-  }
-  return realloc(__ptr, __new_size);
-}
+__nodiscard void* _Nullable reallocarray(void* _Nullable __ptr, size_t __item_count, size_t __item_size) __BIONIC_ALLOC_SIZE(2, 3) __wur __INTRODUCED_IN(29);
 #endif
 
 /**
