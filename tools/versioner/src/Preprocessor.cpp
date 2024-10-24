@@ -180,7 +180,7 @@ static std::string generateGuardCondition(const DeclarationAvailability& avail) 
       return "";
     }
 
-    return "__ANDROID_API__ >= "s + std::to_string(avail.global_availability.introduced);
+    return "__BIONIC_AVAILABILITY_GUARD("s + std::to_string(avail.global_availability.introduced) + ")"s;
   }
 
   for (const auto& it : arch_sets) {

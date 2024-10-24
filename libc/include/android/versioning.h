@@ -29,6 +29,8 @@
 #define __VERSIONER_NO_GUARD __attribute__((__annotate__("versioner_no_guard")))
 #define __VERSIONER_FORTIFY_INLINE __attribute__((__annotate__("versioner_fortify_inline")))
 
+#define __BIONIC_AVAILABILITY_GUARD(api_level) 1
+
 #else
 
 // When headers are not processed by the versioner (i.e. compiled into object files),

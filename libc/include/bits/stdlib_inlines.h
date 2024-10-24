@@ -31,6 +31,8 @@
 #include <xlocale.h>
 #include <sys/cdefs.h>
 
+#if !defined(__BIONIC_VERSIONER)
+
 #if !defined(__BIONIC_STDLIB_INLINE)
 #define __BIONIC_STDLIB_INLINE static __inline
 #endif
@@ -46,3 +48,4 @@ __BIONIC_STDLIB_INLINE float strtof_l(const char* _Nonnull __s, char* _Nullable 
 }
 
 __END_DECLS
+#endif
