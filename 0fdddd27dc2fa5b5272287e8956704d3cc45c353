@@ -16,6 +16,24 @@
       "message": "Looks like the warning needs to be ignored at the place where the macro chain was originally expanded from and we cannot `#pragma` around the `__INTRODUCED_IN`: https://godbolt.org/z/Pz39o6oEc.  My original godbolt reproducer had a typo (`#pragma clang diagnostics`) that made it seemingly work.\n\nLet\u0027s just disable `-Wc23-extensions` globally for now and work to removing all the `-pedantic` in the build rules before turning it back on.",
       "revId": "0fdddd27dc2fa5b5272287e8956704d3cc45c353",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "008bce38_91115013",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1978766
+      },
+      "writtenOn": "2024-10-24T18:28:08Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "e4f6515e_df775c4f",
+      "revId": "0fdddd27dc2fa5b5272287e8956704d3cc45c353",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
