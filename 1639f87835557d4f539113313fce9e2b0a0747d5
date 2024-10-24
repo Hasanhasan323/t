@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6907fa0_3ca1886d",
+        "filename": "libc/include/pthread.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-24T14:13:43Z",
+      "side": 1,
+      "message": "how does that work? maybe i don\u0027t understand cmake well enough, but i don\u0027t see anything in the cmake, and the code seems to just check the PTHREAD_BARRIER_SERIAL_THREAD macro instead?\n\nhttps://source.corp.google.com/piper///depot/google3/third_party/libuv/include/uv/unix.h;l\u003d143?q\u003dbarrier\u0026ss\u003dpiper%2FGoogle%2FPiper:google3%2Fthird_party%2Flibuv%2F",
+      "revId": "1639f87835557d4f539113313fce9e2b0a0747d5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
