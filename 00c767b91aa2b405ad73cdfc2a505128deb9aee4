@@ -16,6 +16,24 @@
       "message": "this really points out the arbitrariness here... are we sure we don\u0027t want to just do them all?\n\ni guess the benefit of _not_ doing ones we\u0027re not forced to is better compiler error messages (at least for non-autoconf stuff)?",
       "revId": "00c767b91aa2b405ad73cdfc2a505128deb9aee4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a72bb019_d5453771",
+        "filename": "libc/include/stdio.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-10-24T19:04:19Z",
+      "side": 1,
+      "message": "Given how few I had to re-hide to get vcpkg\u0027s corpus working, idk why we\u0027d re-hide all of them. It seems like we can keep most of them exposed, and then for those functions users get better error messages when they use them wrong, and have the opportunity to use them via `__builtin_available()` when needed. It also helps us stop the bleeding now. If we unhide all the unproblematic ones, it\u0027ll help prevent people from making _new_ problems.",
+      "parentUuid": "3048983a_cae107d8",
+      "revId": "00c767b91aa2b405ad73cdfc2a505128deb9aee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
