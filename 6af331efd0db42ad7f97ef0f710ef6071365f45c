@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7a5c060_7bbc9ede",
+        "filename": "libc/include/error.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-24T13:58:47Z",
+      "side": 1,
+      "message": "do each one separately, rather than a block? easier to reason about additions/removals that way, and easier to see.",
+      "revId": "6af331efd0db42ad7f97ef0f710ef6071365f45c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
