@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d0e64e0_d3b993be",
+        "filename": "libc/include/ifaddrs.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-24T14:09:18Z",
+      "side": 1,
+      "message": "(same comment about preferring two #ifs)",
+      "revId": "68aadc89a8ec0a8a93f4f39cbe4851a611b63e37",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
