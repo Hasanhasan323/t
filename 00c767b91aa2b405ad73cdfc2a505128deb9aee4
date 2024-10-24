@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3048983a_cae107d8",
+        "filename": "libc/include/stdio.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-24T14:00:48Z",
+      "side": 1,
+      "message": "this really points out the arbitrariness here... are we sure we don\u0027t want to just do them all?\n\ni guess the benefit of _not_ doing ones we\u0027re not forced to is better compiler error messages (at least for non-autoconf stuff)?",
+      "revId": "00c767b91aa2b405ad73cdfc2a505128deb9aee4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
