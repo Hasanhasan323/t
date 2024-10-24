@@ -302,6 +302,10 @@ static bool process_relocation_impl(Relocator& relocator, const rel_t& reloc) {
     }
   }
 
+  // Address is fixed on-the-fly instead of modifying SYMTAB.
+  sym_addr = segmentmover_fix(sym_addr);
+  const_cast<void*&>(rel_target) = segmentmover_fix(rel_target);
+
   if constexpr (IsGeneral || Mode == RelocMode::JumpTable) {
     if (r_type == R_GENERIC_JUMP_SLOT) {
       count_relocation_if<IsGeneral>(kRelocAbsolute);

@@ -73,6 +73,11 @@ class ElfReader {
   ElfW(Addr) compat_relro_size() const { return compat_relro_size_; }
 
  private:
+#if defined(__aarch64__)
+  bool MoveMovable();
+  ElfW(Xword) GetSectionAlignment(ElfW(Addr) addr, ElfW(Xword) sz);
+
+#endif
   [[nodiscard]] bool ReadElfHeader();
   [[nodiscard]] bool VerifyElfHeader();
   [[nodiscard]] bool ReadProgramHeaders();

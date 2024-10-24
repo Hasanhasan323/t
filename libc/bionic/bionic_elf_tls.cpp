@@ -55,8 +55,9 @@ __LIBC_HIDDEN__ _Atomic(size_t) __libc_tls_generation_copy = SIZE_MAX;
 
 // Search for a TLS segment in the given phdr table. Returns true if it has a
 // TLS segment and false otherwise.
-bool __bionic_get_tls_segment(const ElfW(Phdr)* phdr_table, size_t phdr_count,
-                              ElfW(Addr) load_bias, TlsSegment* out) {
+bool __bionic_get_tls_segment(const ElfW(Phdr) * phdr_table, size_t phdr_count,
+                              ElfW(Addr) load_bias, TlsSegment* out,
+                              segment_fixer_functype segment_fixer) {
   for (size_t i = 0; i < phdr_count; ++i) {
     const ElfW(Phdr)& phdr = phdr_table[i];
     if (phdr.p_type == PT_TLS) {
@@ -67,10 +68,11 @@ bool __bionic_get_tls_segment(const ElfW(Phdr)* phdr_table, size_t phdr_count,
                   .align =
                       TlsAlign{
                           .value = phdr.p_align ?: 1,  // 0 means "no alignment requirement"
-                          .skew = phdr.p_vaddr % MAX(1, phdr.p_align),
+                          .skew = (segment_fixer(load_bias + phdr.p_vaddr) - load_bias) %
+                                  MAX(1, phdr.p_align),
                       },
               },
-          .init_ptr = reinterpret_cast<void*>(load_bias + phdr.p_vaddr),
+          .init_ptr = reinterpret_cast<void*>(segment_fixer(load_bias + phdr.p_vaddr)),
           .init_size = phdr.p_filesz,
       };
       return true;

@@ -128,6 +128,11 @@ static void apply_gnu_relro() {
   }
 }
 
+// Segments are not moved in static executables, so we return the input value unchanged.
+ElfW(Addr) segment_fix_static(ElfW(Addr) p) {
+  return p;
+}
+
 static void layout_static_tls(KernelArgumentBlock& args) {
   StaticTlsLayout& layout = __libc_shared_globals()->static_tls_layout;
   layout.reserve_bionic_tls();
@@ -138,7 +143,7 @@ static void layout_static_tls(KernelArgumentBlock& args) {
 
   static TlsModule mod;
   TlsModules& modules = __libc_shared_globals()->tls_modules;
-  if (__bionic_get_tls_segment(phdr_start, phdr_ct, 0, &mod.segment)) {
+  if (__bionic_get_tls_segment(phdr_start, phdr_ct, 0, &mod.segment, segment_fix_static)) {
     if (!__bionic_check_tls_align(mod.segment.aligned_size.align.value)) {
       async_safe_fatal("error: TLS segment alignment in \"%s\" is not a power of 2: %zu\n",
                        progname, mod.segment.aligned_size.align.value);

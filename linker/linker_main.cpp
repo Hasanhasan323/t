@@ -553,7 +553,8 @@ static void set_bss_vma_name(soinfo* si) {
     if (phdr->p_type != PT_LOAD) {
       continue;
     }
-
+    // As long as only shared libraries are compiled with force-GOT flag, no need to fix these
+    // addresses.
     ElfW(Addr) seg_start = phdr->p_vaddr + si->load_bias;
     ElfW(Addr) seg_page_end = page_end(seg_start + phdr->p_memsz);
     ElfW(Addr) seg_file_end = page_end(seg_start + phdr->p_filesz);
@@ -777,6 +778,11 @@ __linker_init_post_relocation(KernelArgumentBlock& args, soinfo& tmp_linker_so) 
 
   // Initialize the linker's own global variables
   tmp_linker_so.call_constructors();
+
+#if defined(__aarch64__)
+  // Segment mover data structure depends on heap usage, so cannot be initialized earlier.
+  segmentmover_enable();
+#endif
 
   // Setting the linker soinfo's soname can allocate heap memory, so delay it until here.
   for (const ElfW(Dyn)* d = tmp_linker_so.dynamic; d->d_tag != DT_NULL; ++d) {

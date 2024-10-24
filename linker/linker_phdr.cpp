@@ -36,6 +36,8 @@
 #include <sys/stat.h>
 #include <unistd.h>
 
+#include <map>
+
 #include "linker.h"
 #include "linker_debug.h"
 #include "linker_dlwarning.h"
@@ -51,6 +53,8 @@
 
 #include <android-base/file.h>
 #include <android-base/properties.h>
+
+#include "platform/bionic/page.h"
 
 static int GetTargetElfMachine() {
 #if defined(__arm__)
@@ -145,6 +149,194 @@ static int GetTargetElfMachine() {
 
 static const size_t kPageSize = page_size();
 
+#if defined(__aarch64__)
+struct segment_target {
+  ElfW(Addr) vaddr_to;
+  ElfW(Xword) sz;
+};
+
+// Class to manage movable segments.
+class SegmentMover {
+ private:
+  static inline ElfW(Addr) align(ElfW(Addr) addr, ElfW(Xword) alignment) {
+    return (addr + alignment - 1u) & ~(alignment - 1u);
+  }
+  std::map<ElfW(Addr), segment_target> vaddr_map;
+
+  // 1 Mbyte of allocated address space should be sufficient, given that the use-case
+  // is a lot of small segments from various libraries
+  static constexpr size_t reserved_address_size = 1u << 20;
+  ElfW(Addr) next_address;
+  ElfW(Addr) end_allocated_address;
+  ElfW(Addr) reserved_end;
+
+  // This variable prevents vaddr_map from being initialized and used too early.
+  static bool is_usable;
+
+  void record_new_vaddr(ElfW(Addr) from, ElfW(Addr) to, ElfW(Xword) sz) {
+    auto r = vaddr_map.insert({from, {to, sz}});
+    if (!r.second) {
+      DL_WARN("duplicate vaddr_map key %p", reinterpret_cast<void*>(from));
+    }
+  }
+
+  SegmentMover() {
+    void* base_address =
+        mmap(nullptr, reserved_address_size, PROT_NONE, MAP_ANONYMOUS | MAP_PRIVATE, -1, 0);
+    if (MAP_FAILED == base_address) {
+      DL_WARN("Cannot reserve memory for moved segments.");
+      next_address = end_allocated_address = ElfW(Addr)(nullptr);
+      return;
+    }
+    next_address = end_allocated_address = ElfW(Addr)(base_address);
+    reserved_end = ElfW(Addr)(base_address) + reserved_address_size;
+  }
+
+  ElfW(Addr) do_alloc(ElfW(Xword) sz, ElfW(Addr) vaddr_from, ElfW(Xword) section_alignment) {
+    if (!next_address) {
+      DL_WARN("no allocated space");
+      return ElfW(Addr)(nullptr);
+    }
+
+    ElfW(Addr) next_address_aligned = align(next_address, section_alignment);
+    ElfW(Addr) new_address = next_address_aligned + sz;
+    if (new_address > reserved_end) {
+      DL_WARN("allocated space not enough for %llu", sz);
+      return ElfW(Addr)(nullptr);
+    }
+    ElfW(Addr) new_alloc_address = page_end(new_address);
+    if (new_alloc_address > end_allocated_address) {
+      void* mmap_ret = mmap(reinterpret_cast<void*>(end_allocated_address),
+                            size_t(new_alloc_address - end_allocated_address),
+                            PROT_READ | PROT_WRITE, MAP_FIXED | MAP_ANONYMOUS | MAP_PRIVATE, -1, 0);
+      if (mmap_ret == MAP_FAILED) {
+        DL_WARN("mmap (alloc) failed for %p-%p size=%zu",
+                reinterpret_cast<void*>(end_allocated_address),
+                reinterpret_cast<void*>(new_alloc_address),
+                size_t(new_alloc_address - end_allocated_address));
+        return ElfW(Addr)(nullptr);
+      }
+      prctl(PR_SET_VMA, PR_SET_VMA_ANON_NAME, mmap_ret,
+            size_t(new_alloc_address - end_allocated_address), "moved_segment");
+      end_allocated_address = new_alloc_address;
+    }
+
+    record_new_vaddr(vaddr_from, next_address_aligned, sz);
+    next_address = new_address;
+
+    return next_address_aligned;
+  }
+
+  ElfW(Addr) do_fix_vaddr(ElfW(Addr) addr) {
+    auto it = vaddr_map.upper_bound(addr);
+    if (it != vaddr_map.begin()) {
+      --it;
+      if (it->first <= addr && addr < it->first + it->second.sz) {
+        return addr - it->first + it->second.vaddr_to;
+      }
+    }
+    return addr;
+  }
+
+  // This method returns the non-moved parts of a memory range in list of address (beginning and
+  // end) pairs. Starting from range_begin the moved segments are iteratively removed from the input
+  // until range_end.
+  std::vector<std::pair<ElfW(Addr), ElfW(Addr)>> do_filter_vaddr_range(ElfW(Addr) range_begin,
+                                                                       ElfW(Addr) range_end) {
+    std::vector<std::pair<ElfW(Addr), ElfW(Addr)>> result;
+
+    // look up the first segment starting after "range_begin"
+    auto it = vaddr_map.upper_bound(range_begin);
+    if (it != vaddr_map.begin()) {
+      // previous segment potentially includes "range_begin"
+      auto prev_it = std::prev(it);
+
+      // end of the last memory page of the segment
+      ElfW(Addr) moved_end_addr = page_end(prev_it->first + prev_it->second.sz);
+
+      // check if segment and range overlap
+      if (moved_end_addr > range_begin) {
+        // subtract this part: shift "range_begin" to the end of the segment
+        range_begin = moved_end_addr;
+      }
+    }
+
+    // loop until the remaining range becomes empty, i. e. the whole input range has been processed
+    while (range_begin < range_end) {
+      // all moved segment has been considered
+      if (it == vaddr_map.end()) {
+        result.emplace_back(range_begin, range_end);
+        return result;
+      }
+
+      // end of the last memory page of the segment
+      ElfW(Addr) moved_end_addr = page_end(it->first + it->second.sz);
+
+      // check if the range has part before the segment
+      if (range_begin < it->first) {
+        // record the non-moved range from "range_begin" to the beginning of the moved part
+        result.emplace_back(range_begin, std::min(it->first, range_end));
+      }
+      // shift "range_begin" to the end of the moved part
+      range_begin = moved_end_addr;
+
+      // process next moved segment
+      ++it;
+    }
+    return result;
+  }
+
+  static SegmentMover& get() {
+    static SegmentMover segment_mover;
+    return segment_mover;
+  }
+
+ public:
+  static ElfW(Addr) alloc(ElfW(Xword) sz, ElfW(Addr) vaddr_from, ElfW(Xword) section_alignment) {
+    if (!SegmentMover::is_usable) {
+      DL_WARN("segment mover alloc called too soon");
+      return ElfW(Addr)(nullptr);
+    }
+
+    SegmentMover& segment_mover = SegmentMover::get();
+    auto vaddr_to = segment_mover.do_alloc(sz, vaddr_from, section_alignment);
+    return vaddr_to;
+  }
+
+  static ElfW(Addr) fix_vaddr(ElfW(Addr) addr) {
+    if (!SegmentMover::is_usable) {
+      return addr;
+    }
+    return SegmentMover::get().do_fix_vaddr(addr);
+  }
+
+  static std::vector<std::pair<ElfW(Addr), ElfW(Addr)>> filter_vaddr_range(ElfW(Addr) range_begin,
+                                                                           ElfW(Addr) range_end) {
+    if (!SegmentMover::is_usable) {
+      return {{range_begin, range_end}};
+    }
+    return SegmentMover::get().do_filter_vaddr_range(range_begin, range_end);
+  }
+
+  // must be called after memory (globals, heap) initialization
+  static void enable() { is_usable = true; }
+};
+
+// This is initialized to false and remains false until the heap becomes usable.
+bool SegmentMover::is_usable = false;
+void segmentmover_enable() {
+  SegmentMover::enable();
+}
+
+ElfW(Addr) segmentmover_fix(ElfW(Addr) addr) {
+  return SegmentMover::fix_vaddr(addr);
+}
+#else
+ElfW(Addr) segmentmover_fix(ElfW(Addr) addr) {
+  return addr;
+}
+#endif
+
 /*
  * Generic PMD size calculation:
  *    - Each page table (PT) is of size 1 page.
@@ -209,6 +401,9 @@ bool ElfReader::Load(address_space_params* address_space) {
       did_load_ =
           (phdr_table_protect_segments(phdr_table_, phdr_num_, load_bias_, should_pad_segments_,
                                        should_use_16kib_app_compat_, &note_gnu_property_) == 0);
+    }
+    if (did_load_) {
+      did_load_ = MoveMovable();
     }
 #endif
   }
@@ -1400,12 +1595,23 @@ static int _phdr_table_set_gnu_relro_prot(const ElfW(Phdr)* phdr_table, size_t p
     _extend_gnu_relro_prot_end(phdr, phdr_table, phdr_count, load_bias, &seg_page_end,
                                should_pad_segments, should_use_16kib_app_compat);
 
+#if defined(__aarch64__)
+    auto prot_segments = SegmentMover::filter_vaddr_range(seg_page_start, seg_page_end);
+    for (std::pair<ElfW(Addr), ElfW(Addr)> prot_seg : prot_segments) {
+      int ret = mprotect(reinterpret_cast<void*>(prot_seg.first), prot_seg.second - prot_seg.first,
+                         prot_flags);
+      if (ret < 0) {
+        return -1;
+      }
+    }
+#else
     int ret = mprotect(reinterpret_cast<void*>(seg_page_start),
                        seg_page_end - seg_page_start,
                        prot_flags);
     if (ret < 0) {
       return -1;
     }
+#endif
   }
   return 0;
 }
@@ -1712,6 +1918,48 @@ bool ElfReader::FindGnuPropertySection() {
 #endif
   return true;
 }
+
+#if defined(__aarch64__)
+bool ElfReader::MoveMovable() {
+  const ElfW(Phdr)* phdr_limit = phdr_table_ + phdr_num_;
+
+  // If there is a PT_PHDR, use it directly.
+  for (const ElfW(Phdr)* phdr = phdr_table_; phdr < phdr_limit; ++phdr) {
+    if (phdr->p_flags & PF_ARM_RELOCDATA) {
+      ElfW(Addr) addr = load_bias_ + phdr->p_vaddr;
+      ElfW(Addr) seg_mem_page_end = page_end(addr + phdr->p_memsz);
+      ElfW(Addr) seg_file_page_end = page_end(addr + phdr->p_filesz);
+      // should not be a problem if more pages are needed for p_memsz than p_filesz
+      if (seg_mem_page_end > seg_file_page_end) {
+        DL_WARN("moving segment having more total pages than file-backed");
+      }
+
+      ElfW(Xword) section_alignment = GetSectionAlignment(addr, phdr->p_memsz);
+      auto new_addr = SegmentMover::alloc(phdr->p_memsz, addr, section_alignment);
+      if (new_addr != ElfW(Addr)(nullptr)) {
+        memcpy(reinterpret_cast<void*>(new_addr), reinterpret_cast<void*>(addr), phdr->p_memsz);
+        munmap(reinterpret_cast<void*>(addr), phdr->p_memsz);
+      }
+    }
+  }
+
+  return true;
+}
+
+ElfW(Xword) ElfReader::GetSectionAlignment(ElfW(Addr) addr, ElfW(Xword) sz) {
+  ElfW(Xword) alignment = 1u;
+  ElfW(Addr) end_addr = addr + sz;
+
+  for (size_t i = 0u; i < shdr_num_; ++i) {
+    ElfW(Addr) s_addr = shdr_table_[i].sh_addr + load_bias_;
+    if (addr <= s_addr && s_addr < end_addr) {
+      alignment = std::max(alignment, shdr_table_[i].sh_addralign);
+    }
+  }
+  return alignment;
+}
+
+#endif
 
 // Ensures that our program header is actually within a loadable
 // segment. This should help catch badly-formed ELF files that

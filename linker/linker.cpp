@@ -861,16 +861,21 @@ soinfo* find_containing_library(const void* p) {
   // them so that the bounds check succeeds.
   ElfW(Addr) address = reinterpret_cast<ElfW(Addr)>(untag_address(p));
   for (soinfo* si = solist_get_head(); si != nullptr; si = si->next) {
+    // this condition is not valid if segments might be moved
+#if !defined(__aarch64__)
     if (address < si->base || address - si->base >= si->size) {
       continue;
     }
-    ElfW(Addr) vaddr = address - si->load_bias;
+#endif
     for (size_t i = 0; i != si->phnum; ++i) {
       const ElfW(Phdr)* phdr = &si->phdr[i];
       if (phdr->p_type != PT_LOAD) {
         continue;
       }
-      if (vaddr >= phdr->p_vaddr && vaddr < phdr->p_vaddr + phdr->p_memsz) {
+
+      // Virtual address should be fixed in case the segment is moved.
+      const ElfW(Addr) segment_vaddr = segmentmover_fix(phdr->p_vaddr + si->load_bias);
+      if (address >= segment_vaddr && address < segment_vaddr + phdr->p_memsz) {
         return si;
       }
     }
@@ -2374,6 +2379,7 @@ bool do_dlsym(void* handle,
       } else {
         *symbol = reinterpret_cast<void*>(found->resolve_symbol_address(sym));
       }
+      *symbol = segmentmover_fix(*symbol);
       failure_guard.Disable();
       LD_LOG(kLogDlsym,
              "... dlsym successful: sym_name=\"%s\", sym_ver=\"%s\", found in=\"%s\", address=%p",
@@ -2803,16 +2809,17 @@ bool soinfo::lookup_version_info(const VersionTracker& version_tracker, ElfW(Wor
 }
 
 static void apply_relr_reloc(ElfW(Addr) offset, ElfW(Addr) load_bias, bool has_memtag_globals) {
-  ElfW(Addr) destination = offset + load_bias;
+  ElfW(Addr) destination = segmentmover_fix(offset + load_bias);
   if (!has_memtag_globals) {
-    *reinterpret_cast<ElfW(Addr)*>(destination) += load_bias;
+    *reinterpret_cast<ElfW(Addr)*>(destination) =
+        segmentmover_fix(*reinterpret_cast<ElfW(Addr)*>(destination) + load_bias);
     return;
   }
 
   ElfW(Addr)* tagged_destination =
       reinterpret_cast<ElfW(Addr)*>(get_tagged_address(reinterpret_cast<void*>(destination)));
-  ElfW(Addr) tagged_value = reinterpret_cast<ElfW(Addr)>(
-      get_tagged_address(reinterpret_cast<void*>(*tagged_destination + load_bias)));
+  ElfW(Addr) tagged_value = reinterpret_cast<ElfW(Addr)>(get_tagged_address(
+      reinterpret_cast<void*>(segmentmover_fix(*tagged_destination + load_bias))));
   *tagged_destination = tagged_value;
 }
 
@@ -2887,7 +2894,7 @@ bool soinfo::prelink_image(bool dlext_use_relro) {
 #endif
 
   TlsSegment tls_segment;
-  if (__bionic_get_tls_segment(phdr, phnum, load_bias, &tls_segment)) {
+  if (__bionic_get_tls_segment(phdr, phnum, load_bias, &tls_segment, segmentmover_fix)) {
     // The loader does not (currently) support ELF TLS, so it shouldn't have
     // a TLS segment.
     CHECK(!relocating_linker && "TLS not supported in loader");
