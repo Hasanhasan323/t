@@ -1646,7 +1646,8 @@ cc_library {
     llndk: {
         symbol_file: "libc.map.txt",
         export_headers_as_system: true,
-        export_llndk_headers: ["libc_headers"],
+        export_preprocessed_headers: ["include"],
+        export_llndk_headers: ["libc_uapi_headers"],
     },
 }
 
