@@ -190,3 +190,12 @@ struct platform_properties {
   bool bti_supported = false;
 #endif
 };
+
+ElfW(Addr) segmentmover_fix(ElfW(Addr) addr);
+inline void* segmentmover_fix(const void* addr) {
+  return reinterpret_cast<void*>(
+      segmentmover_fix(reinterpret_cast<ElfW(Addr)>(const_cast<void*>(addr))));
+}
+#if defined(__aarch64__)
+void segmentmover_enable();
+#endif

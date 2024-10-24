@@ -64,8 +64,11 @@ struct TlsSegment {
   size_t init_size = 0;
 };
 
-__LIBC_HIDDEN__ bool __bionic_get_tls_segment(const ElfW(Phdr)* phdr_table, size_t phdr_count,
-                                              ElfW(Addr) load_bias, TlsSegment* out);
+using segment_fixer_functype = ElfW(Addr)(ElfW(Addr));
+
+__LIBC_HIDDEN__ bool __bionic_get_tls_segment(const ElfW(Phdr) * phdr_table, size_t phdr_count,
+                                              ElfW(Addr) load_bias, TlsSegment* out,
+                                              segment_fixer_functype segment_fixer);
 
 __LIBC_HIDDEN__ bool __bionic_check_tls_align(size_t align);
 

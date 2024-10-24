@@ -566,6 +566,7 @@ typedef struct {
 #define	PF_R		0x4		/* Readable. */
 #define	PF_MASKOS	0x0ff00000	/* Operating system-specific. */
 #define	PF_MASKPROC	0xf0000000	/* Processor-specific. */
+#define	PF_ARM_RELOCDATA	0x08000000  /* Movable segment. */
 
 /* Extended program header index. */
 #define	PN_XNUM		0xffff
