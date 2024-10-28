@@ -52,6 +52,24 @@
       "parentUuid": "20543e67_1ed7919d",
       "revId": "8219e2f83c7098f35c7d278142bcd55ea552b955",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6d08779_c62d19cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-28T19:29:09Z",
+      "side": 1,
+      "message": "(ps3 uses __has_include_next() to work \"either way round\", on the assumption that making the OS build behave the same as the NDK is non-trivial...)",
+      "parentUuid": "25be7174_228266b0",
+      "revId": "8219e2f83c7098f35c7d278142bcd55ea552b955",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
