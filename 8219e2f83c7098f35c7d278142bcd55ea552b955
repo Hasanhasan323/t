@@ -70,6 +70,24 @@
       "parentUuid": "25be7174_228266b0",
       "revId": "8219e2f83c7098f35c7d278142bcd55ea552b955",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d4632f9_25a0e2a7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-29T15:45:33Z",
+      "side": 1,
+      "message": "merging with the ambidextrous workaround for now. let me know ccross/pirama if you think there\u0027s a bug to be filed here, or this is just \"sorry, that\u0027s how it is\".",
+      "parentUuid": "b6d08779_c62d19cf",
+      "revId": "8219e2f83c7098f35c7d278142bcd55ea552b955",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
