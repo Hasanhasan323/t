@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38d5f66d_23a60869",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-30T13:40:44Z",
+      "side": 1,
+      "message": "i remain unconvinced that having LTO off in libm isn\u0027t a feature...\n```\nbionic/tests/math_test.cpp:(1116) Failure in test math_h.nearbyint\nValue of: (fetestexcept((0x01 | 0x02 | 0x04 | 0x08 | 0x10 | 0x20)) \u0026 0x20) \u003d\u003d 0\n  Actual: false\nExpected: true\nmath_h.nearbyint exited with exitcode 1.\n```\n\"here be dragons\" ... i think a lot of this code only works because it manages to _avoid_ compiler optimizations, and there are a lot of random hacks to prevent the compiler from being too \"clever\", and no reason to think that linker optimizations would be less problematic :-)",
+      "revId": "3a4affbdafcfacf22fbc4e36e45d3932f481c001",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
