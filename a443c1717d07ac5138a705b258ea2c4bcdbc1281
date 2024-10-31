@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d93abf2_f665f8bd",
+        "filename": "libc/bionic/libc_init_static.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-10-31T20:28:54Z",
+      "side": 1,
+      "message": "I do not like this juggling of initial_memtag_* variables. How about we set initial_memtag_stack_abi in the linker and in libc_init_mte to indicate that stack has been requested; and then \"promote\" it to initial_memtag_stack if, additionally, mte is enabled in the process?",
+      "revId": "a443c1717d07ac5138a705b258ea2c4bcdbc1281",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
