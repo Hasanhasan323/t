@@ -86,6 +86,41 @@
       "parentUuid": "925e4fb1_24fa4937",
       "revId": "846d8d417367d525b12dae18613731eb93cacb61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18290385_973dcc0c",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 675,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-31T21:00:00Z",
+      "side": 1,
+      "message": "\u003e I\u0027m chewing threw a full port of llvm-libc to i386 in https://github.com/llvm/llvm-project/issues/93709. I was planning to finish that, and get CI setup for that target, then revisit rolling out bsearch.\n\nah, because these are _only_ for x86-64... i hadn\u0027t grokked that before.\n\n\u003e But if gbiv@ has the cycles to drive more llvm-libc rollout to bionic, and enh@ doesn\u0027t mind not yet deleting bionic implementations until the i386 pieces in llvm-libc are done (i.e. rolling out parts of llvm-libc into bionic on an arch by arch basis), I\u0027m happy either way.\n\nyeah, it\u0027s a bit weird, but (as anyone who\u0027s perused this .bp can attest), hardly a regression.",
+      "parentUuid": "36efeb0f_f824db4c",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09c52e0e_a0f8cbc1",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1244,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-31T21:00:00Z",
+      "side": 1,
+      "message": "...and this is already in a x86-64-only section of the .bp file.",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

@@ -16,6 +16,24 @@
       "message": "delete the files as well?",
       "revId": "5f386d5e22a9be328290bb12ae7bc2e13cc17031",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "702d5235_98d993e9",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1241,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-31T21:00:00Z",
+      "side": 0,
+      "message": "so these are still used for the other architectures...",
+      "parentUuid": "860630c7_82492585",
+      "revId": "5f386d5e22a9be328290bb12ae7bc2e13cc17031",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
