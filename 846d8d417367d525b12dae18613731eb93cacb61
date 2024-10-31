@@ -53,6 +53,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16aa8064_a16b6f79",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-31T21:00:29Z",
+      "side": 1,
+      "message": "(to be clear, even if you do simplify the strlcat/strlcpy stuff, i meant that for a separate change.)",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "925e4fb1_24fa4937",
