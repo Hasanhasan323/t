@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3625bac1_20b1d2ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-10-31T20:22:53Z",
+      "side": 1,
+      "message": "also, a bit of probably useful context: all of the bionic functions being swapped out here have very simple definitions in bionic for x86_64. the llvm-libc versions also aren\u0027t highly optimized with vector-y impls or anything.\n\nif we want metrics like libc.so size/etc, happy to gather them. just not sure what we care about in these cases",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
