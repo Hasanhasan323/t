@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b466bae_0ae70dae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-10-31T18:11:21Z",
+      "side": 1,
+      "message": "As before, but without the SOINFO_VERSION change. Also pulled out the refactoring to split MTE initialization into heap and stack parts.",
+      "revId": "cc12d6c888ac86b5fcf7e21cf39f2d1bbc2c445f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
