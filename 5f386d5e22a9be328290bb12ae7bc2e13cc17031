@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "860630c7_82492585",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1241,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-31T20:52:08Z",
+      "side": 0,
+      "message": "delete the files as well?",
+      "revId": "5f386d5e22a9be328290bb12ae7bc2e13cc17031",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
