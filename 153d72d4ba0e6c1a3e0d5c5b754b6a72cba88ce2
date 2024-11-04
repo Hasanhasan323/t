@@ -1,0 +1,208 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29afc266_867cc6d3",
+        "filename": "docs/mte.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-04T23:33:16Z",
+      "side": 1,
+      "message": "an",
+      "range": {
+        "startLine": 33,
+        "startChar": 25,
+        "endLine": 33,
+        "endChar": 28
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "56e77bc2_a491ee36",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "docs/mte.md",
+              "range": {
+                "startLine": 33,
+                "startChar": 0,
+                "endLine": 34,
+                "endChar": 0
+              },
+              "replacement": "both support \"memtag\" as an argument for `ANDROID_SANITIZE`. [Soong] supports\n"
+            }
+          ]
+        }
+      ],
+      "revId": "153d72d4ba0e6c1a3e0d5c5b754b6a72cba88ce2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c372920a_26dc9db5",
+        "filename": "docs/mte.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-04T23:33:16Z",
+      "side": 1,
+      "message": "and as \"sanitize: \" attribute",
+      "range": {
+        "startLine": 34,
+        "startChar": 34,
+        "endLine": 34,
+        "endChar": 49
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "52eed5a9_de7f7651",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "docs/mte.md",
+              "range": {
+                "startLine": 34,
+                "startChar": 0,
+                "endLine": 37,
+                "endChar": 0
+              },
+              "replacement": "\"memtag_[heap|stack|globals]\" as `SANITIZE_TARGET` and as \"sanitize: \"\nattribute. [Android make] supports the same flags as Soong. This passes the\nappropriate flags to the clang driver for both compile and link steps.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "153d72d4ba0e6c1a3e0d5c5b754b6a72cba88ce2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a52807ce_2d639be5",
+        "filename": "docs/mte.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-04T23:33:16Z",
+      "side": 1,
+      "message": "\"all functions\" sounds like its all-or-nothing. Maybe \"function bodies\"",
+      "fixSuggestions": [
+        {
+          "fixId": "28106c75_57c32159",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "docs/mte.md",
+              "range": {
+                "startLine": 103,
+                "startChar": 0,
+                "endLine": 104,
+                "endChar": 0
+              },
+              "replacement": "Stack tagging requires instrumenting all functions. It is implemented as an\n"
+            }
+          ]
+        }
+      ],
+      "revId": "153d72d4ba0e6c1a3e0d5c5b754b6a72cba88ce2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d563da4d_ba6af684",
+        "filename": "docs/mte.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-04T23:33:16Z",
+      "side": 1,
+      "message": "We have multiple implementations, right?",
+      "fixSuggestions": [
+        {
+          "fixId": "cd6da5cf_31f8cefe",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "docs/mte.md",
+              "range": {
+                "startLine": 115,
+                "startChar": 0,
+                "endLine": 116,
+                "endChar": 0
+              },
+              "replacement": "[stack script]. There are multiple implementations of the stack script,\ndepending on the architecture.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "153d72d4ba0e6c1a3e0d5c5b754b6a72cba88ce2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32b0f7c0_9a009c93",
+        "filename": "docs/mte.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-04T23:33:16Z",
+      "side": 1,
+      "message": "bootloader",
+      "revId": "153d72d4ba0e6c1a3e0d5c5b754b6a72cba88ce2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0dab7a36_fa539d49",
+        "filename": "docs/mte.md",
+        "patchSetId": 4
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-04T23:33:16Z",
+      "side": 1,
+      "message": "Maybe briefly mention what this is all about and what the bootloader api does.",
+      "fixSuggestions": [
+        {
+          "fixId": "b7d73f78_ab193cd5",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "docs/mte.md",
+              "range": {
+                "startLine": 163,
+                "startChar": 0,
+                "endLine": 167,
+                "endChar": 0
+              },
+              "replacement": "The bootloader can be configured to enable MTE for the kernel. This is done\nby writing to the misc partition. See [SAC bootloader support] for the API\ndefinition. In AOSP, this API is implemented in [system/extras/mtectrl].\nmtectrl.rc handles the property changes and invokes mtectrl to update the\nmisc partition to communicate with the bootloader.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "153d72d4ba0e6c1a3e0d5c5b754b6a72cba88ce2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
