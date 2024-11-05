@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "559fdef7_ebb9ef88",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-05T19:16:24Z",
+      "side": 1,
+      "message": "wait. the @-mention of Bob had him in the CC list as a drafted add, but publishing-comments-as-part-of-uploading-a-new-patchset didn\u0027t apply that change?\n\nodd.",
+      "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
