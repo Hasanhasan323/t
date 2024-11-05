@@ -70,6 +70,42 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "585c12c7_63a78c2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-05T19:15:13Z",
+      "side": 1,
+      "message": "Ah, that\u0027s why that was there. TreeHugger\u0027s tests passing means that nothing could possibly go wrong, so I\u0027m happy to be a bit adventurous (and merge these defs \u0026 bsearch\u0027s). :)",
+      "parentUuid": "fea74f1d_396cf424",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe36c123_b0d36bb0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-05T19:15:13Z",
+      "side": 1,
+      "message": "@inglorion@google.com plans to spend time figuring out the story here for more performance-sensitive functions. If there aren\u0027t significant concerns about less-perf-sensitive functions, seems best to build that once there\u0027s consensus on what we want to measure",
+      "parentUuid": "afbb380a_2de15b28",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "925e4fb1_24fa4937",
@@ -119,6 +155,24 @@
       "side": 1,
       "message": "\u003e I\u0027m chewing threw a full port of llvm-libc to i386 in https://github.com/llvm/llvm-project/issues/93709. I was planning to finish that, and get CI setup for that target, then revisit rolling out bsearch.\n\nah, because these are _only_ for x86-64... i hadn\u0027t grokked that before.\n\n\u003e But if gbiv@ has the cycles to drive more llvm-libc rollout to bionic, and enh@ doesn\u0027t mind not yet deleting bionic implementations until the i386 pieces in llvm-libc are done (i.e. rolling out parts of llvm-libc into bionic on an arch by arch basis), I\u0027m happy either way.\n\nyeah, it\u0027s a bit weird, but (as anyone who\u0027s perused this .bp can attest), hardly a regression.",
       "parentUuid": "36efeb0f_f824db4c",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7dce935c_ba490c7f",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 675,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-05T19:15:13Z",
+      "side": 1,
+      "message": "\u003e But if gbiv@ has the cycles to drive more llvm-libc rollout to bionic\n\nMy plan for x86_64 was to prove the concept for mem/str function implementations where performance is less of a concern (to iron out any bugs in integration), then hand off to inglorion@ and folks from performance teams for functions with a higher bar for perf: b/368083939 :) \n\nI\u0027m happy to chip in a few cycles adding more arches if it\u0027s helpful though. Do you have a bug I can add on to, or should I file one?",
+      "parentUuid": "18290385_973dcc0c",
       "revId": "846d8d417367d525b12dae18613731eb93cacb61",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
