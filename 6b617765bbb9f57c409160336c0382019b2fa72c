@@ -1,0 +1,205 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2075c8d0_9a066e65",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "binaries",
+      "range": {
+        "startLine": 27,
+        "startChar": 13,
+        "endLine": 27,
+        "endChar": 17
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b485a52d_a65b593d",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "\"allow compiling\" or \"allow you to compile\"",
+      "range": {
+        "startLine": 31,
+        "startChar": 22,
+        "endLine": 31,
+        "endChar": 39
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffc62ac6_ac0da59d",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "\"C/C++ code\" (since people [like me on L27!] often take \"binaries\" to mean \"executables\", but you mean those _and_ libraries)",
+      "range": {
+        "startLine": 31,
+        "startChar": 40,
+        "endLine": 31,
+        "endChar": 55
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa5f023e_53eb4961",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "\"cmake toolchain\" for both of these, to disambiguate the usual meaning of toolchain",
+      "range": {
+        "startLine": 32,
+        "startChar": 38,
+        "endLine": 32,
+        "endChar": 47
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd8cb812_e65adf48",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "\"For the OS itself, [soong]...",
+      "range": {
+        "startLine": 33,
+        "startChar": 61,
+        "endLine": 33,
+        "endChar": 68
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6f7d492_02394cd5",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "\", and\" to make it clear you\u0027re still talking about OS make.\n\n(is there any support in NDK make that should be mentioned?)\n\n((should all of this just be deferred to the s.a.c/d.a.c pages and not duplicated here?))",
+      "range": {
+        "startLine": 35,
+        "startChar": 29,
+        "endLine": 35,
+        "endChar": 31
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c03bf09_00572117",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "btw, upstream file(1) just grew the ability to parse that note: https://github.com/file/file/commit/0fa2c8c3e64c372d038d46969bafaaa09a13a87b\n\n(the upstream maintainer added it themselves, so i haven\u0027t tested it; my part of the patch was just the api level/ndk version bit.)",
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07496777_836ce858",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "what\u0027s the significance of this aside? \"the resulting ELF file won\u0027t work\"?",
+      "range": {
+        "startLine": 49,
+        "startChar": 41,
+        "endLine": 50,
+        "endChar": 33
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02841458_8f128cc1",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-05T14:15:57Z",
+      "side": 1,
+      "message": "enabled",
+      "range": {
+        "startLine": 84,
+        "startChar": 71,
+        "endLine": 84,
+        "endChar": 77
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
