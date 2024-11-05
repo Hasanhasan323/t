@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "149c277f_3f1760fe",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "executables?",
+      "parentUuid": "2075c8d0_9a066e65",
+      "range": {
+        "startLine": 27,
+        "startChar": 13,
+        "endLine": 27,
+        "endChar": 17
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b485a52d_a65b593d",
@@ -70,6 +94,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0ad5663_0d2896bf",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ffc62ac6_ac0da59d",
+      "range": {
+        "startLine": 31,
+        "startChar": 40,
+        "endLine": 31,
+        "endChar": 55
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1ce88dc_3b10ef7a",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "OK, though this doc is not necessarily aimed at people that would _use_ the NDK.",
+      "parentUuid": "b485a52d_a65b593d",
+      "range": {
+        "startLine": 31,
+        "startChar": 22,
+        "endLine": 31,
+        "endChar": 39
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aa5f023e_53eb4961",
@@ -83,6 +155,30 @@
       "writtenOn": "2024-11-05T14:15:57Z",
       "side": 1,
       "message": "\"cmake toolchain\" for both of these, to disambiguate the usual meaning of toolchain",
+      "range": {
+        "startLine": 32,
+        "startChar": 38,
+        "endLine": 32,
+        "endChar": 47
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c98b8bf_2421037d",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa5f023e_53eb4961",
       "range": {
         "startLine": 32,
         "startChar": 38,
@@ -116,6 +212,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "928fb840_77ab4cfd",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dd8cb812_e65adf48",
+      "range": {
+        "startLine": 33,
+        "startChar": 61,
+        "endLine": 33,
+        "endChar": 68
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f6f7d492_02394cd5",
@@ -129,6 +249,30 @@
       "writtenOn": "2024-11-05T14:15:57Z",
       "side": 1,
       "message": "\", and\" to make it clear you\u0027re still talking about OS make.\n\n(is there any support in NDK make that should be mentioned?)\n\n((should all of this just be deferred to the s.a.c/d.a.c pages and not duplicated here?))",
+      "range": {
+        "startLine": 35,
+        "startChar": 29,
+        "endLine": 35,
+        "endChar": 31
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "604e6143_a33b5c2c",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f6f7d492_02394cd5",
       "range": {
         "startLine": 35,
         "startChar": 29,
@@ -156,6 +300,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7742e1cb_3bcdd48f",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "that seems for note, but not dynamic sections. i think it\u0027s advisable to use `llvm-readelf` like explained below.",
+      "parentUuid": "5c03bf09_00572117",
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07496777_836ce858",
@@ -179,6 +341,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d711efc_a2811289",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07496777_836ce858",
+      "range": {
+        "startLine": 49,
+        "startChar": 41,
+        "endLine": 50,
+        "endChar": 33
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "02841458_8f128cc1",
@@ -192,6 +378,30 @@
       "writtenOn": "2024-11-05T14:15:57Z",
       "side": 1,
       "message": "enabled",
+      "range": {
+        "startLine": 84,
+        "startChar": 71,
+        "endLine": 84,
+        "endChar": 77
+      },
+      "revId": "6b617765bbb9f57c409160336c0382019b2fa72c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "741005e3_bfa2d8dd",
+        "filename": "docs/mte.md",
+        "patchSetId": 5
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-05T20:37:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "02841458_8f128cc1",
       "range": {
         "startLine": 84,
         "startChar": 71,
