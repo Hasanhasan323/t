@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be1752ce_b12c017d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-06T21:37:05Z",
+      "side": 1,
+      "message": "i\u0027m not a fan of these mte-specific arguments random functions are growing ... but i also don\u0027t have a better place to put them (and especially not here, where it\u0027s even a function of _how_ you\u0027re loading the library) :-(",
+      "revId": "48a5988f3beaaf30147f78b7095fb8e3ad984cc1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
