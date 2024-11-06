@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1185f303_e052e89c",
+        "filename": "tests/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-06T21:31:04Z",
+      "side": 1,
+      "message": "|sort",
+      "revId": "6c14a852b0e8e926990a373084a85b74a2299b47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1d8b6b1_3f9ee638",
+        "filename": "tests/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-06T21:31:04Z",
+      "side": 1,
+      "message": "|sort",
+      "revId": "6c14a852b0e8e926990a373084a85b74a2299b47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
