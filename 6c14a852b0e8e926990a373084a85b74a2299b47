@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c0d54e3_169ce68a",
+        "filename": "tests/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 432,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-06T22:43:46Z",
+      "side": 1,
+      "message": "Insorted them; FWIW the rest of the list isn\u0027t perfectly sorted either, but that\u0027s for another time.",
+      "parentUuid": "1185f303_e052e89c",
+      "revId": "6c14a852b0e8e926990a373084a85b74a2299b47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1d8b6b1_3f9ee638",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-11-06T21:31:04Z",
       "side": 1,
       "message": "|sort",
+      "revId": "6c14a852b0e8e926990a373084a85b74a2299b47",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a199b8ac_e45117cf",
+        "filename": "tests/Android.bp",
+        "patchSetId": 6
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-06T22:43:46Z",
+      "side": 1,
+      "message": "Insorted them; FWIW the rest of the list isn\u0027t perfectly sorted either, but that\u0027s for another time.",
+      "parentUuid": "f1d8b6b1_3f9ee638",
       "revId": "6c14a852b0e8e926990a373084a85b74a2299b47",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
