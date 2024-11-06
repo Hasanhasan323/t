@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "305cb528_27ec3fb6",
+        "filename": "libc/platform/bionic/macros.h",
+        "patchSetId": 7
+      },
+      "lineNbr": 117,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-06T22:35:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e09ff598_8c40398d",
+      "range": {
+        "startLine": 117,
+        "startChar": 14,
+        "endLine": 117,
+        "endChar": 27
+      },
+      "revId": "05441da9a4ec11ff3b607d9740bae6643fa9845d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1bab7336_7c752fa2",
@@ -41,6 +65,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ee75297_159f46dd",
+        "filename": "linker/linker_main.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 659,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-06T22:35:49Z",
+      "side": 1,
+      "message": "can\u0027t do\n\nargument to \u0027__builtin_memcpy_inline\u0027 must be a constant integer",
+      "parentUuid": "1bab7336_7c752fa2",
+      "revId": "05441da9a4ec11ff3b607d9740bae6643fa9845d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fa7fb0c0_6ab602dd",
@@ -54,6 +96,30 @@
       "writtenOn": "2024-11-06T21:15:15Z",
       "side": 1,
       "message": "rename\n\nshould this end \": %m\" instead?",
+      "range": {
+        "startLine": 1292,
+        "startChar": 25,
+        "endLine": 1292,
+        "endChar": 32
+      },
+      "revId": "05441da9a4ec11ff3b607d9740bae6643fa9845d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ac029cb_3a30ba27",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 7
+      },
+      "lineNbr": 1292,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-06T22:35:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fa7fb0c0_6ab602dd",
       "range": {
         "startLine": 1292,
         "startChar": 25,
