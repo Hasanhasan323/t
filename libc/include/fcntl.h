@@ -123,6 +123,17 @@ int openat(int __dir_fd, const char* _Nonnull __path, int __flags, ...);
 int openat64(int __dir_fd, const char* _Nonnull __path, int __flags, ...);
 
 /**
+ * [openat2(2)](https://man7.org/linux/man-pages/man2/openat2.2.html)
+ * opens (and possibly creates) a file (extended).
+ *
+ * Returns a new file descriptor on success and returns -1 and sets `errno` on
+ * failure.
+ *
+ * Available since API level 36.
+ */
+int openat2(int __dir_fd, const char* _Nonnull __path, const struct open_how* _Nonnull __how, size_t __usize) __INTRODUCED_IN(36);
+
+/**
  * [open(2)](https://man7.org/linux/man-pages/man2/open.2.html)
  * opens (and possibly creates) a file.
  *
