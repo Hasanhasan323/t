@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4124a382_956e8227",
+        "filename": "libc/bionic/android_mallopt.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-11-07T22:13:51Z",
+      "side": 1,
+      "message": "Removed.",
+      "parentUuid": "30188f65_e0871a45",
+      "revId": "e3a23f49171af6fc08d609407446d9d08a1d44b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "03b57312_fca78430",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-11-07T21:51:12Z",
       "side": 1,
       "message": "not needed now it\u0027s in its own file?",
+      "revId": "e3a23f49171af6fc08d609407446d9d08a1d44b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b33a9e24_85c1cd12",
+        "filename": "libc/bionic/android_mallopt.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-11-07T22:13:51Z",
+      "side": 1,
+      "message": "Removed.\n\nI did leave the preamble since it does feel informational.",
+      "parentUuid": "03b57312_fca78430",
       "revId": "e3a23f49171af6fc08d609407446d9d08a1d44b5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
