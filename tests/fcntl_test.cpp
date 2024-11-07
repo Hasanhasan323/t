@@ -18,6 +18,8 @@
 
 #include <errno.h>
 #include <fcntl.h>
+#include <linux/openat2.h>
+#include <stdint.h>
 #include <string.h>
 #include <sys/utsname.h>
 #include <sys/vfs.h>
@@ -78,6 +80,26 @@ TEST(fcntl, openat_openat64) {
   fd = openat64(AT_FDCWD, "/proc/version", O_RDONLY);
   ASSERT_TRUE(fd != -1);
   close(fd);
+}
+
+TEST(fcntl, openat2) {
+#if defined(__GLIBC__)
+  GTEST_SKIP() << "glibc does not define openat2";
+#else   // __GLIBC__
+  // All supported flags for resolve.
+  uint64_t resolve_all = RESOLVE_BENEATH | RESOLVE_CACHED | RESOLVE_IN_ROOT |
+                         RESOLVE_NO_MAGICLINKS | RESOLVE_NO_SYMLINKS | RESOLVE_NO_XDEV;
+  struct open_how how {
+    .flags = O_RDONLY, .mode = 0, .resolve = RESOLVE_BENEATH & resolve_all,
+  };
+  int fd = openat2(AT_FDCWD, "/proc/version", &how, sizeof(struct open_how));
+  // We've asked for an absolute filename while specifying RESOLVE_BENEATH.
+  // This should fail with EXDEV.
+  ASSERT_EQ(fd, -1);
+  // Not all kernels support openat2 (it was introduced in Linux 5.6).
+  if (errno == ENOSYS) GTEST_SKIP() << "no openat2() in this kernel";
+  ASSERT_EQ(errno, EXDEV);
+#endif  // __GLIBC__
 }
 
 TEST(fcntl, creat_creat64) {
