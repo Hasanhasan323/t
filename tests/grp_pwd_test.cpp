@@ -481,6 +481,19 @@ static void expect_ids(T ids, bool is_group) {
     }
   }
 
+  // AID_INTELLIGENCE (1095) was added in API level 36, but "trunk stable" means
+  // that the 2024Q* builds are tested with the _previous_ release's CTS.
+  if (android::base::GetIntProperty("ro.build.version.sdk", 0) == 35) {
+#if !defined(AID_INTELLIGENCE)
+#define AID_CROS_EC 1095
+#endif
+    ids.erase(AID_INTELLIGENCE);
+    expected_ids.erase(AID_INTELLIGENCE);
+    if (getpwuid(AID_INTELLIGENCE)) {
+      EXPECT_STREQ(getpwuid(AID_INTELLIGENCE)->pw_name, "intelligence");
+    }
+  }
+
   EXPECT_EQ(expected_ids, ids) << return_differences();
 }
 #endif
