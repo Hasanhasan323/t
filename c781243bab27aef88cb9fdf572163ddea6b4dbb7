@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "95d70339_d81e3404",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3516803
+      },
+      "writtenOn": "2024-11-08T22:23:58Z",
+      "side": 1,
+      "message": "Thanks for the comments, Elliott. I\u0027m using this change with a broken test to see that the test is actually effective. I\u0027ll address the comments on aosp/3342903, too.",
+      "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5d4db16d_e5123b0e",
@@ -31,6 +48,24 @@
       "writtenOn": "2024-11-08T22:10:57Z",
       "side": 1,
       "message": "_no_ glibc has openat2(), right?",
+      "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b562a9b_e9213b36",
+        "filename": "tests/openat2_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 3516803
+      },
+      "writtenOn": "2024-11-08T22:23:58Z",
+      "side": 1,
+      "message": "Currently. The idea is that they will be adding it.",
+      "parentUuid": "4350aa30_2aa6c582",
       "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
