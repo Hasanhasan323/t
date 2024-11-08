@@ -51,6 +51,24 @@
       "message": "(strlcat/strlcpy seem like ones that should be shared too?)",
       "revId": "5f386d5e22a9be328290bb12ae7bc2e13cc17031",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d45048f7_b85a1341",
+        "filename": "libc/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 678,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-08T20:10:20Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "493c6144_3032af77",
+      "revId": "5f386d5e22a9be328290bb12ae7bc2e13cc17031",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

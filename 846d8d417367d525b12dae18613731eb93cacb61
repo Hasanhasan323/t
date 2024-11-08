@@ -179,6 +179,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "486bfe81_cf1641b8",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 675,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-08T20:10:20Z",
+      "side": 1,
+      "message": "filed b/378117947; happy to dupe against something else if that already existed",
+      "parentUuid": "7dce935c_ba490c7f",
+      "revId": "846d8d417367d525b12dae18613731eb93cacb61",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "09c52e0e_a0f8cbc1",
         "filename": "libc/Android.bp",
         "patchSetId": 2
