@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2dab7d68_bd3827c0",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 1292,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T22:12:13Z",
+      "side": 1,
+      "message": "no `.`",
+      "range": {
+        "startLine": 1292,
+        "startChar": 57,
+        "endLine": 1292,
+        "endChar": 58
+      },
+      "revId": "6993476555a8f30f5210f37bdd575d317d2f4a18",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
