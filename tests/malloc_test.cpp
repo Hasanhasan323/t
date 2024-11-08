@@ -1779,3 +1779,107 @@ TEST(android_mallopt, get_decay_time_enabled) {
   GTEST_SKIP() << "bionic-only test";
 #endif
 }
+
+static size_t GetUsedPages(int pagemap_fd_, uintptr_t addr, size_t size) {
+  if (addr == 0 || size == 0) {
+    return 0;
+  }
+
+  uintptr_t page_size = getpagesize();
+  uintptr_t page_size_mask = page_size - 1;
+
+  size_t cur_page = (addr & ~page_size_mask) / page_size;
+  size_t last_page = ((addr + size - 1) & ~page_size_mask) / page_size;
+
+  constexpr size_t kMaxPages = 1024;
+  uint64_t page_data[kMaxPages];
+
+  size_t present_pages = 0;
+  while (cur_page <= last_page) {
+    size_t num_pages = last_page - cur_page + 1;
+    if (num_pages > kMaxPages) {
+      num_pages = kMaxPages;
+    }
+    ssize_t bytes_read =
+        pread64(pagemap_fd_, page_data, num_pages * sizeof(uint64_t), cur_page * sizeof(uint64_t));
+    if (bytes_read <= 0) {
+      // error_log("Failed to read page data: %s", strerror(errno));
+      return 0;
+    }
+
+    for (size_t i = 0; i < num_pages; i++) {
+      // Page Present is bit 63
+      // Page Swapped is bit 62
+      if (page_data[i] & (3ULL << 62)) {
+        present_pages++;
+      }
+    }
+    cur_page += num_pages;
+  }
+
+  printf("  Used pages: %zu\n", present_pages);
+
+  return present_pages;
+}
+
+TEST(record_test, usage) {
+  int pagemap_fd = TEMP_FAILURE_RETRY(open("/proc/self/pagemap", O_RDONLY | O_CLOEXEC));
+  ASSERT_NE(-1, pagemap_fd);
+
+  void* ptr = malloc(4096);
+  printf("4096 %p\n", ptr);
+  free(ptr);
+  ptr = malloc(4096);
+  printf("4096 %p\n", ptr);
+  uint8_t* v = (uint8_t*)ptr;
+  v[0] = 1;
+  printf("  %x\n", v[0]);
+  free(ptr);
+
+  constexpr size_t kSize = 1'234'567;
+  ptr = malloc(kSize);
+  printf("%zu %p\n", kSize, ptr);
+  GetUsedPages(pagemap_fd, (uintptr_t)ptr, kSize);
+  free(ptr);
+
+  ptr = malloc(kSize);
+  printf("%zu %p\n", kSize, ptr);
+  v = (uint8_t*)ptr;
+  uint8_t val = 1;
+  for (size_t i = 0; i < kSize; i += 4096) {
+    v[i] = val++;
+  }
+  GetUsedPages(pagemap_fd, (uintptr_t)ptr, kSize);
+  free(ptr);
+
+  close(pagemap_fd);
+}
+
+TEST(record_test, used) {
+  int pagemap_fd = TEMP_FAILURE_RETRY(open("/proc/self/pagemap", O_RDONLY | O_CLOEXEC));
+  ASSERT_NE(-1, pagemap_fd);
+
+  std::vector<size_t> sizes{4096 * 4, 4096 * 8, 4096 * 1000, 4096 * 4096};
+
+  for (auto size : sizes) {
+    printf("Size %zu\n", size);
+    void* ptr = mmap(nullptr, size, PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
+    ASSERT_NE(MAP_FAILED, ptr);
+
+    uintptr_t addr = reinterpret_cast<uintptr_t>(ptr);
+    GetUsedPages(pagemap_fd, addr, size);
+    char* value = reinterpret_cast<char*>(ptr);
+    value[0] = 1;
+    GetUsedPages(pagemap_fd, addr, size);
+    value[4096] = 1;
+    GetUsedPages(pagemap_fd, addr, size);
+    value[8192] = 1;
+    GetUsedPages(pagemap_fd, addr, size);
+    value[8192 + 4096] = 1;
+    GetUsedPages(pagemap_fd, addr, size);
+
+    munmap(ptr, size);
+  }
+
+  close(pagemap_fd);
+}
