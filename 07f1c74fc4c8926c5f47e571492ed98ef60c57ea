@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e78e1b9_4c31856b",
+        "filename": "libc/bionic/pthread_internal.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-08T23:52:40Z",
+      "side": 1,
+      "message": "why new include?",
+      "fixSuggestions": [
+        {
+          "fixId": "3c28734a_3041f361",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/bionic/pthread_internal.cpp",
+              "range": {
+                "startLine": 42,
+                "startChar": 0,
+                "endLine": 43,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "07f1c74fc4c8926c5f47e571492ed98ef60c57ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
