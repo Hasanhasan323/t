@@ -142,10 +142,20 @@ bool RecordData::Initialize(const Config& config) {
   cur_index_ = 0U;
   file_ = config.record_allocs_file();
 
+  pagemap_fd_ = TEMP_FAILURE_RETRY(open("/proc/self/pagemap", O_RDONLY | O_CLOEXEC));
+  if (pagemap_fd_ == -1) {
+    error_log("Unable to open /proc/self/pagemap: %s", strerror(errno));
+    return false;
+  }
+
   return true;
 }
 
 RecordData::~RecordData() {
+  if (pagemap_fd_ != -1) {
+    close(pagemap_fd_);
+  }
+
   pthread_key_delete(key_);
 }
 
@@ -170,4 +180,56 @@ void RecordData::AddEntry(const memory_trace::Entry& entry) {
   }
 
   AddEntryOnly(entry);
+}
+
+int64_t RecordData::GetPresentBytes(void* ptr, size_t size) {
+  uintptr_t addr = reinterpret_cast<uintptr_t>(ptr);
+  if (addr == 0 || size == 0) {
+    return -1;
+  }
+
+  uintptr_t page_size = getpagesize();
+  uintptr_t page_size_mask = page_size - 1;
+
+  size_t start_page = (addr & ~page_size_mask) / page_size;
+  size_t last_page = ((addr + size - 1) & ~page_size_mask) / page_size;
+
+  constexpr size_t kMaxPages = 1024;
+  uint64_t page_data[kMaxPages];
+
+  int64_t present_bytes = 0;
+  size_t cur_page = start_page;
+  while (cur_page <= last_page) {
+    size_t num_pages = last_page - cur_page + 1;
+    if (num_pages > kMaxPages) {
+      num_pages = kMaxPages;
+    }
+    ssize_t bytes_read =
+        pread64(pagemap_fd_, page_data, num_pages * sizeof(uint64_t), cur_page * sizeof(uint64_t));
+    if (bytes_read <= 0) {
+      error_log("Failed to read page data: %s", strerror(errno));
+      return -1;
+    }
+
+    for (size_t i = 0; i < num_pages; i++) {
+      // Page Present is bit 63
+      if (page_data[i] & (1ULL << 63)) {
+        if (i == 0 && cur_page == start_page) {
+          present_bytes += page_size - (addr & page_size_mask);
+        } else if (cur_page + i == last_page) {
+          present_bytes += ((addr + size - 1) & page_size_mask) + 1;
+        } else {
+          present_bytes += page_size;
+        }
+      }
+    }
+    cur_page += num_pages;
+  }
+
+  if (present_bytes > size) {
+    // Should only happen if the total size is less than a page.
+    return size;
+  }
+
+  return present_bytes;
 }
