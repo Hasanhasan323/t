@@ -46,6 +46,30 @@
       },
       "revId": "8c91dab966995bd4b6a1e1da54696a8acf84991b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e08fa8b_984cd90a",
+        "filename": "tests/pthread_test.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 2452,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T19:12:27Z",
+      "side": 1,
+      "message": "that\u0027s what the next `if` deals with?\n\ni copy \u0026 pasted this from where we\u0027ve already got a similar workaround. it\u0027s always annoyed me that there\u0027s no standard \"difference of two timevals/timespecs\" functionality, but not yet enough to create our own...\n\nah, what the hell...",
+      "parentUuid": "f84c56bc_ed5c449e",
+      "range": {
+        "startLine": 2452,
+        "startChar": 13,
+        "endLine": 2452,
+        "endChar": 14
+      },
+      "revId": "8c91dab966995bd4b6a1e1da54696a8acf84991b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
