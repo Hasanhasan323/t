@@ -68,6 +68,24 @@
       "parentUuid": "4350aa30_2aa6c582",
       "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b498869_bc22e42b",
+        "filename": "tests/openat2_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 3516803
+      },
+      "writtenOn": "2024-11-08T22:30:35Z",
+      "side": 1,
+      "message": "... I meant to delete that comment and change the message to just \"glibc does not define openat2\".",
+      "parentUuid": "7b562a9b_e9213b36",
+      "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
