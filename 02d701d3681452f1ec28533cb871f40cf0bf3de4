@@ -16,6 +16,40 @@
       "message": "wait. the @-mention of Bob had him in the CC list as a drafted add, but publishing-comments-as-part-of-uploading-a-new-patchset didn\u0027t apply that change?\n\nodd.",
       "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bdc23d30_39b84c2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T16:58:46Z",
+      "side": 1,
+      "message": "it\u0027s interesting that literally every implementation of strlcpy in the tree is different ... has anyone compared them, or are we just assuming it\u0027s not performance sensitive? (which does seem like a reasonable assumption, anecdotally.)",
+      "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fba88473_31452d62",
+        "filename": "libc/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 521,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T16:58:46Z",
+      "side": 1,
+      "message": "this seems like a bad idea. i think we have the \"we haven\u0027t tested the other architectures yet\" excuse for the string/memory functions, but bsearch feels like it should be all or nothing...",
+      "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
