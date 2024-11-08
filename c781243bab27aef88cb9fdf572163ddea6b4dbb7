@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c5af2d6_caf1475a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3516803
+      },
+      "writtenOn": "2024-11-08T22:33:44Z",
+      "side": 1,
+      "message": "Elliott, how do you recommend I handle the conflict with ltp also defining openat2?\n\n```\nIn file included from external/ltp/testcases/kernel/syscalls/openat2/openat202.c:8:\nexternal/ltp/include/lapi/openat2.h:57:19: error: static declaration of \u0027openat2\u0027 follows non-static declaration\n   57 | static inline int openat2(int dfd, const char *pathname,\n      |                   ^\nbionic/libc/include/fcntl.h:134:5: note: previous declaration is here\n  134 | int openat2(int __dir_fd, const char* _Nonnull __path, const struct open_how* _Nonnull __how, size_t __usize) __INTRODUCED_IN(36);\n      |     ^\n```\n\nCan I modify the ltp code?",
+      "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5d4db16d_e5123b0e",
