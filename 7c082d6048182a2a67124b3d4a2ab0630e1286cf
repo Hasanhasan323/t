@@ -45,6 +45,30 @@
       },
       "revId": "7c082d6048182a2a67124b3d4a2ab0630e1286cf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8c3a002_98f583c8",
+        "filename": "tests/grp_pwd_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 1561214
+      },
+      "writtenOn": "2024-11-08T17:12:07Z",
+      "side": 1,
+      "message": "Interesting.. Because I saw the line 473 above uses `35`",
+      "parentUuid": "b6de4185_c1b9cbb1",
+      "range": {
+        "startLine": 486,
+        "startChar": 66,
+        "endLine": 486,
+        "endChar": 68
+      },
+      "revId": "7c082d6048182a2a67124b3d4a2ab0630e1286cf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
