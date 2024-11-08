@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aafbe741_2fec8b98",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T21:02:34Z",
+      "side": 1,
+      "message": "oh, yeah, i meant BSD vs musl vs assembler vs llvm-libc ... all functionally equivalent, but seeming likely to have different performance, and making me wonder whether any of these were compared against the others.",
+      "parentUuid": "f3d0ceb5_81740fdb",
+      "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fba88473_31452d62",
         "filename": "libc/Android.bp",
         "patchSetId": 3
@@ -84,6 +102,24 @@
       "side": 1,
       "message": "I was under the impression that x86 is still iffy for llvm-libc. Mind if I exempt that? Happy to try splatting this across all of the others, though.",
       "parentUuid": "fba88473_31452d62",
+      "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c86ed553_45483ff2",
+        "filename": "libc/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 521,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T21:02:34Z",
+      "side": 1,
+      "message": "yeah, ndesaulniers left me with the impression that x86 still doesn\u0027t build too.\n\nup to you whether we just leave this out for now, or try to do it for everything except x86. (because at least with \"everything but x86\" we have a clear comment!)",
+      "parentUuid": "3a15da77_6a3a9193",
       "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
