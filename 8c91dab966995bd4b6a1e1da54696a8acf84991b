@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f84c56bc_ed5c449e",
+        "filename": "tests/pthread_test.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 2452,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-11-08T17:56:53Z",
+      "side": 1,
+      "message": "If this test runs and the first time is very close to a second boundary, this might result in a negative number.\n\nWouldn\u0027t it be better to convert this to a uint64_t that represents the total nanoseconds and then do calculations on that?",
+      "range": {
+        "startLine": 2452,
+        "startChar": 13,
+        "endLine": 2452,
+        "endChar": 14
+      },
+      "revId": "8c91dab966995bd4b6a1e1da54696a8acf84991b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
