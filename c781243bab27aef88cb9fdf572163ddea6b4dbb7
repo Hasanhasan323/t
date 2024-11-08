@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c05f9608_774ea65b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T22:38:37Z",
+      "side": 1,
+      "message": "this kind of thing is another reason you\u0027ll want to wait for glibc :-)\n\nalthough in this case, it looks like upstream\u0027s already prepared... you should just be able to edit https://source.corp.google.com/h/android/platform/superproject/main/+/main:external/ltp/android/include/config.h;l\u003d265?q\u003dHAVE_OPENAT2\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main%20-file:prebuilts%2Fvndk%2F%20-file:prebuilts%2Fruntime%2F in AOSP.",
+      "parentUuid": "5c5af2d6_caf1475a",
+      "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5d4db16d_e5123b0e",
