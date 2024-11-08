@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8719e3fa_32833fbe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T22:42:44Z",
+      "side": 1,
+      "message": "is this a popular enough library to warrant not making this available?\n\n(why doesn\u0027t the AC_CHECK_FUNC for reallocarray work? is there a way to do polyfills so that AC_CHECK_FUNC isn\u0027t broken?)",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1cfb6fdd_739ea739",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-08T22:42:44Z",
+      "side": 1,
+      "message": "move the comment down to the corresponding #if?",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
