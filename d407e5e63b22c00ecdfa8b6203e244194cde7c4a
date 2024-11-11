@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7eacaea1_2aaccf9c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-11-11T20:39:54Z",
+      "side": 1,
+      "message": "It\u0027s blocking because it\u0027s a regression. This patch gets us back to non-regressing. We can look in more detail once that\u0027s done.\n\n\u003e we haven\u0027t done this before with other polyfills [that i recall, anyway]\n\nI\u0027m fairly certain I said \"let\u0027s try it and we can revert if we find problems\" when you asked whether you should be adding more polyfills 😊 You did spend weeks debating with yourself over whether it was the right idea or not.\n\nI\u0027m not arguing that this is permanent, I just want r28 to not include this regression so we can have the time to think about it properly. r28 is already very late.",
+      "parentUuid": "bebb080b_d8cbb62d",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1cfb6fdd_739ea739",
         "filename": "libc/include/malloc.h",
         "patchSetId": 1
@@ -103,6 +121,24 @@
       "side": 1,
       "message": "maybe just delete this then?",
       "parentUuid": "b310f749_88cf788f",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "786b979b_a69008a8",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-11-11T20:39:54Z",
+      "side": 1,
+      "message": "You don\u0027t want the comment explaining why this non-obvious behavior?",
+      "parentUuid": "2bba9306_3a9defb6",
       "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
