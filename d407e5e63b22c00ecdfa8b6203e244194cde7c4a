@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bebb080b_d8cbb62d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-11T20:32:51Z",
+      "side": 1,
+      "message": "i think my question is \"_why_ are we saying this blocks the NDK release?\" --- we haven\u0027t done this before with other polyfills [that i recall, anyway], and we have lots of existing polyfills. why is this one different? if the library in question were ffmpeg, say, i\u0027d assume the answer was \"because everyone uses this library\", but some random library i\u0027ve never heard of and that we\u0027ve never had any reason to test before, but just coincidentally happens to have come up this time...\n\nit\u0027s a weird precedent, especially given that (aiui) we\u0027re _not_ doing the same with pthread_barrier_t. (and, sure, that\u0027s different in several ways, and [if we haven\u0027t already] we might just want to explicitly write that down as \"we don\u0027t hide types/constants, to help dlsym()ers\" policy ... but i don\u0027t know what we\u0027re proposing as \"polyfill policy\", other than that -- if we revert this -- it seems different from what we\u0027ve done historically.)",
+      "parentUuid": "259758c0_562aa783",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1cfb6fdd_739ea739",
         "filename": "libc/include/malloc.h",
         "patchSetId": 1
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "I\u0027m pretty sure that\u0027d break doc parsers, since it would then come between the doc comment and the decl.",
       "parentUuid": "1cfb6fdd_739ea739",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bba9306_3a9defb6",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-11T20:32:51Z",
+      "side": 1,
+      "message": "maybe just delete this then?",
+      "parentUuid": "b310f749_88cf788f",
       "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
