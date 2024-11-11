@@ -122,6 +122,24 @@
       "parentUuid": "3a15da77_6a3a9193",
       "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3567380c_ece063b9",
+        "filename": "libc/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 521,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-11T21:56:34Z",
+      "side": 1,
+      "message": "everything-but-x86 is what i\u0027m opting for, provided the new TH failures aren\u0027t too terrible to work through :)",
+      "parentUuid": "c86ed553_45483ff2",
+      "revId": "02d701d3681452f1ec28533cb871f40cf0bf3de4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
