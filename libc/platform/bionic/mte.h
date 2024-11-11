@@ -76,6 +76,7 @@ inline size_t stack_mte_ringbuffer_size(uintptr_t size_cls) {
   return kStackMteRingbufferSizeMultiplier * (1 << size_cls);
 }
 
+__attribute__((no_sanitize("memtag")))
 inline size_t stack_mte_ringbuffer_size_from_pointer(uintptr_t ptr) {
   // The size in the top byte is not the size_cls, but the number of "pages" (not OS pages, but
   // kStackMteRingbufferSizeMultiplier).
@@ -86,6 +87,7 @@ inline uintptr_t stack_mte_ringbuffer_size_add_to_pointer(uintptr_t ptr, uintptr
   return ptr | ((1ULL << size_cls) << 56ULL);
 }
 
+__attribute__((no_sanitize("memtag")))
 inline void stack_mte_free_ringbuffer(uintptr_t stack_mte_tls) {
   size_t size = stack_mte_ringbuffer_size_from_pointer(stack_mte_tls);
   void* ptr = reinterpret_cast<void*>(stack_mte_tls & ((1ULL << 56ULL) - 1ULL));
