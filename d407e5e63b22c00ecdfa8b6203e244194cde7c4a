@@ -231,6 +231,24 @@
       "parentUuid": "e9c7cf84_81963052",
       "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3a759fb_8fc1897e",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-11T20:44:15Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "f7181579_912310ee",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
