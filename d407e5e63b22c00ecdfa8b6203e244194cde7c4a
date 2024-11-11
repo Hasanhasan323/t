@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "259758c0_562aa783",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-11-11T20:15:26Z",
+      "side": 1,
+      "message": "I don\u0027t know. Can we merge this to unblock the NDK release and figure that out later?",
+      "parentUuid": "8719e3fa_32833fbe",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1cfb6fdd_739ea739",
         "filename": "libc/include/malloc.h",
         "patchSetId": 1
@@ -31,6 +49,24 @@
       "writtenOn": "2024-11-08T22:42:44Z",
       "side": 1,
       "message": "move the comment down to the corresponding #if?",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b310f749_88cf788f",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-11-11T20:15:26Z",
+      "side": 1,
+      "message": "I\u0027m pretty sure that\u0027d break doc parsers, since it would then come between the doc comment and the decl.",
+      "parentUuid": "1cfb6fdd_739ea739",
       "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
