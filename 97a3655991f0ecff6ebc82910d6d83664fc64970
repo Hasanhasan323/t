@@ -1,0 +1,129 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4dd435c_4c81a98d",
+        "filename": "libc/bionic/pthread_create.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-11T21:17:11Z",
+      "side": 1,
+      "message": "Does this implicitly rely on __pthread_start not having stack instrumentation?",
+      "fixSuggestions": [
+        {
+          "fixId": "e3d88b66_7b4e6890",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/bionic/pthread_create.cpp",
+              "range": {
+                "startLine": 363,
+                "startChar": 0,
+                "endLine": 363,
+                "endChar": 0
+              },
+              "replacement": "  // This is called before the stack is set up, so we can\u0027t use the stack\n  // instrumentation here.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "97a3655991f0ecff6ebc82910d6d83664fc64970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b512c4ab_079ef653",
+        "filename": "libc/bionic/pthread_create.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-11T21:17:11Z",
+      "side": 1,
+      "message": "How about, instead of complicating this synchronization logic even further, we allocate the buffer here but name it later?",
+      "fixSuggestions": [
+        {
+          "fixId": "ff3edfde_31a161bb",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/bionic/pthread_create.cpp",
+              "range": {
+                "startLine": 363,
+                "startChar": 0,
+                "endLine": 366,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "libc/bionic/pthread_create.cpp",
+              "range": {
+                "startLine": 453,
+                "startChar": 0,
+                "endLine": 461,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "libc/bionic/pthread_create.cpp",
+              "range": {
+                "startLine": 489,
+                "startChar": 0,
+                "endLine": 489,
+                "endChar": 0
+              },
+              "replacement": "\n#ifdef __aarch64__\n  if (__libc_memtag_stack_abi) {\n    thread-\u003ebionic_tcb-\u003etls_slot(TLS_SLOT_STACK_MTE) \u003d __allocate_stack_mte_ringbuffer(0, thread);\n  }\n#endif\n"
+            }
+          ]
+        }
+      ],
+      "revId": "97a3655991f0ecff6ebc82910d6d83664fc64970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c19da022_f7ef6ec1",
+        "filename": "libc/bionic/pthread_internal.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-11T21:17:11Z",
+      "side": 1,
+      "message": "do you want to set should_allocate_stack_mte_ringbuffer for the affected threads? It probably does not matter, as far as I can see...",
+      "fixSuggestions": [
+        {
+          "fixId": "695abac3_41905cb4",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/bionic/pthread_internal.cpp",
+              "range": {
+                "startLine": 216,
+                "startChar": 0,
+                "endLine": 217,
+                "endChar": 0
+              },
+              "replacement": "    if (t-\u003eterminating) continue;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "97a3655991f0ecff6ebc82910d6d83664fc64970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
