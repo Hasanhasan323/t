@@ -72,6 +72,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "30fafb1f_46b75166",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-11T20:41:51Z",
+      "side": 1,
+      "message": "\u003e I\u0027m not arguing that this is permanent, I just want r28 to not include this regression so we can have the time to think about it properly. r28 is already very late.\n\nah, okay, if your argument is \"revert for r28 but reland after r28 is out\", that\u0027s much less contentious.",
+      "parentUuid": "7eacaea1_2aaccf9c",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1cfb6fdd_739ea739",
@@ -139,6 +157,24 @@
       "side": 1,
       "message": "You don\u0027t want the comment explaining why this non-obvious behavior?",
       "parentUuid": "2bba9306_3a9defb6",
+      "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e9c7cf84_81963052",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-11T20:41:51Z",
+      "side": 1,
+      "message": "not if we can\u0027t have it in the right place. if it has to just be \"floating around\", we already have the commit message...",
+      "parentUuid": "786b979b_a69008a8",
       "revId": "d407e5e63b22c00ecdfa8b6203e244194cde7c4a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
