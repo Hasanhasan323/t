@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7f408c8_df21e635",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-11T20:52:58Z",
+      "side": 1,
+      "message": "btw, if you\u0027re looking for something that\u0027s \"almost\" in glibc enough that i\u0027d probably just +2 it anyway (not least because we\u0027ve had multiple _requests_ for it, unlike openat2()) --- http://b/183240349 \"sched_attr support in bionic\".",
+      "parentUuid": "c05f9608_774ea65b",
+      "revId": "c781243bab27aef88cb9fdf572163ddea6b4dbb7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5d4db16d_e5123b0e",
