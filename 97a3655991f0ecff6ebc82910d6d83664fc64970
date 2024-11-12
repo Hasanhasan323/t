@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d745f23_74443f67",
+        "filename": "libc/bionic/pthread_create.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 363,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-12T00:52:21Z",
+      "side": 1,
+      "message": "yeah.. let\u0027s make it explicit.",
+      "parentUuid": "c4dd435c_4c81a98d",
+      "revId": "97a3655991f0ecff6ebc82910d6d83664fc64970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b512c4ab_079ef653",
@@ -93,6 +111,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cc67864e_10b462a4",
+        "filename": "libc/bionic/pthread_create.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 456,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-12T00:52:21Z",
+      "side": 1,
+      "message": "I don\u0027t think the synchronization logic is really different, just now the \"has ring buffer\" is \"has ring buffer || will have ring buffer\".\n\nI did it like this because in the original CL you suggested this to keep the code under lock shorter, but we decided it\u0027s not worth it, but now we get two birds with one stone if we do this.",
+      "parentUuid": "b512c4ab_079ef653",
+      "revId": "97a3655991f0ecff6ebc82910d6d83664fc64970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c19da022_f7ef6ec1",
         "filename": "libc/bionic/pthread_internal.cpp",
         "patchSetId": 1
@@ -122,6 +158,24 @@
           ]
         }
       ],
+      "revId": "97a3655991f0ecff6ebc82910d6d83664fc64970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a8a022b_e1a3ed59",
+        "filename": "libc/bionic/pthread_internal.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-12T00:52:21Z",
+      "side": 1,
+      "message": "No, that would make it worse. That would create a memory leak, because we would allocate over the buffer we allocate here if the timing is right.",
+      "parentUuid": "c19da022_f7ef6ec1",
       "revId": "97a3655991f0ecff6ebc82910d6d83664fc64970",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
