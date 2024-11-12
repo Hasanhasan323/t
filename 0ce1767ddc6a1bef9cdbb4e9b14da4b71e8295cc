@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "02968b2a_152204fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-12T17:43:58Z",
+      "side": 1,
+      "message": "yeah, fine by me, though since ndesaulniers\u0027 x86 support cl is already up, it might make sense to go straight to the all-architectures implementation rather than commit this intermediate evolutionary stage?",
+      "revId": "0ce1767ddc6a1bef9cdbb4e9b14da4b71e8295cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d8bf3da0_8d097682",
