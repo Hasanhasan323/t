@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8bf3da0_8d097682",
+        "filename": "libc/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 2161,
+      "author": {
+        "id": 1114194
+      },
+      "writtenOn": "2024-11-12T00:46:06Z",
+      "side": 1,
+      "message": "aosp/3344581",
+      "revId": "0ce1767ddc6a1bef9cdbb4e9b14da4b71e8295cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
