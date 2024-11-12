@@ -22,6 +22,30 @@
       },
       "revId": "d5d1804c02219d609fe5ca8944d42a6284029c41",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03b97eac_6727ddbd",
+        "filename": "libc/bionic/pthread_internal.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-12T18:45:04Z",
+      "side": 1,
+      "message": "yes, if it is true, then this thread is already aware of stack mte and will allocate the ring buffer normally",
+      "parentUuid": "7c020e21_2bfcdc6c",
+      "range": {
+        "startLine": 211,
+        "startChar": 29,
+        "endLine": 211,
+        "endChar": 65
+      },
+      "revId": "d5d1804c02219d609fe5ca8944d42a6284029c41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
