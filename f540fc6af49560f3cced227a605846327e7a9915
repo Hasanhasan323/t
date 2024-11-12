@@ -1,0 +1,56 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "897f6b3b_964b62e4",
+        "filename": "libc/bionic/pthread_exit.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-12T18:26:57Z",
+      "side": 1,
+      "message": "leave a comment that everything below this line needs to be no_sanitize(\"memtag\")",
+      "fixSuggestions": [
+        {
+          "fixId": "24f63d05_bc2ed667",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/bionic/pthread_exit.cpp",
+              "range": {
+                "startLine": 148,
+                "startChar": 0,
+                "endLine": 148,
+                "endChar": 0
+              },
+              "replacement": "  // Everything below this line needs to be no_sanitize(\"memtag\").\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f540fc6af49560f3cced227a605846327e7a9915",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e80ec13c_0340ab49",
+        "filename": "tests/Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1213,
+      "author": {
+        "id": 1005967
+      },
+      "writtenOn": "2024-11-12T18:26:57Z",
+      "side": 1,
+      "message": "is this ok in cc_test? This test would crash if run on non-mte h/w... Normally we would put a compatibility check in the test case and skip it if unsupported, but in that case you\u0027d need to move all mte-stack stuff into a standalone helper executable.",
+      "revId": "f540fc6af49560f3cced227a605846327e7a9915",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
