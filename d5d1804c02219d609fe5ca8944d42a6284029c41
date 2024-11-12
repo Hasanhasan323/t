@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c020e21_2bfcdc6c",
+        "filename": "libc/bionic/pthread_internal.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-12T18:41:58Z",
+      "side": 1,
+      "message": "this reads a bit weird --- we _don\u0027t_ call __allocate_stack_mte_ringbuffer() if should_allocate_stack_mte_ringbuffer is true?",
+      "range": {
+        "startLine": 211,
+        "startChar": 29,
+        "endLine": 211,
+        "endChar": 65
+      },
+      "revId": "d5d1804c02219d609fe5ca8944d42a6284029c41",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
