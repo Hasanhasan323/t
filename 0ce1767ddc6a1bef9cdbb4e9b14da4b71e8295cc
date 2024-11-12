@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5fe921fc_914a98bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-12T17:59:56Z",
+      "side": 1,
+      "message": "my target was to have this landed for x86_64 by EOW, so there\u0027s still not tons of pressure here from my perspective.\n\nif nick plans to land x86 enablement today/tomorrow, happy to hold back here and see what treehugger thinks of adding x86 as part of this",
+      "parentUuid": "02968b2a_152204fb",
+      "revId": "0ce1767ddc6a1bef9cdbb4e9b14da4b71e8295cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d8bf3da0_8d097682",
