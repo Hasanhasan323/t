@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c0016c5_735bb5c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-12T15:23:50Z",
+      "side": 1,
+      "message": "thank you both; i think all is resolved!\n\nare we good to land this now?",
+      "revId": "0ce1767ddc6a1bef9cdbb4e9b14da4b71e8295cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d8bf3da0_8d097682",
@@ -14,6 +31,24 @@
       "writtenOn": "2024-11-12T00:46:06Z",
       "side": 1,
       "message": "aosp/3344581",
+      "revId": "0ce1767ddc6a1bef9cdbb4e9b14da4b71e8295cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c8f9cb1_3af127e1",
+        "filename": "libc/Android.bp",
+        "patchSetId": 7
+      },
+      "lineNbr": 2161,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-12T15:23:50Z",
+      "side": 1,
+      "message": "🔥",
+      "parentUuid": "d8bf3da0_8d097682",
       "revId": "0ce1767ddc6a1bef9cdbb4e9b14da4b71e8295cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
