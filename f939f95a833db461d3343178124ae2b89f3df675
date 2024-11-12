@@ -16,6 +16,24 @@
       "message": "accidental line break?",
       "revId": "f939f95a833db461d3343178124ae2b89f3df675",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "176d4542_66ec1e63",
+        "filename": "libc/bionic/pthread_create.cpp",
+        "patchSetId": 9
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-11-12T22:29:20Z",
+      "side": 1,
+      "message": "clang format insists, I don\u0027t know why but I will let it win",
+      "parentUuid": "348adc01_bce64b59",
+      "revId": "f939f95a833db461d3343178124ae2b89f3df675",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
