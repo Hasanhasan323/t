@@ -16,6 +16,24 @@
       "message": "Looks very straightforward to me, maybe Ryan/Elliot have thoughts about style. I understand this may need a bit more testing/finalization, but I wanted to highlight it for initial review and as a heads up.",
       "revId": "01bfb219c18085c53bea26cda0652358b8d891a5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7747d67_433dd9df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-11-13T22:57:27Z",
+      "side": 1,
+      "message": "Ryan/Elliott - this should be the last backcompat change in the linker (up to if there is a way to improve it). This allows developers to toggle the setting per-app, managed by PackageManager.",
+      "parentUuid": "a5339e7a_d3f80877",
+      "revId": "01bfb219c18085c53bea26cda0652358b8d891a5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
