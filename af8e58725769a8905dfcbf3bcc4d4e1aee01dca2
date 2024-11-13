@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc2d9b0d_6565b285",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-13T20:12:11Z",
+      "side": 1,
+      "message": "this is one advantage of sched_setattr()/sched_getattr() --- glibc already shat the bed for us there (by just ignoring these questions), so at least we don\u0027t look any worse than they do :-/\n\n(writing these review comments makes me realize that the `struct open_how` cat is arguably _already_ out of the bag because we\u0027ve just automatically exposed it -- and everything else -- via the uapi headers. you could argue that it \"doesn\u0027t count\" because _we_ don\u0027t have any callers, but that doesn\u0027t mean no-one\u0027s using it, so if/when the kernel does change that struct, it\u0027s already an abi break for us regardless :-( )",
+      "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20b9f2b0_33e1d045",
+        "filename": "libc/include/fcntl.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-13T20:12:11Z",
+      "side": 1,
+      "message": "this is almost certainly _not_ what glibc will do, though what exactly they will do still seems to be a somewhat open question.\n\nthere\u0027s never been a great answer to these \"the kernel hates userspace\" apis, especially since the kernel seems so committed to them. personally i\u0027m quite tempted by the \"lets (a) rename the uapi open_how to __kernel_open_how, (b) add our own padding to our own open_how, (c) copy into a __kernel_open_how in a hand-written wrapper\", but this was why i wanted to see what way glibc fell before doing anything (since the whole point here is that we can\u0027t change the size of a struct after the fact).",
+      "range": {
+        "startLine": 134,
+        "startChar": 92,
+        "endLine": 134,
+        "endChar": 108
+      },
+      "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dcfcb035_bda45698",
+        "filename": "tests/fcntl_test.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-13T20:12:11Z",
+      "side": 1,
+      "message": "(this too seems unlikely to be appropriate --- this should go in \u003cfcntl.h\u003e instead.)",
+      "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e62998c7_dfb813c6",
+        "filename": "tests/fcntl_test.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-13T20:12:11Z",
+      "side": 1,
+      "message": "maybe comment that you\u0027re just doing this to check that the definitions are available.\n\nbut since we get these directly from the uapi headers rather than doing glibc\u0027s copy \u0026 paste dance, this isn\u0027t typically something we bother testing. the exception is when _posix_ specifies something ... we have separate \"header\" tests for that kind of thing. see https://source.corp.google.com/h/android/platform/superproject/main/+/main:bionic/tests/headers/posix/fcntl_h.c for example.",
+      "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fbd5245_a993634e",
+        "filename": "tests/fcntl_test.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-13T20:12:11Z",
+      "side": 1,
+      "message": "use ASSERT_ERRNO for better diagnostics.",
+      "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
