@@ -51,6 +51,24 @@
       "parentUuid": "9dcf17a3_06e439da",
       "revId": "ad42ee457d2e8e524b0c622378c34ccbe8626a39",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5556349f_1c42f16e",
+        "filename": "libc/platform/bionic/reserved_signals.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-13T20:40:17Z",
+      "side": 1,
+      "message": "yeah, +1 to changing it...\n\nand if we don\u0027t, that\u0027s _even more_ reason to clarify what \"it\" refers to here!\n\nnote to self: require a doc comment for all new additions to this file!",
+      "parentUuid": "e6baabac_77ec2cb4",
+      "revId": "ad42ee457d2e8e524b0c622378c34ccbe8626a39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
