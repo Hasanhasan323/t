@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a411ed1_a3949367",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-11-14T23:24:17Z",
+      "side": 1,
+      "message": "I wonder if this should be atomic if it\u0027s protected by the loader lock (`g_dl_mutex`) -- it seems redundant.",
+      "revId": "38fa3e556ffd56b30628de20f59c6d37a2a025fd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
