@@ -16,6 +16,23 @@
       "message": "Upstream from Meta 😊",
       "revId": "548a9a4351fc873213d478a5d190df33fa19fcf5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46cc3393_d635fb87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-11-14T18:24:15Z",
+      "side": 1,
+      "message": "Can you provide a stacktrace of the deadlock? I suspect that there is something allocating when it shouldn\u0027t and I\u0027m not sure this is the correct solution.",
+      "revId": "548a9a4351fc873213d478a5d190df33fa19fcf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
