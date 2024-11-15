@@ -16,6 +16,23 @@
       "message": "I am process of updating the ABI. target doesn\u0027t exists on aosp",
       "revId": "018f4dc5c583dd151ee808c404d9ac8a7fb37769",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b61c78a7_62669fe8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1956258
+      },
+      "writtenOn": "2024-11-15T05:14:16Z",
+      "side": 1,
+      "message": "see ag/30424656",
+      "revId": "018f4dc5c583dd151ee808c404d9ac8a7fb37769",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
