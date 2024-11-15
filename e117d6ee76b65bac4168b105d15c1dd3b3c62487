@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bf725aa_8b695eec",
+        "filename": "tests/pthread_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 3141,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2024-11-15T20:44:41Z",
+      "side": 1,
+      "message": "Is it not possible to right positive tests too?",
+      "revId": "e117d6ee76b65bac4168b105d15c1dd3b3c62487",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
