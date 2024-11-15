@@ -33,6 +33,24 @@
       "message": "Can you provide a stacktrace of the deadlock? I suspect that there is something allocating when it shouldn\u0027t and I\u0027m not sure this is the correct solution.",
       "revId": "548a9a4351fc873213d478a5d190df33fa19fcf5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b64d6103_994c9ac1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3524514
+      },
+      "writtenOn": "2024-11-15T12:08:26Z",
+      "side": 1,
+      "message": "Hey Christopher, thank you for the quick reply. I\u0027ll try fishing out the stacktrace internally as this fix was done quite a while back internally, so it might take some time.\n\nHowever, in the meantime, the tests that we have provided would be an indication of solving this issue no? As if you run the test before the changes, the test would fail, however, if we run the test after the changes are implemented the tests pass.\n\nIf that\u0027s not sufficient, please give me some time until I try and find the original stacktrace of the deadlock.",
+      "parentUuid": "46cc3393_d635fb87",
+      "revId": "548a9a4351fc873213d478a5d190df33fa19fcf5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
