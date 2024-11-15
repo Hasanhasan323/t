@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "584d7b9e_a93a9120",
+        "filename": "libc/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 1187,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-15T18:27:36Z",
+      "side": 0,
+      "message": "can we delete the .S files too, or are they #included in others?",
+      "revId": "e8ae852e654cbeb0dd79884027b7a10d35de343f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50041eee_fd40973d",
+        "filename": "libc/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 2149,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-15T18:27:36Z",
+      "side": 1,
+      "message": "we shouldn\u0027t need to say this twice? L2155 should suffice?",
+      "revId": "92708f2bcbaf21ec0223d5a9cbb0faedd2bfde38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
