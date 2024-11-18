@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4fb8f65_77bed1bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-18T14:29:32Z",
+      "side": 1,
+      "message": "thank you both! let\u0027s see how this goes ...",
+      "revId": "76b3685e693aa673de6a1090f5ee2c428656ada1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
