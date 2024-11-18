@@ -1334,6 +1334,7 @@ cc_library_static {
     name: "libc_common",
 
     whole_static_libs: [
+        "//external/llvm-libc:llvmlibc",
         "libarm-optimized-routines-string",
         "libasync_safe",
         "libc_bionic",
