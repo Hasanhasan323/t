@@ -1989,3 +1989,18 @@ cc_test {
       memtag_globals: true,
     },
 }
+
+// -----------------------------------------------------------------------------
+// Test library ELFs for execute-only mappings
+// -----------------------------------------------------------------------------
+cc_test_library {
+    name: "libxom_test",
+    arch: {
+        arm64: {
+            enabled: true,
+        },
+    },
+    enabled: false,
+    srcs: ["xom_test_lib.cpp"],
+    xom: true,
+}

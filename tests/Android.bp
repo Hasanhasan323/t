@@ -1129,6 +1129,27 @@ cc_test {
     ],
 }
 
+cc_test {
+    name: "xom_test",
+    enabled: false,
+    // This does not use bionic_tests_defaults because it is not supported on
+    // host.
+    arch: {
+        arm64: {
+            enabled: true,
+        },
+    },
+    srcs: [
+        "xom_test.cpp",
+    ],
+    test_suites: ["device-tests"],
+    shared_libs: [
+        "libbase",
+        "libprocinfo",
+        "libxom_test",
+    ],
+}
+
 cc_defaults {
     name: "hwasan_test_defaults",
     enabled: false,
