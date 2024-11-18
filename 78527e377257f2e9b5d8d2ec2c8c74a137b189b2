@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89c589a6_34e59bb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-18T21:59:43Z",
+      "side": 1,
+      "message": "should be identical to https://android-review.git.corp.google.com/c/platform/bionic/+/3324477; not pressing submit until tomorrow morning though :)",
+      "revId": "78527e377257f2e9b5d8d2ec2c8c74a137b189b2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
