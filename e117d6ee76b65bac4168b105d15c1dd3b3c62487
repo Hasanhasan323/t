@@ -16,6 +16,24 @@
       "message": "Is it not possible to right positive tests too?",
       "revId": "e117d6ee76b65bac4168b105d15c1dd3b3c62487",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e9346f3_728a6bee",
+        "filename": "tests/pthread_test.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 3141,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-18T14:33:49Z",
+      "side": 1,
+      "message": "_probably_, though what exact assumptions you can make about such things on _every_ device is an interesting question, as is \"where would we stop?\". does just calling getaffinity and ignoring the returned mask count? does calling setaffinity with the same mask count? (is the latter even guaranteed to work if some cores went offline in between?)\n\nan argument we\u0027ve used in the past is \"we\u0027re testing bionic, not the kernel, and it\u0027s the errno-juggling that\u0027s bionic\u0027s contribution\". though pointing to ltp and saying \"testing the kernel is _their_ problem\" isn\u0027t great because ltp isn\u0027t great, and we\u0027re not running all of ltp anyway.\n\nso although i\u0027m not going to argue it isn\u0027t something of a cop-out, there is _some_ sense to \"we test the bionic-specific bits [which is mostly just error handling anyway]\" and \"we add specific regression tests for actual bugs [userspace or kernel] that we see in practice\".\n\n-*-\n\ni think i\u0027d prefer to get this in as-is, but i will come back with a `getaffinty \u0026\u0026 cpu_count \u003e 0` test (for both getters), and we can try the `setaffinity with the mask you just gave me` test too and see whether that\u0027s flaky in the presence of hotplug.\n\n[fwiw, the man page implies not:\n\n       EINVAL The affinity bit mask mask contains no processors that are\n              currently physically on the system and permitted to the\n              thread according to any restrictions that may be imposed\n              by cpuset cgroups or the \"cpuset\" mechanism described in\n              cpuset(7).\n\nreads to me like \"as long as _some_ cpus are still present, we\u0027ll overlook the now-missing ones\".]",
+      "parentUuid": "4bf725aa_8b695eec",
+      "revId": "e117d6ee76b65bac4168b105d15c1dd3b3c62487",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
