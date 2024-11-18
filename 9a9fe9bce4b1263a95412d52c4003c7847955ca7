@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36be0bcf_768912bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1114194
+      },
+      "writtenOn": "2024-11-18T23:51:07Z",
+      "side": 1,
+      "message": "There\u0027s quite a few more hits grepping for atomic_init.  I just saw a warning about private/bionic_lock.h fly by in my terminal, for example. Shall I update all of these in one go?",
+      "revId": "9a9fe9bce4b1263a95412d52c4003c7847955ca7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
