@@ -16,6 +16,24 @@
       "message": "How are you finding these?!",
       "revId": "b9e2dd2e30de1e09934a369a0e62385c1add5c22",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c3ae6a2_08ea50b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-18T16:20:56Z",
+      "side": 1,
+      "message": "saw in passing while misunderstanding the real reason i was looking at this file. https://android-review.git.corp.google.com/c/platform/bionic/+/3361267 is an actual fix that includes this trivial cleanup.",
+      "parentUuid": "99258895_1cd68dc1",
+      "revId": "b9e2dd2e30de1e09934a369a0e62385c1add5c22",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
