@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1154dc37_9200a744",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-18T18:40:08Z",
+      "side": 1,
+      "message": "forward fix at https://android-review.git.corp.google.com/c/platform/bionic/+/3361267",
+      "revId": "d02cb3fc6a825337d77a7b91225810e4aebed593",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
