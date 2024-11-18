@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0195ac42_baa9c38e",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 474,
+      "author": {
+        "id": 1114194
+      },
+      "writtenOn": "2024-11-18T22:06:26Z",
+      "side": 0,
+      "message": "After this patch, there are no longer users of bsearch, right? Can that source file be deleted in this patch, as well?  Same for strlcat and strlcpy.",
+      "revId": "766cecc783e5ca331a23861a3b2059905a7579b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
