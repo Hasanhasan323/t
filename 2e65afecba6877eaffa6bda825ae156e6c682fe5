@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54400620_000beaa8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-19T19:47:28Z",
+      "side": 1,
+      "message": "(i defer to hboehm, since i was expecting these to just become regular assignments...)",
+      "revId": "2e65afecba6877eaffa6bda825ae156e6c682fe5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
