@@ -16,6 +16,47 @@
       "message": "There\u0027s quite a few more hits grepping for atomic_init.  I just saw a warning about private/bionic_lock.h fly by in my terminal, for example. Shall I update all of these in one go?",
       "revId": "9a9fe9bce4b1263a95412d52c4003c7847955ca7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "295674ce_91f737eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-19T13:28:59Z",
+      "side": 1,
+      "message": "yeah, feel free ... i thought i\u0027d already done all these, but it looks like i only did bionic/tests/ :-(\n\n(in my defense, i got distracted by a mistake in the POSIX \u003cstdatomic.h\u003e documentation that i went off to get fixed!)",
+      "parentUuid": "36be0bcf_768912bd",
+      "revId": "9a9fe9bce4b1263a95412d52c4003c7847955ca7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "628f44f2_37723988",
+        "filename": "libc/system_properties/include/system_properties/prop_area.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-19T13:28:59Z",
+      "side": 1,
+      "message": "keep the lowercase for readability",
+      "range": {
+        "startLine": 105,
+        "startChar": 14,
+        "endLine": 105,
+        "endChar": 16
+      },
+      "revId": "9a9fe9bce4b1263a95412d52c4003c7847955ca7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
