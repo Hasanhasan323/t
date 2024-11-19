@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74501ef2_b6e11c4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-19T18:54:20Z",
+      "side": 1,
+      "message": "i tried reproing the red invocations locally, but all came back OK. trying again in case it\u0027s a transient issue.",
+      "revId": "414bfb399c478e5b9ba05359b57bdf8345c9aa6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
