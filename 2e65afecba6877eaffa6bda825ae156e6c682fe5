@@ -16,6 +16,24 @@
       "message": "(i defer to hboehm, since i was expecting these to just become regular assignments...)",
       "revId": "2e65afecba6877eaffa6bda825ae156e6c682fe5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3af7969e_a9f624f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1114194
+      },
+      "writtenOn": "2024-11-19T21:29:12Z",
+      "side": 1,
+      "message": "I triple checked the codegen via godbolt from regular assignments (used in earlier revisions of the patchset). It appears regular assignments use a memory order stronger than relaxed.\n\nPage 7 of the PDF linked in the commit message says:\n\ntemplate\u003cclass T\u003e\n void atomic_init(atomic\u003cT\u003e* object,\n typename atomic\u003cT\u003e::value_type desired) noexcept;\nEffects: Equivalent to: atomic_store_explicit(object, desired,\nmemory_order_relaxed);\n\nThat recommendation became standard as section D.30.3 in n4950.",
+      "parentUuid": "54400620_000beaa8",
+      "revId": "2e65afecba6877eaffa6bda825ae156e6c682fe5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
