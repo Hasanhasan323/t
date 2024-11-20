@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2008 The Android Open Source Project
+ * Copyright (C) 2024 The Android Open Source Project
  * All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without
@@ -26,9 +26,14 @@
  * SUCH DAMAGE.
  */
 
-#include <string.h>
+#pragma once
 
-size_t strnlen(const char* s, size_t n) {
-  const char* p = static_cast<const char*>(memchr(s, 0, n));
-  return p ? (p - s) : n;
+/*
+ * Forward-declare select baseline llvm-libc function(s). These are selected as
+ * alternatives to more highly-optimized implementations in some cases. The
+ * `namespace` here needs to match the value of `-DLIBC_NAMESPACE` in
+ * llvm-libc's Android.bp.
+ */
+namespace llvmlibc {
+size_t strnlen(const char* src, size_t n);
 }

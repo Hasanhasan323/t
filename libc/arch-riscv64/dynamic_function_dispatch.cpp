@@ -28,6 +28,7 @@
 
 #include <fcntl.h>
 #include <private/bionic_ifuncs.h>
+#include <private/llvm_libc_decls.h>
 #include <stddef.h>
 #include <sys/syscall.h>
 #include <unistd.h>
@@ -138,7 +139,7 @@ STRNCPY_SHIM()
 
 DEFINE_IFUNC_FOR(strnlen) {
   if (have_fast_v()) RETURN_FUNC(strnlen_func_t, strnlen_v);
-  RETURN_FUNC(strnlen_func_t, strnlen_gc);
+  return llvmlibc::strnlen;
 }
 STRNLEN_SHIM()
 
