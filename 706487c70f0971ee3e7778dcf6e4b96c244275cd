@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0eaea9b_5233563b",
+        "filename": "libc/private/llvm_libc_decls.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-20T19:32:58Z",
+      "side": 0,
+      "message": "interesting rename detection...",
+      "revId": "706487c70f0971ee3e7778dcf6e4b96c244275cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
