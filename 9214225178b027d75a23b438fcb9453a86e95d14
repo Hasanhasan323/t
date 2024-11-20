@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f31cca94_9e2c74c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-11-20T23:42:48Z",
+      "side": 1,
+      "message": "fine-tooth comb review appreciated here too, for the same reasons as https://android-review.git.corp.google.com/c/platform/external/llvm-libc/+/3368758/comments/9b78afcd_c2c2cf3c :)",
+      "revId": "9214225178b027d75a23b438fcb9453a86e95d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
