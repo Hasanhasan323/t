@@ -32,6 +32,7 @@
 #include <sys/ifunc.h>
 
 #include <private/bionic_call_ifunc_resolver.h>
+#include <private/llvm_libc_decls.h>
 
 #if defined(__aarch64__)
 #define IFUNC_ARGS (uint64_t hwcap __attribute__((unused)), \

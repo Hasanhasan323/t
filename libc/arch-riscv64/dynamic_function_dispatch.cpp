@@ -138,7 +138,8 @@ STRNCPY_SHIM()
 
 DEFINE_IFUNC_FOR(strnlen) {
   if (have_fast_v()) RETURN_FUNC(strnlen_func_t, strnlen_v);
-  RETURN_FUNC(strnlen_func_t, strnlen_gc);
+  // TODO: Delete the decl of this when this ifunc is deleted.
+  return llvmlibc::strnlen;
 }
 STRNLEN_SHIM()
 
