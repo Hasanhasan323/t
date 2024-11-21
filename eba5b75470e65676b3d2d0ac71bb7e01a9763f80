@@ -33,6 +33,24 @@
       "message": "should we just #pragma that warning/error off?\n\n(otherwise we\u0027re going to have to keep re-applying this patch. or has it already been changed upstream for 6.13?)\n\nalso: this was in our _current_ header --- so what actually changed here?",
       "revId": "eba5b75470e65676b3d2d0ac71bb7e01a9763f80",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c28d115f_ec736d62",
+        "filename": "libc/kernel/uapi/linux/stddef.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-11-21T19:14:35Z",
+      "side": 1,
+      "message": "Someone finally set the TAG to a value. Before, everyone who used the macro didn\u0027t set that. In linux/pkt_cls.h, that was added in August, someone sets the tag to an actual value. I\u0027m not sure why no one noticed, because both gcc and clang do not like this. I\u0027m trying to figure out how to file a bug against this, but I have a feeling if I wait until after Thanksgiving that someone will notice that file is no longer compilable. Either way, I\u0027ll make sure this is fixed upstream. The right fix is to remove the TAG parameter from the macro.",
+      "parentUuid": "dcb1ed90_bacfeb27",
+      "revId": "eba5b75470e65676b3d2d0ac71bb7e01a9763f80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
