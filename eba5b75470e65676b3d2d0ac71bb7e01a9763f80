@@ -16,6 +16,23 @@
       "message": "I\u0027m going to file a bug against the kernel about the problem I found with the __struct_guard macro.",
       "revId": "eba5b75470e65676b3d2d0ac71bb7e01a9763f80",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dcb1ed90_bacfeb27",
+        "filename": "libc/kernel/uapi/linux/stddef.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-21T14:43:20Z",
+      "side": 1,
+      "message": "should we just #pragma that warning/error off?\n\n(otherwise we\u0027re going to have to keep re-applying this patch. or has it already been changed upstream for 6.13?)\n\nalso: this was in our _current_ header --- so what actually changed here?",
+      "revId": "eba5b75470e65676b3d2d0ac71bb7e01a9763f80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
