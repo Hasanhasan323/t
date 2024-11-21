@@ -33,6 +33,23 @@
       "message": "Any",
       "revId": "9214225178b027d75a23b438fcb9453a86e95d14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01d2e507_921f3d69",
+        "filename": "libc/private/llvm_libc_decls.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-11-21T13:52:20Z",
+      "side": 1,
+      "message": "i assume we\u0027re going to need this for others? (otherwise strnlen is a bad example because riscv64 will be dropping its ifuncs as soon as we have qemu 9.2 and can just enable V all the time.)\n\nmaybe just add a TODO in the risc64 ifunc file saying to delete this when we delete the sole caller?",
+      "revId": "9214225178b027d75a23b438fcb9453a86e95d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
