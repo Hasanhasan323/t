@@ -40,12 +40,16 @@ bool __get_elf_note(unsigned note_type, const char* note_name, const ElfW(Addr) 
 
   ElfW(Addr) p = note_addr;
   ElfW(Addr) note_end = p + phdr_note->p_memsz;
+  size_t note_name_len = strlen(note_name) + 1;
 
   while (p + sizeof(ElfW(Nhdr)) <= note_end) {
     const ElfW(Nhdr)* note = reinterpret_cast<const ElfW(Nhdr)*>(p);
+    if (0 == (note->n_namesz + note->n_descsz)) break;
     p += sizeof(ElfW(Nhdr));
+    if (p > note_end) break;
     const char* name = reinterpret_cast<const char*>(p);
     p += align_up(note->n_namesz, 4);
+    if (p > note_end) break;
     const char* desc = reinterpret_cast<const char*>(p);
     p += align_up(note->n_descsz, 4);
     if (p > note_end) {
@@ -54,7 +58,6 @@ bool __get_elf_note(unsigned note_type, const char* note_name, const ElfW(Addr) 
     if (note->n_type != note_type) {
       continue;
     }
-    size_t note_name_len = strlen(note_name) + 1;
     if (note->n_namesz != note_name_len || strncmp(note_name, name, note_name_len) != 0) {
       break;
     }
