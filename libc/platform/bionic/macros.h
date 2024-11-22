@@ -120,3 +120,5 @@ static inline T* _Nonnull untag_address(T* _Nonnull p) {
 #else  // __has_feature(memtag_globals)
 #define BIONIC_USED_BEFORE_LINKER_RELOCATES
 #endif  // __has_feature(memtag_globals)
+
+#define UNLIKELY(X) __builtin_expect(!!(X), 0)
