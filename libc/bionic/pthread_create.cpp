@@ -52,6 +52,8 @@
 #include "private/bionic_systrace.h"
 #include "private/bionic_tls.h"
 
+#include <android-base/macros.h>
+
 // x86 uses segment descriptors rather than a direct pointer to TLS.
 #if defined(__i386__)
 #include <asm/ldt.h>
@@ -361,7 +363,7 @@ static int
 __pthread_start(void* arg) {
   pthread_internal_t* thread = reinterpret_cast<pthread_internal_t*>(arg);
 #if defined(__aarch64__)
-  if (thread->should_allocate_stack_mte_ringbuffer) {
+  if (UNLIKELY(thread->should_allocate_stack_mte_ringbuffer)) {
     thread->bionic_tcb->tls_slot(TLS_SLOT_STACK_MTE) = __allocate_stack_mte_ringbuffer(0, thread);
   }
 #endif
