@@ -34,6 +34,24 @@
       "parentUuid": "54400620_000beaa8",
       "revId": "2e65afecba6877eaffa6bda825ae156e6c682fe5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8ca544a_be596e2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2024-11-25T20:05:52Z",
+      "side": 1,
+      "message": "Indeed, atomic assignments default to seq_cst. I think this is the correct way to handle this for C-like code in a C++ file. The compiler otherwise has no way to tell that there are no racing accesses. For more conventional C++ code, the std::atomic constructor should dso the right thing.",
+      "parentUuid": "3af7969e_a9f624f6",
+      "revId": "2e65afecba6877eaffa6bda825ae156e6c682fe5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
