@@ -22,6 +22,30 @@
       },
       "revId": "4f3b7e1f97b8e298a29e85e5987c30621cac0f12",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89fa4d71_7bf5820f",
+        "filename": "libc/arch-x86_64/string/sse2-memmove-slm.S",
+        "patchSetId": 18
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-02T01:37:31Z",
+      "side": 1,
+      "message": "i\u0027m pretty sure this is exactly the same as what intel did in glibc too. there isn\u0027t obviously a better alternative when you have a lot of different cache sizes, though the question of \"will the bionic apex _ever_ be updated as a mainline module?\" is a good one, and (ignoring libc.a) there\u0027s an argument that we\u0027re currently in a local minimum.",
+      "parentUuid": "0d50f7c8_8292084a",
+      "range": {
+        "startLine": 191,
+        "startChar": 0,
+        "endLine": 191,
+        "endChar": 45
+      },
+      "revId": "4f3b7e1f97b8e298a29e85e5987c30621cac0f12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
