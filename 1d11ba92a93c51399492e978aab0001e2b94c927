@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a9bc78f_0acf9f61",
+        "filename": "tests/xom_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-02T14:16:04Z",
+      "side": 1,
+      "message": "that seems like a terrible idea --- surely this is exposed to userspace in some way? (if not, that seems like something that should be added first.)",
+      "revId": "1d11ba92a93c51399492e978aab0001e2b94c927",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
