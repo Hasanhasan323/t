@@ -34,6 +34,24 @@
       "parentUuid": "8a9bc78f_0acf9f61",
       "revId": "1d11ba92a93c51399492e978aab0001e2b94c927",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1735bc5d_0cb7631c",
+        "filename": "tests/xom_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-02T14:44:17Z",
+      "side": 1,
+      "message": "that\u0027s a bug though, and this is a hack --- what\u0027s the fix? is there support for a \"Features:\" entry that doesn\u0027t have a corresponding hwcap? if not, seems like we should add the missing hwcap?",
+      "parentUuid": "2714aeb5_a433040a",
+      "revId": "1d11ba92a93c51399492e978aab0001e2b94c927",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
