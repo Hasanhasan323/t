@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d50f7c8_8292084a",
+        "filename": "libc/arch-x86_64/string/sse2-memmove-slm.S",
+        "patchSetId": 18
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 1067793
+      },
+      "writtenOn": "2024-12-02T00:47:35Z",
+      "side": 1,
+      "message": "Does this always add a memory load where it used to be a constant ? \n\nCache size is always a constant per board, can this be an overhead?",
+      "range": {
+        "startLine": 191,
+        "startChar": 0,
+        "endLine": 191,
+        "endChar": 45
+      },
+      "revId": "4f3b7e1f97b8e298a29e85e5987c30621cac0f12",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
