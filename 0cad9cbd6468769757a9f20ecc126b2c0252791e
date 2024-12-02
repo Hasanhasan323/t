@@ -466,6 +466,24 @@
       "parentUuid": "841d2984_6bde144e",
       "revId": "0cad9cbd6468769757a9f20ecc126b2c0252791e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9d8bd67_25fcaf55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-02T14:17:18Z",
+      "side": 1,
+      "message": "(since that bug is now fixed, we should be able to actually fix this now...)",
+      "parentUuid": "dbc5cb1b_8833f4d8",
+      "revId": "0cad9cbd6468769757a9f20ecc126b2c0252791e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
