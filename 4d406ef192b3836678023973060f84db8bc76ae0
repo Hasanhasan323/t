@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63994896_4205ed70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-02T23:56:14Z",
+      "side": 1,
+      "message": "try https://android-review.googlesource.com/c/platform/bionic/+/3387020 instead?",
+      "revId": "4d406ef192b3836678023973060f84db8bc76ae0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
