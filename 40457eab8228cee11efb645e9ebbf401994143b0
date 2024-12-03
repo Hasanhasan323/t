@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5bfc9f4_fff308e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1943561
+      },
+      "writtenOn": "2024-12-03T18:53:00Z",
+      "side": 1,
+      "message": "Adding Samip for DrNo review",
+      "revId": "40457eab8228cee11efb645e9ebbf401994143b0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
