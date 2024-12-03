@@ -1,0 +1,89 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb67fdc2_cee1b499",
+        "filename": "libc/bionic/malloc_common.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-03T13:37:00Z",
+      "side": 1,
+      "message": "comment why this needs to move here from ndk_cruft?",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d23d7a48_1006d262",
+        "filename": "libc/malloc_debug/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-03T13:37:00Z",
+      "side": 1,
+      "message": "why? (and can we reduce the scope?)",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22f1f9ae_47192ddd",
+        "filename": "libc/malloc_hooks/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-03T13:37:00Z",
+      "side": 1,
+      "message": "why? (and can we reduce the scope?)",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21f4c2e6_039dc565",
+        "filename": "tests/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-03T13:37:00Z",
+      "side": 1,
+      "message": "why? (and can we reduce the scope?)",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c511a9df_1d08c9be",
+        "filename": "tests/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 676,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-03T13:37:00Z",
+      "side": 1,
+      "message": "i don\u0027t think this test actually needs _FORTIFY_SOURCE 2? it just cares that it\u0027s set to _something_...",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
