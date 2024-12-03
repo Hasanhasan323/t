@@ -22,6 +22,30 @@
       },
       "revId": "d34006b78de4317da35737546d5b6e55b6ac64d3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9103534_1b4c775e",
+        "filename": "libc/bionic/elf_note.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-03T20:40:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ddb805c_a13fae61",
+      "range": {
+        "startLine": 46,
+        "startChar": 17,
+        "endLine": 46,
+        "endChar": 23
+      },
+      "revId": "d34006b78de4317da35737546d5b6e55b6ac64d3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
