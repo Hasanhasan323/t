@@ -49,6 +49,9 @@ typedef void (*MallocMallocDisable)();
 typedef void (*MallocMallocEnable)();
 typedef int (*MallocMallopt)(int, int);
 typedef void* (*MallocAlignedAlloc)(size_t, size_t);
+typedef void* (*MallocMmap64)(void*, size_t, int, int, int, off64_t);
+typedef int (*MallocMunmap)(void*, size_t);
+typedef void* (*MallocMremap)(void*, size_t, size_t, int, void*);
 
 #if defined(HAVE_DEPRECATED_MALLOC_FUNCS)
 typedef void* (*MallocPvalloc)(size_t);
@@ -76,6 +79,9 @@ struct MallocDispatch {
   MallocMallopt mallopt;
   MallocAlignedAlloc aligned_alloc;
   MallocMallocInfo malloc_info;
+  MallocMmap64 mmap64;
+  MallocMunmap munmap;
+  MallocMremap mremap;
 } __attribute__((aligned(32)));
 
 #endif

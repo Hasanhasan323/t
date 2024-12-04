@@ -172,6 +172,9 @@ MallocDispatch MallocDebugTest::dispatch = {
   mallopt,
   aligned_alloc,
   malloc_info,
+  nullptr,
+  nullptr,
+  nullptr,
 };
 
 std::string ShowDiffs(uint8_t* a, uint8_t* b, size_t size) {

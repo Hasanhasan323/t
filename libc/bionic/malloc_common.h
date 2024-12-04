@@ -74,6 +74,12 @@ __END_DECLS
 
 #endif
 
+extern void* sys_mmap64(void* addr, size_t len, int prot, int flags, int fd, off64_t off);
+extern int sys_munmap(void* addr, size_t len);
+extern void* sys_mremap(void* old_address, size_t old_size, size_t new_size, int flags,
+                        void* new_address);
+#define Mmap(function) sys_## function
+
 const MallocDispatch* NativeAllocatorDispatch();
 
 static inline const MallocDispatch* GetDispatchTable() {

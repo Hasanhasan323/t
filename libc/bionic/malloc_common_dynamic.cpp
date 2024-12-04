@@ -104,6 +104,8 @@ static constexpr char kDebugPropertyOptions[] = "libc.debug.malloc.options";
 static constexpr char kDebugPropertyProgram[] = "libc.debug.malloc.program";
 static constexpr char kDebugEnvOptions[] = "LIBC_DEBUG_MALLOC_OPTIONS";
 
+static constexpr char heapprofdPrefix[] = "heapprofd";
+
 typedef void (*finalize_func_t)();
 typedef bool (*init_func_t)(const MallocDispatch*, bool*, const char*);
 typedef void (*get_malloc_leak_info_func_t)(uint8_t**, size_t*, size_t*, size_t*, size_t*);
@@ -194,7 +196,17 @@ static bool InitMallocFunctions(void* impl_handler, MallocDispatch* table, const
     return false;
   }
 #endif
-
+  if (strcmp(prefix, heapprofdPrefix) == 0) {
+    if (!InitMallocFunction<MallocMmap64>(impl_handler, &table->mmap64, prefix, "mmap64")) {
+      return false;
+    }
+    if (!InitMallocFunction<MallocMunmap>(impl_handler, &table->munmap, prefix, "munmap")) {
+      return false;
+    }
+    if (!InitMallocFunction<MallocMremap >(impl_handler, &table->mremap, prefix, "mremap")) {
+      return false;
+    }
+  }
   return true;
 }
 

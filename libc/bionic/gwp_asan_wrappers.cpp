@@ -170,6 +170,9 @@ const MallocDispatch gwp_asan_dispatch __attribute__((unused)) = {
     Malloc(mallopt),
     Malloc(aligned_alloc),
     Malloc(malloc_info),
+    nullptr,
+    nullptr,
+    nullptr,
 };
 
 bool isPowerOfTwo(uint64_t x) {

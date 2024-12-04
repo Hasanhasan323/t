@@ -89,6 +89,9 @@ static constexpr MallocDispatch __limit_dispatch
     LimitMallopt,
     LimitAlignedAlloc,
     LimitMallocInfo,
+    nullptr,
+    nullptr,
+    nullptr,
   };
 
 static _Atomic uint64_t gAllocated;

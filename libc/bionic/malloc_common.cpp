@@ -353,6 +353,9 @@ static constexpr MallocDispatch __libc_malloc_default_dispatch __attribute__((un
   Malloc(mallopt),
   Malloc(aligned_alloc),
   Malloc(malloc_info),
+  Mmap(mmap64),
+  Mmap(munmap),
+  Mmap(mremap),
 };
 
 const MallocDispatch* NativeAllocatorDispatch() {

@@ -37,6 +37,7 @@
 #include <sys/types.h>
 #include <unistd.h>
 
+#include "malloc_common.h"
 #include "platform/bionic/macros.h"
 #include "platform/bionic/page.h"
 #include "private/ErrnoRestorer.h"
@@ -114,6 +115,11 @@ int prlimit(pid_t pid, int resource, const rlimit* n32, rlimit* o32) {
 // architectures that support this system call all have 4KiB pages.
 extern "C" void* __mmap2(void*, size_t, int, int, int, size_t);
 
+void* sys_mmap64(void* addr, size_t size, int prot, int flags, int fd, off64_t offset) {
+  static constexpr size_t MMAP2_SHIFT = 12;
+  return __mmap2(addr, size, prot, flags, fd, offset >> MMAP2_SHIFT);
+}
+
 void* mmap64(void* addr, size_t size, int prot, int flags, int fd, off64_t offset) {
   static constexpr size_t MMAP2_SHIFT = 12;
 
@@ -129,7 +135,11 @@ void* mmap64(void* addr, size_t size, int prot, int flags, int fd, off64_t offse
     errno = ENOMEM;
     return MAP_FAILED;
   }
-
+  auto dispatch_table = GetDispatchTable();
+  if (__predict_false(dispatch_table != nullptr) &&
+      __predict_false(dispatch_table->mmap64 != nullptr)) {
+    return dispatch_table->mmap64(addr, size, prot, flags, fd, offset);
+  }
   return __mmap2(addr, size, prot, flags, fd, offset >> MMAP2_SHIFT);
 }
 
@@ -140,6 +150,10 @@ void* mmap(void* addr, size_t size, int prot, int flags, int fd, off_t offset) {
 // The only difference here is that the libc API uses varargs for the
 // optional `new_address` argument that's only used by MREMAP_FIXED.
 extern "C" void* __mremap(void*, size_t, size_t, int, void*);
+
+void* sys_mremap(void* old_address, size_t old_size, size_t new_size, int flags, void* new_address) {
+  return __mremap(old_address, old_size, new_size, flags, new_address);
+}
 
 void* mremap(void* old_address, size_t old_size, size_t new_size, int flags, ...) {
   // Prevent allocations large enough for `end - start` to overflow,
@@ -158,6 +172,11 @@ void* mremap(void* old_address, size_t old_size, size_t new_size, int flags, ...
     va_start(ap, flags);
     new_address = va_arg(ap, void*);
     va_end(ap);
+  }
+  auto dispatch_table = GetDispatchTable();
+  if (__predict_false(dispatch_table!= nullptr)
+      && __predict_false(dispatch_table->mremap != nullptr)) {
+    return dispatch_table->mremap(old_address, old_size, new_size, flags, new_address);
   }
   return __mremap(old_address, old_size, new_size, flags, new_address);
 }
