@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79532c82_90103387",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-05T15:55:43Z",
+      "side": 1,
+      "message": "i think a more useful TODO is \"we should add random offsets to this in future releases, to prevent future idiocy\"...",
+      "revId": "c5a925032982d34a5d90989ca47bab1e3486e40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
