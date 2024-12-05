@@ -70,6 +70,9 @@
 #define FLAG_GLOBALS_TAGGED   0x00000800 // globals have been tagged by MTE.
 #define FLAG_NEW_SOINFO       0x40000000 // new soinfo format
 
+// TODO(b/374452952): For reasons not entirely clear, at least one app depends
+// on the version number being exactly 6. Remove this comment once the offending
+// app is fixed.
 #define SOINFO_VERSION 6
 
 ElfW(Addr) call_ifunc_resolver(ElfW(Addr) resolver_addr);
