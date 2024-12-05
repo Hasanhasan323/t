@@ -34,6 +34,24 @@
       "parentUuid": "79532c82_90103387",
       "revId": "c5a925032982d34a5d90989ca47bab1e3486e40b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33aa0e88_dd57d479",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 76,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-05T16:01:54Z",
+      "side": 1,
+      "message": "although i keep forgetting this is ILP32-only ... maybe we should just stop adding _new_ workarounds here and abandon it in place, since the only purpose is to keep old ILP32 apps working?\n\n/me is very tempted to add a timebomb so that when folks upgrade to some future api level this is no longer maintained/checked. that means each app developer has to fix their broken code if/when they update their target api level and it\u0027s not tied to any specific dessert shipping.\n\nthat seems like the only way we actually get out of this mess, and have ILP32 match LP64?",
+      "parentUuid": "c792d032_e7755d00",
+      "revId": "c5a925032982d34a5d90989ca47bab1e3486e40b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
