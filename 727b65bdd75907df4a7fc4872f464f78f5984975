@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef465fe9_f15d3c1e",
+        "filename": "libc/bionic/malloc_common.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 162,
+      "author": {
+        "id": 1890456
+      },
+      "writtenOn": "2024-12-05T20:56:02Z",
+      "side": 1,
+      "message": "Maybe there were some errors. Since those errors are gone, I remove those unused changes.",
+      "parentUuid": "fb67fdc2_cee1b499",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d23d7a48_1006d262",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-12-03T13:37:00Z",
       "side": 1,
       "message": "why? (and can we reduce the scope?)",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27543aa3_03acc4ef",
+        "filename": "libc/malloc_debug/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1890456
+      },
+      "writtenOn": "2024-12-05T20:56:02Z",
+      "side": 1,
+      "message": "Same above.",
+      "parentUuid": "d23d7a48_1006d262",
       "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -52,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dea8df44_585246c2",
+        "filename": "libc/malloc_hooks/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 1890456
+      },
+      "writtenOn": "2024-12-05T20:56:02Z",
+      "side": 1,
+      "message": "Same above.",
+      "parentUuid": "22f1f9ae_47192ddd",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "21f4c2e6_039dc565",
@@ -65,6 +119,24 @@
       "writtenOn": "2024-12-03T13:37:00Z",
       "side": 1,
       "message": "why? (and can we reduce the scope?)",
+      "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c666a41_b93841c3",
+        "filename": "tests/Android.bp",
+        "patchSetId": 16
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 1890456
+      },
+      "writtenOn": "2024-12-05T20:56:02Z",
+      "side": 1,
+      "message": "Oh sorry I forgot to recheck. Maybe there were some errors. Since those errors are gone, I remove those unused changes.",
+      "parentUuid": "21f4c2e6_039dc565",
       "revId": "727b65bdd75907df4a7fc4872f464f78f5984975",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
