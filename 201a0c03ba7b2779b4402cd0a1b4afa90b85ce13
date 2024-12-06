@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "49bd2e52_5a8ed1b8",
+        "filename": "linker/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2024-12-06T22:32:16Z",
+      "side": 1,
+      "message": "This file appears to be missing from the CL.",
+      "range": {
+        "startLine": 549,
+        "startChar": 9,
+        "endLine": 549,
+        "endChar": 29
+      },
+      "revId": "201a0c03ba7b2779b4402cd0a1b4afa90b85ce13",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
