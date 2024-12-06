@@ -42,6 +42,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "42b83876_4578338a",
+        "filename": "libdl/include_private/android/dlext_private.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-06T23:43:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cf7059a8_ab0890e5",
+      "range": {
+        "startLine": 19,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 13
+      },
+      "revId": "b28b37a80b10d9b2b8abc08292e5e69f0391cb80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "70b4bb16_df99c46c",
@@ -55,6 +79,30 @@
       "writtenOn": "2024-12-06T23:39:04Z",
       "side": 1,
       "message": "in C bool is only available with \u003cstdbool.h\u003e",
+      "range": {
+        "startLine": 34,
+        "startChar": 37,
+        "endLine": 34,
+        "endChar": 42
+      },
+      "revId": "b28b37a80b10d9b2b8abc08292e5e69f0391cb80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fff0c8d_cda9c4f2",
+        "filename": "libdl/include_private/android/dlext_private.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-06T23:43:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "70b4bb16_df99c46c",
       "range": {
         "startLine": 34,
         "startChar": 37,
