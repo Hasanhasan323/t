@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "33c44aa6_4b98da85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-12-10T18:04:57Z",
+      "side": 1,
+      "message": "resolving",
+      "parentUuid": "f31cca94_9e2c74c8",
+      "revId": "9214225178b027d75a23b438fcb9453a86e95d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "01d2e507_921f3d69",
@@ -48,6 +66,24 @@
       "writtenOn": "2024-11-21T13:52:20Z",
       "side": 1,
       "message": "i assume we\u0027re going to need this for others? (otherwise strnlen is a bad example because riscv64 will be dropping its ifuncs as soon as we have qemu 9.2 and can just enable V all the time.)\n\nmaybe just add a TODO in the risc64 ifunc file saying to delete this when we delete the sole caller?",
+      "revId": "9214225178b027d75a23b438fcb9453a86e95d14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a91922f0_62a302ea",
+        "filename": "libc/private/llvm_libc_decls.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-12-10T18:04:57Z",
+      "side": 1,
+      "message": "\u003e i assume we\u0027re going to need this for others\n\nYes, and I plan on stacking strchr/memchr on top of this (though those are also riscv).\n\nWhen we start providing multiple function impls purely from llvm-libc (e.g., an x86-64-v3-optimized `strnlen` and a baseline one), we\u0027ll need to declare both somewhere around here. Probably best to keep at least the baseline decl centralized?\n\n\u003e maybe just add a TODO in the risc64 ifunc file saying to delete this when we delete the sole caller?\n\nDone",
+      "parentUuid": "01d2e507_921f3d69",
       "revId": "9214225178b027d75a23b438fcb9453a86e95d14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
