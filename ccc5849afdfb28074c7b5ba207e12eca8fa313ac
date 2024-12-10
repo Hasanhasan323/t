@@ -16,6 +16,23 @@
       "message": "As an update, the workaround I had for the __struct_group issue is looking dubious. I\u0027m working with the kernel people to figure out if there is a better way to handle this.",
       "revId": "ccc5849afdfb28074c7b5ba207e12eca8fa313ac",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b12e74c_97ff583c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-12-10T00:37:48Z",
+      "side": 1,
+      "message": "After talking to the kernel folks, it\u0027s not the macro that will be changes, but the usage of __struct_group. So fix is in pkt_cls.h instead.",
+      "revId": "ccc5849afdfb28074c7b5ba207e12eca8fa313ac",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
