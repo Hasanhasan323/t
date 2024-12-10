@@ -37,6 +37,7 @@
  * llvm-libc's Android.bp.
  */
 namespace llvmlibc {
+void* memchr(const void* src, int ch, size_t count);
 char* strchr(const char* src, int ch);
 size_t strnlen(const char* src, size_t n);
 }
