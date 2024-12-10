@@ -55,7 +55,8 @@ static bool have_fast_v() {
 
 DEFINE_IFUNC_FOR(memchr) {
   if (have_fast_v()) RETURN_FUNC(memchr_func_t, memchr_v);
-  RETURN_FUNC(memchr_func_t, memchr_gc);
+  // TODO: Delete the decl of this when this ifunc is deleted.
+  return llvmlibc::memchr;
 }
 MEMCHR_SHIM()
 
