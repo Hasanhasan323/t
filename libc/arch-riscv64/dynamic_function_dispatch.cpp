@@ -97,7 +97,8 @@ STRCAT_SHIM()
 
 DEFINE_IFUNC_FOR(strchr) {
   if (have_fast_v()) RETURN_FUNC(strchr_func_t, strchr_v);
-  RETURN_FUNC(strchr_func_t, strchr_gc);
+  // TODO: Delete the decl of this when this ifunc is deleted.
+  return llvmlibc::strchr;
 }
 STRCHR_SHIM()
 

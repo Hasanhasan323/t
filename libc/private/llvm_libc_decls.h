@@ -35,5 +35,6 @@
  * llvm-libc's Android.bp.
  */
 namespace llvmlibc {
+char* strchr(const char* src, int ch);
 size_t strnlen(const char* src, size_t n);
 }
