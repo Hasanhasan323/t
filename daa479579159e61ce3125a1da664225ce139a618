@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0339c19_57ac9869",
+        "filename": "libc/arch-riscv64/dynamic_function_dispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-10T18:11:58Z",
+      "side": 1,
+      "message": "if we\u0027re keeping this header, add the #include to \u003cprivate/bionic_ifuncs.h\u003e instead?",
+      "revId": "daa479579159e61ce3125a1da664225ce139a618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
