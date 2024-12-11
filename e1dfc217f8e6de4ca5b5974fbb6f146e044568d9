@@ -16,6 +16,23 @@
       "message": "PTAL...",
       "revId": "e1dfc217f8e6de4ca5b5974fbb6f146e044568d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3fa445c_5da5253d",
+        "filename": "linker/ElfReader_fuzzer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-12-11T17:26:14Z",
+      "side": 1,
+      "message": "Does this need a copyright statement? Or is the starting line supposed to be that.",
+      "revId": "e1dfc217f8e6de4ca5b5974fbb6f146e044568d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
