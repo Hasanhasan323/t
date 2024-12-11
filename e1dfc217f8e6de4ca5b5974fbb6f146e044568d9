@@ -33,6 +33,24 @@
       "message": "Does this need a copyright statement? Or is the starting line supposed to be that.",
       "revId": "e1dfc217f8e6de4ca5b5974fbb6f146e044568d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5ccb4b0_dc2557fd",
+        "filename": "linker/ElfReader_fuzzer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-11T18:48:34Z",
+      "side": 1,
+      "message": "good question ... i actually did this by accident (because i copy \u0026 pasted the fuzzer boilerplate from an existing fuzzer), but we\u0027re about 5 years behind the cool kids on this one, so let me see if i can get an authoritative answer about whether we can stop wasting electrons on useless boilerplate...",
+      "parentUuid": "e3fa445c_5da5253d",
+      "revId": "e1dfc217f8e6de4ca5b5974fbb6f146e044568d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
