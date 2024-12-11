@@ -33,6 +33,24 @@
       "message": "isn\u0027t the test broken at runtime without this? this file just shouldn\u0027t be built in those cases? (which is presumably just glibc?)",
       "revId": "6731e505adeb489c922518b046686037b32086c3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9a696d2_e72c1c00",
+        "filename": "tests/page_size_16kib_compat_test.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2024-12-11T22:16:58Z",
+      "side": 1,
+      "message": "Yes, but I wasn\u0027t sure why `__BIONIC__` is not set here, and a few other details, so if we ever have a 16 KB host support, this exposes the error and can be tested then (e.g. in such a case, we may actually use bionic on host - who knows the future). So, my principle is, hard error earlier, and that\u0027s why I chose this design.\n\nAnyway, I dumped the commandlines, and there was no #define which distinguished device/host. So, I wasn\u0027t sure what to do as I haven\u0027t worked in this area before, so that\u0027s why I used `__has_include` which I don\u0027t like. 😞 Not really sure why __BIONIC__ was not set.\n\nA few things:\n1. if we support 16 KB, and you are correct, then we can change it to \u0027#define IS_ANDROID_DL true\u0027 and L57 would become \u0027getpagesize() !\u003d 0x4000 \u0026\u0026 IS_ANDROID_DL\u0027 and then it would work.\n2. I am requesting in b/383190330, that Pawan to update these tests to test with app compat true and false, so it gets more coverage, so I believe some of these cases (such as app compat disabled and you get an error) should still work on host, so it\u0027s better to keep the file compiling as it is now.\n\nDo you know why the normal Android build flags aren\u0027t set here?",
+      "parentUuid": "c0b5f545_af4599dc",
+      "revId": "6731e505adeb489c922518b046686037b32086c3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
