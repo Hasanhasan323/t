@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03311643_b8ddf79c",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 610,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-11T21:34:28Z",
+      "side": 0,
+      "message": "(this file required a bit of a rewrite because the builtin wasn\u0027t happy with the use of 0 [and, to be fair, there were existing divide-by-zero warnings].)",
+      "revId": "1a2c4f89ce1b78466ab26e7568a6739cced6944c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
