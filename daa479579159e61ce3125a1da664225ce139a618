@@ -16,6 +16,24 @@
       "message": "if we\u0027re keeping this header, add the #include to \u003cprivate/bionic_ifuncs.h\u003e instead?",
       "revId": "daa479579159e61ce3125a1da664225ce139a618",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd12ead6_c6590973",
+        "filename": "libc/arch-riscv64/dynamic_function_dispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-12-11T15:51:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d0339c19_57ac9869",
+      "revId": "daa479579159e61ce3125a1da664225ce139a618",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
