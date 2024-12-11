@@ -51,6 +51,24 @@
       "parentUuid": "e3fa445c_5da5253d",
       "revId": "e1dfc217f8e6de4ca5b5974fbb6f146e044568d9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16016506_dea3ff05",
+        "filename": "linker/ElfReader_fuzzer.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-11T21:21:41Z",
+      "side": 1,
+      "message": "still not, apparently :-(",
+      "parentUuid": "b5ccb4b0_dc2557fd",
+      "revId": "e1dfc217f8e6de4ca5b5974fbb6f146e044568d9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
