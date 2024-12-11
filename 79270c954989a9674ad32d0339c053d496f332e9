@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ecc15b3_47fc96b0",
+        "filename": "libc/private/llvm_libc_decls.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1114194
+      },
+      "writtenOn": "2024-12-11T16:36:49Z",
+      "side": 1,
+      "message": "Prefer stddef.h for the declaration of `size_t` (rather than `stdint.h`).",
+      "fixSuggestions": [
+        {
+          "fixId": "8e15a457_10aa7269",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/private/llvm_libc_decls.h",
+              "range": {
+                "startLine": 31,
+                "startChar": 0,
+                "endLine": 32,
+                "endChar": 0
+              },
+              "replacement": "#include \u003cstddef.h\u003e\n"
+            }
+          ]
+        }
+      ],
+      "revId": "79270c954989a9674ad32d0339c053d496f332e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
