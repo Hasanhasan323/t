@@ -34,6 +34,24 @@
       ],
       "revId": "79270c954989a9674ad32d0339c053d496f332e9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fba5dc92_937c7640",
+        "filename": "libc/private/llvm_libc_decls.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-12-11T18:17:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ecc15b3_47fc96b0",
+      "revId": "79270c954989a9674ad32d0339c053d496f332e9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
