@@ -16,6 +16,23 @@
       "message": "Ping",
       "revId": "f756e4c123e82a4321966c6eda2429777c25e224",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "723584d0_0270b6b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1954524
+      },
+      "writtenOn": "2024-12-12T22:39:07Z",
+      "side": 1,
+      "message": "Not sure why I had the impression that we already reserve the entry like this. Anyway, LGTM",
+      "revId": "f756e4c123e82a4321966c6eda2429777c25e224",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
