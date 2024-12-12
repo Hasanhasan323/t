@@ -38,6 +38,11 @@ extern "C" __LIBC_HIDDEN__ uintptr_t __get_thread_stack_top() {
   return __get_thread()->stack_top;
 }
 
+__BIONIC_WEAK_FOR_NATIVE_BRIDGE
+extern "C" __LIBC_HIDDEN__ uintptr_t __get_thread_stack_bottom() {
+  return __get_thread()->stack_bottom;
+}
+
 /*
  * Implement fast stack unwinding for stack frames with frame pointers. Stores at most num_entries
  * return addresses to buffer buf. Returns the number of available return addresses, which may be
@@ -62,12 +67,22 @@ __attribute__((no_sanitize("address", "hwaddress"))) size_t android_unsafe_frame
     uintptr_t next_frame, return_addr;
   };
 
+  static uintptr_t main_thread_bottom = UINTPTR_MAX;
+
+  auto bottom = __get_thread_stack_bottom();
+  if (bottom == 0) {
+    bottom = main_thread_bottom;
+  }
   auto begin = reinterpret_cast<uintptr_t>(__builtin_frame_address(0));
   auto end = __get_thread_stack_top();
 
-  stack_t ss;
-  if (sigaltstack(nullptr, &ss) == 0 && (ss.ss_flags & SS_ONSTACK)) {
-    end = reinterpret_cast<uintptr_t>(ss.ss_sp) + ss.ss_size;
+  if (begin < bottom || begin > end) {
+    stack_t ss;
+    if (sigaltstack(nullptr, &ss) == 0 && (ss.ss_flags & SS_ONSTACK)) {
+      end = reinterpret_cast<uintptr_t>(ss.ss_sp) + ss.ss_size;
+    } else if (__get_thread_stack_bottom() == 0) {
+      main_thread_bottom = MIN(main_thread_bottom, begin);
+    }
   }
 
   size_t num_frames = 0;
