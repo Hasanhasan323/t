@@ -16,6 +16,23 @@
       "message": "back from vacation :party:\n\nhopefully TH will continue to be happy with this; if so, i\u0027ll land tomorrow morning",
       "revId": "9e89b2fd4aa4c4c08c435ff649c359c85405ce91",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5126c61_f14ea026",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067793
+      },
+      "writtenOn": "2024-12-13T07:23:54Z",
+      "side": 1,
+      "message": "This is kind of surprising that a generic impl is good enough when the original assembly code seems like it handles unaligned access etc; how was the performance difference?",
+      "revId": "9e89b2fd4aa4c4c08c435ff649c359c85405ce91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
