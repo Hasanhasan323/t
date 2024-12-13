@@ -16,6 +16,24 @@
       "message": "I presume that this is okay because at worst you might get a larger alignment than before on a 32 bit shared library?",
       "revId": "1a2c4f89ce1b78466ab26e7568a6739cced6944c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c14aa0a2_c395a8d4",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-13T19:52:55Z",
+      "side": 0,
+      "message": "no, my claim is that there are no current ILP32 uses of max_align_ (https://source.corp.google.com/search?q\u003dmax_align_%20file:bionic%2Flinker%2F\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main%20-file:prebuilts%2Fvndk%2F%20-file:prebuilts%2Fruntime%2F), and were there to be some added in future, it would be very annoying to find out that max_align_ is a lie on ILP32!\n\ni think this ties in to the transparent huge pages use --- afaik we _don\u0027t_ have that for ILP32, but if we did, i think the code as-is is wrong, and we\u0027d need to fix max_align_ in this way anyway? (not that i think we will, but just as another argument against the weird status quo.)",
+      "parentUuid": "7b8fa183_8616944a",
+      "revId": "1a2c4f89ce1b78466ab26e7568a6739cced6944c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
