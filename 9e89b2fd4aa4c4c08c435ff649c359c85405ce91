@@ -69,6 +69,24 @@
       "parentUuid": "150e0186_1cbdbcf9",
       "revId": "9e89b2fd4aa4c4c08c435ff649c359c85405ce91",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de5f80ec_786748e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-12-13T14:18:17Z",
+      "side": 1,
+      "message": "it\u0027s probably good to keep in mind that the x86 impl here didn\u0027t apply to x86_64. [this is the CL](https://android-review.git.corp.google.com/c/platform/bionic/+/3363339) that moved x86_64 from one generic (in bionic) impl to another (in llvm-libc) for many of these functions.\n\nif it\u0027s identified as something worthy of optimization, we can improve it for many arches through llvm-libc :)",
+      "parentUuid": "1f0f87dc_62659f87",
+      "revId": "9e89b2fd4aa4c4c08c435ff649c359c85405ce91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
