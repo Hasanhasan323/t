@@ -34,6 +34,24 @@
       "parentUuid": "7b8fa183_8616944a",
       "revId": "1a2c4f89ce1b78466ab26e7568a6739cced6944c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf22d76b_f7a8d62f",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-12-13T20:11:26Z",
+      "side": 0,
+      "message": "Seems reasonable to me then.",
+      "parentUuid": "c14aa0a2_c395a8d4",
+      "revId": "1a2c4f89ce1b78466ab26e7568a6739cced6944c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
