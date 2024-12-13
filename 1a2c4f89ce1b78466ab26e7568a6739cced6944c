@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b8fa183_8616944a",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 578,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-12-13T19:28:11Z",
+      "side": 0,
+      "message": "I presume that this is okay because at worst you might get a larger alignment than before on a 32 bit shared library?",
+      "revId": "1a2c4f89ce1b78466ab26e7568a6739cced6944c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
