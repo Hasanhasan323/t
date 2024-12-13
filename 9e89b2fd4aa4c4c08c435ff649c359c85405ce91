@@ -87,6 +87,24 @@
       "parentUuid": "1f0f87dc_62659f87",
       "revId": "9e89b2fd4aa4c4c08c435ff649c359c85405ce91",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c9a4ffc_984bb668",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-13T17:37:13Z",
+      "side": 1,
+      "message": "https://android-review.git.corp.google.com/c/platform/system/libbase/+/3413617 removes the premature strrchr() in libbase logging.",
+      "parentUuid": "de5f80ec_786748e4",
+      "revId": "9e89b2fd4aa4c4c08c435ff649c359c85405ce91",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
