@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a66648a1_bc9f0a47",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-16T14:06:33Z",
+      "side": 1,
+      "message": "(otherwise lgtm.)",
+      "revId": "fd27bf592d1c9fae66ff68fa1c500bff4104226c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dbf5add4_1e6cc70a",
+        "filename": "libc/bionic/sys_statvfs.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-16T14:06:33Z",
+      "side": 1,
+      "message": "may as well cast this straight to uint64_t, since it\u0027s going to be promoted anyway, so readers don\u0027t have to think as much about whether this is correct?",
+      "range": {
+        "startLine": 29,
+        "startChar": 28,
+        "endLine": 29,
+        "endChar": 36
+      },
+      "revId": "fd27bf592d1c9fae66ff68fa1c500bff4104226c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
