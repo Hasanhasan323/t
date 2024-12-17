@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4457d5d8_cc24fec7",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 625,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2024-12-17T14:49:26Z",
+      "side": 0,
+      "message": "actually, forgot to rm this. one sec.",
+      "range": {
+        "startLine": 625,
+        "startChar": 0,
+        "endLine": 625,
+        "endChar": 60
+      },
+      "revId": "24b2459e43bed0a0495ce780949f497fb6a7c49a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
