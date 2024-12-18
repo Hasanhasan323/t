@@ -568,11 +568,13 @@ bool ElfReader::CheckProgramHeaderAlignment() {
 
   for (size_t i = 0; i < phdr_num_; ++i) {
     const ElfW(Phdr)* phdr = &phdr_table_[i];
+    if (phdr->p_type != PT_LOAD) continue;
 
     // p_align must be 0, 1, or a positive, integral power of two.
-    if (phdr->p_type != PT_LOAD || ((phdr->p_align & (phdr->p_align - 1)) != 0)) {
-      // TODO: reject ELF files with bad p_align values.
-      continue;
+    if (((phdr->p_align & (phdr->p_align - 1)) != 0)) {
+      DL_ERR_AND_LOG("\"%s\" has invalid p_align: %zx", name_.c_str(),
+                     static_cast<size_t>(phdr->p_align));
+      return false;
     }
 
     max_align_ = std::max(max_align_, static_cast<size_t>(phdr->p_align));
