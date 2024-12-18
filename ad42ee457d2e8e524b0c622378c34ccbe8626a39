@@ -69,6 +69,24 @@
       "parentUuid": "e6baabac_77ec2cb4",
       "revId": "ad42ee457d2e8e524b0c622378c34ccbe8626a39",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1b9b1f1_6da79e7d",
+        "filename": "libc/platform/bionic/reserved_signals.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2024-12-18T21:22:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5556349f_1c42f16e",
+      "revId": "ad42ee457d2e8e524b0c622378c34ccbe8626a39",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
