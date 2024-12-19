@@ -2275,6 +2275,7 @@ cc_defaults {
         "-E",
         "-Wall",
         "-Werror",
+        "-Wno-unused-command-line-argument",
         "-nostdinc",
     ],
 }
