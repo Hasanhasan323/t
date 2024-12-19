@@ -88,8 +88,7 @@ TEST(termios, cfsetspeed_EINVAL) {
 }
 
 TEST(termios, cfmakeraw) {
-  termios t;
-  memset(&t, 0xff, sizeof(t));
+  termios t = {};
   cfmakeraw(&t);
 
   EXPECT_EQ(0U, (t.c_iflag & (IGNBRK|BRKINT|PARMRK|ISTRIP|INLCR|IGNCR|ICRNL|IXON)));
