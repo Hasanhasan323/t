@@ -16,6 +16,226 @@
       "message": "Ping.",
       "revId": "f2d5a3fe3226727ce2e1d554a12025f65e2e05a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0c98c50_43443855",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1954524
+      },
+      "writtenOn": "2024-12-20T19:48:29Z",
+      "side": 1,
+      "message": "Just small nits",
+      "revId": "f2d5a3fe3226727ce2e1d554a12025f65e2e05a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c731632e_e5edc83e",
+        "filename": "libc/malloc_debug/RecordData.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 193,
+      "author": {
+        "id": 1954524
+      },
+      "writtenOn": "2024-12-20T19:48:29Z",
+      "side": 1,
+      "message": "How about the name \"alloc_size\" or something that indicates this is the allocation size",
+      "range": {
+        "startLine": 193,
+        "startChar": 54,
+        "endLine": 193,
+        "endChar": 58
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "7f179b04_11f90e9d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 193,
+                "startChar": 0,
+                "endLine": 194,
+                "endChar": 0
+              },
+              "replacement": "int64_t RecordData::GetPresentBytes(void* ptr, size_t alloc_size) {\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 195,
+                "startChar": 0,
+                "endLine": 196,
+                "endChar": 0
+              },
+              "replacement": "  if (addr \u003d\u003d 0 || alloc_size \u003d\u003d 0) {\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 203,
+                "startChar": 0,
+                "endLine": 204,
+                "endChar": 0
+              },
+              "replacement": "  size_t last_page \u003d ((addr + alloc_size - 1) \u0026 ~page_size_mask) / page_size;\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 227,
+                "startChar": 0,
+                "endLine": 228,
+                "endChar": 0
+              },
+              "replacement": "          if (present_bytes \u003e\u003d alloc_size) {\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 229,
+                "startChar": 0,
+                "endLine": 230,
+                "endChar": 0
+              },
+              "replacement": "            return alloc_size;\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 232,
+                "startChar": 0,
+                "endLine": 233,
+                "endChar": 0
+              },
+              "replacement": "          present_bytes +\u003d ((addr + alloc_size - 1) \u0026 page_size_mask) + 1;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f2d5a3fe3226727ce2e1d554a12025f65e2e05a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "637c672f_dbfe07c8",
+        "filename": "libc/malloc_debug/RecordData.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1954524
+      },
+      "writtenOn": "2024-12-20T19:48:29Z",
+      "side": 1,
+      "message": "How about \"kMaxReadPages\"? I was wondering if we can only get the information when it\u0027s size is smaller or equal to 4 MB so maybe a different name can help with understanding it faster",
+      "range": {
+        "startLine": 205,
+        "startChar": 19,
+        "endLine": 205,
+        "endChar": 28
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "a5a13fb6_d7adec02",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 205,
+                "startChar": 0,
+                "endLine": 207,
+                "endChar": 0
+              },
+              "replacement": "  constexpr size_t kMaxReadPages \u003d 1024;\n  uint64_t page_data[kMaxReadPages];\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 212,
+                "startChar": 0,
+                "endLine": 214,
+                "endChar": 0
+              },
+              "replacement": "    if (num_pages \u003e kMaxReadPages) {\n      num_pages \u003d kMaxReadPages;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f2d5a3fe3226727ce2e1d554a12025f65e2e05a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ecbbb1a_e5eb8670",
+        "filename": "libc/malloc_debug/RecordData.cpp",
+        "patchSetId": 5
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1954524
+      },
+      "writtenOn": "2024-12-20T19:48:29Z",
+      "side": 1,
+      "message": "Just wondering if we want to hoist this out of the top loop, will let you decide.",
+      "range": {
+        "startLine": 225,
+        "startChar": 2,
+        "endLine": 230,
+        "endChar": 11
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "fcf74046_c4c7839e",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 193,
+                "startChar": 0,
+                "endLine": 194,
+                "endChar": 0
+              },
+              "replacement": "int64_t RecordData::GetPresentBytes(const void* ptr, size_t size) {\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 210,
+                "startChar": 0,
+                "endLine": 210,
+                "endChar": 0
+              },
+              "replacement": "\n  // Check if the first page is present.\n  if (page_data[0] \u0026 (1ULL \u003c\u003c 63)) {\n    present_bytes \u003d page_size - (addr \u0026 page_size_mask);\n    if (present_bytes \u003e\u003d size) {\n      // The allocation fits on a single page and that page is present.\n      return size;\n    }\n  }\n\n"
+            },
+            {
+              "path": "libc/malloc_debug/RecordData.cpp",
+              "range": {
+                "startLine": 225,
+                "startChar": 0,
+                "endLine": 232,
+                "endChar": 0
+              },
+              "replacement": "        if (cur_page + i \u003d\u003d last_page) {\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f2d5a3fe3226727ce2e1d554a12025f65e2e05a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
