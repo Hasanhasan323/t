@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c214eae7_907301dc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-12-20T00:41:04Z",
+      "side": 1,
+      "message": "I could have changed the arrays to initializers too, but I think memsets make a bit more sense in that case.",
+      "revId": "2a3918828b1217ae04d3e3b43f8a56707c9bea14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
