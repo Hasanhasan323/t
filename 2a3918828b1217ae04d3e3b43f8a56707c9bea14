@@ -16,6 +16,23 @@
       "message": "I could have changed the arrays to initializers too, but I think memsets make a bit more sense in that case.",
       "revId": "2a3918828b1217ae04d3e3b43f8a56707c9bea14",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cafaae0_fd5e880f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-12-20T16:34:03Z",
+      "side": 1,
+      "message": "thanks!",
+      "revId": "2a3918828b1217ae04d3e3b43f8a56707c9bea14",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
