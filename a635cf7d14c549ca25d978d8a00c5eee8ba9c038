@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e401821_70531480",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-07T23:49:19Z",
+      "side": 1,
+      "message": "\"anywhere there\u0027s a naked `+` in the linker, there\u0027s probably a bug\" :-)",
+      "revId": "a635cf7d14c549ca25d978d8a00c5eee8ba9c038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
