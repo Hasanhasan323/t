@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8dfc5e53_af50aa46",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-08T23:36:49Z",
+      "side": 1,
+      "message": "https://man7.org/linux/man-pages/man2/fstatat.2.html says it allows an empty string, not a null argument. Who\u0027s right?",
+      "revId": "6171414758fb159d7829c5edcc2264b53e2ea699",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
