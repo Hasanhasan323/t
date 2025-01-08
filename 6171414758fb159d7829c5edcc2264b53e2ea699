@@ -16,6 +16,24 @@
       "message": "https://man7.org/linux/man-pages/man2/fstatat.2.html says it allows an empty string, not a null argument. Who\u0027s right?",
       "revId": "6171414758fb159d7829c5edcc2264b53e2ea699",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2538b782_f7229a7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-08T23:41:37Z",
+      "side": 1,
+      "message": "the man page is wrong. (well, \"out of date\": like i said in the commit message, this is new in 6.11.)\n\ni\u0027ll send a man-pages fix upstream...",
+      "parentUuid": "8dfc5e53_af50aa46",
+      "revId": "6171414758fb159d7829c5edcc2264b53e2ea699",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
