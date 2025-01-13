@@ -16,6 +16,64 @@
       "message": "\"anywhere there\u0027s a naked `+` in the linker, there\u0027s probably a bug\" :-)",
       "revId": "a635cf7d14c549ca25d978d8a00c5eee8ba9c038",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "149e020c_6940b5b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-01-13T15:22:50Z",
+      "side": 1,
+      "message": "Thanks enh!",
+      "revId": "a635cf7d14c549ca25d978d8a00c5eee8ba9c038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d978f10_1960bc7a",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 785,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-01-13T15:22:50Z",
+      "side": 1,
+      "message": "nit: p_filesz",
+      "range": {
+        "startLine": 785,
+        "startChar": 58,
+        "endLine": 785,
+        "endChar": 65
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "2ee83691_99a7b61d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "linker/linker_phdr.cpp",
+              "range": {
+                "startLine": 785,
+                "startChar": 0,
+                "endLine": 786,
+                "endChar": 0
+              },
+              "replacement": "             name_.c_str(), reinterpret_cast\u003cvoid*\u003e(phdr-\u003ep_filesz), fd_,\n"
+            }
+          ]
+        }
+      ],
+      "revId": "a635cf7d14c549ca25d978d8a00c5eee8ba9c038",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
