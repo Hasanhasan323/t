@@ -20,3 +20,11 @@ LIBC_O {
   local:
     *;
 };
+
+LIBC_36 { # introduced=36
+  global:
+    _ZdaPvj; # arm x86 weak
+    _ZdaPvm; # arm64 x86_64 riscv64 weak
+    _ZdlPvj; # arm x86 weak
+    _ZdlPvm; # arm64 x86_64 riscv64 weak
+} LIBC_O;
