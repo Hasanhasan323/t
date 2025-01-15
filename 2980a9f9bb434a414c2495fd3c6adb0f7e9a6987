@@ -16,6 +16,24 @@
       "message": "there\u0027s no oryon that _doesn\u0027t_ have asimd, right, so this is always true?",
       "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c7c84a6_6d88e3b6",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 3365718
+      },
+      "writtenOn": "2025-01-15T06:41:29Z",
+      "side": 1,
+      "message": "Add info:\n\nA: Coverage conditions for stability test\nA1- Test memset for both zero and non-zero cases.\nA2- Set length ranging from 1 to 256k.\nA3- Align target address to 4K, then offset the starting address from 0 to 65.\nTest data validity within the range and check boundary conditions at the edges of the address.\n\nB: Dynamic function logic\nB1- Use simpleperf to confirm that the valid branch is executed.\nB2- Determine the platform locally and remove the HWCAP_ASIMD check to reduce\noverhead. However, for the entire Oryon series, it is unclear if there are cases that do not support ASIMD. Can Google help confirm the situation for the Oryon series, and whether the no-asimd branch can be removed?\nAt the same time, the format before the dynamic function also included an\nASIMD check. If ASIMD support is added\n\nThank you!",
+      "parentUuid": "6ff6652e_49f1249a",
+      "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
