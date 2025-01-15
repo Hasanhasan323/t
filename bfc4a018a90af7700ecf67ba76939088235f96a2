@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "985bc2b5_31b0191e",
+        "filename": "docs/native_allocator.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-15T15:34:01Z",
+      "side": 1,
+      "message": "i don\u0027t think it was called V publicly ... that\u0027s one reason why i\u0027ve switched to only ever using api levels. (though that\u0027s more convenient for _app_ developers than OS developers.)\n\nhttps://apilevels.com/ says \"Android 15\" but i hate the numeric \"names\" because they look so much like (completely different) api levels. up to you whether you want to go all the way to `Android 15 (\"V\", API level 35)` :-)",
+      "range": {
+        "startLine": 18,
+        "startChar": 36,
+        "endLine": 18,
+        "endChar": 37
+      },
+      "revId": "bfc4a018a90af7700ecf67ba76939088235f96a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
