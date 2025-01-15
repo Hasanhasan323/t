@@ -46,6 +46,30 @@
       },
       "revId": "bfc4a018a90af7700ecf67ba76939088235f96a2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22b91628_0e5e1ea9",
+        "filename": "docs/native_allocator.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-15T21:53:54Z",
+      "side": 1,
+      "message": "(yeah, makes sense to me [obviously, given status.md] ... i just didn\u0027t want to bias you too much with _my_ dislike of the \"marketing names\" :-) )",
+      "parentUuid": "7bf4bf74_e82a74f7",
+      "range": {
+        "startLine": 18,
+        "startChar": 36,
+        "endLine": 18,
+        "endChar": 37
+      },
+      "revId": "bfc4a018a90af7700ecf67ba76939088235f96a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
