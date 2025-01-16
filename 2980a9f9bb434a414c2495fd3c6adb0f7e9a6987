@@ -34,6 +34,24 @@
       "parentUuid": "6ff6652e_49f1249a",
       "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4070e26e_8451c566",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-16T17:58:58Z",
+      "side": 1,
+      "message": "\u003e Can Google help confirm the situation for the Oryon series, and whether the no-asimd branch can be removed?\n\nyeah, i\u0027ll talk to qcom and see what they say about this patch in general...",
+      "parentUuid": "2c7c84a6_6d88e3b6",
+      "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
