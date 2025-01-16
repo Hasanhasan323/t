@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25395eff_aed1bd62",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2025-01-16T17:44:28Z",
+      "side": 1,
+      "message": "Hey Peter, WDYT? There is the case where the altstack is on the stack of the thread, in which case the bounds would be the stack of the thread after this, rather than the altstack. But that would still be valid memory, so we shouldn\u0027t fault. And the last address of the stack _should_ be 0, so we stop in the normal case.",
+      "revId": "beb33150e9f5cd46ec3f4cf878049f689f9036a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
