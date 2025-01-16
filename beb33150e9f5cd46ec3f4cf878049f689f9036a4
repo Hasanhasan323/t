@@ -16,6 +16,111 @@
       "message": "Hey Peter, WDYT? There is the case where the altstack is on the stack of the thread, in which case the bounds would be the stack of the thread after this, rather than the altstack. But that would still be valid memory, so we shouldn\u0027t fault. And the last address of the stack _should_ be 0, so we stop in the normal case.",
       "revId": "beb33150e9f5cd46ec3f4cf878049f689f9036a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7460080_3ffd022a",
+        "filename": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2025-01-16T19:03:25Z",
+      "side": 1,
+      "message": "These names were fine when we just had two of them but maybe now that we also track the stack bottom it would be best to rename these (e.g. to `fp` and `top`) to make the meaning clearer.",
+      "fixSuggestions": [
+        {
+          "fixId": "decdd831_dac6a9a4",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 76,
+                "startChar": 0,
+                "endLine": 78,
+                "endChar": 0
+              },
+              "replacement": "  auto fp \u003d reinterpret_cast\u003cuintptr_t\u003e(__builtin_frame_address(0));\n  auto top \u003d __get_thread_stack_top();\n"
+            },
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 79,
+                "startChar": 0,
+                "endLine": 80,
+                "endChar": 0
+              },
+              "replacement": "  if (fp \u003c bottom || fp \u003e top) {\n"
+            },
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 82,
+                "startChar": 0,
+                "endLine": 83,
+                "endChar": 0
+              },
+              "replacement": "      top \u003d reinterpret_cast\u003cuintptr_t\u003e(ss.ss_sp) + ss.ss_size;\n"
+            },
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 84,
+                "startChar": 0,
+                "endLine": 85,
+                "endChar": 0
+              },
+              "replacement": "      main_thread_bottom \u003d MIN(main_thread_bottom, fp);\n"
+            },
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 95,
+                "startChar": 0,
+                "endLine": 96,
+                "endChar": 0
+              },
+              "replacement": "    auto* frame \u003d reinterpret_cast\u003cframe_record*\u003e(fp - 16);\n"
+            },
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 97,
+                "startChar": 0,
+                "endLine": 98,
+                "endChar": 0
+              },
+              "replacement": "    auto* frame \u003d reinterpret_cast\u003cframe_record*\u003e(fp);\n"
+            },
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 107,
+                "startChar": 0,
+                "endLine": 108,
+                "endChar": 0
+              },
+              "replacement": "    if (frame-\u003enext_frame \u003c fp + sizeof(frame_record) || frame-\u003enext_frame \u003e\u003d top ||\n"
+            },
+            {
+              "path": "libc/bionic/android_unsafe_frame_pointer_chase.cpp",
+              "range": {
+                "startLine": 111,
+                "startChar": 0,
+                "endLine": 112,
+                "endChar": 0
+              },
+              "replacement": "    fp \u003d frame-\u003enext_frame;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "beb33150e9f5cd46ec3f4cf878049f689f9036a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
