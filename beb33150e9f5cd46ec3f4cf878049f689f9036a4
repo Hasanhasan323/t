@@ -200,6 +200,30 @@
       ],
       "revId": "beb33150e9f5cd46ec3f4cf878049f689f9036a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b025765b_7621421d",
+        "filename": "libc/bionic/pthread_internal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-17T19:51:16Z",
+      "side": 1,
+      "message": "here seems better (more intention-revealing) until/unless we hit an app compat issue.",
+      "parentUuid": "8c610304_be5ba8c2",
+      "range": {
+        "startLine": 152,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 25
+      },
+      "revId": "beb33150e9f5cd46ec3f4cf878049f689f9036a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
