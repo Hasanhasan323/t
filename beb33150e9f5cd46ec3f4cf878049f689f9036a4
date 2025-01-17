@@ -139,6 +139,67 @@
       ],
       "revId": "beb33150e9f5cd46ec3f4cf878049f689f9036a4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c610304_be5ba8c2",
+        "filename": "libc/bionic/pthread_internal.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2025-01-17T19:48:42Z",
+      "side": 1,
+      "message": "@enh@google.com before I fix up the test.. is this a good location, or should I add it to the end of the struct?",
+      "range": {
+        "startLine": 152,
+        "startChar": 0,
+        "endLine": 152,
+        "endChar": 25
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "303ba94f_b84e5f6d",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/bionic/pthread_internal.h",
+              "range": {
+                "startLine": 149,
+                "startChar": 0,
+                "endLine": 151,
+                "endChar": 0
+              },
+              "replacement": "  // A pointer to the top of the stack. This lets android_unsafe_frame_pointer_chase\n  // determine the top of the stack quickly, which would otherwise require special\n  // logic for the main thread.\n"
+            },
+            {
+              "path": "libc/bionic/pthread_internal.h",
+              "range": {
+                "startLine": 152,
+                "startChar": 0,
+                "endLine": 153,
+                "endChar": 0
+              },
+              "replacement": ""
+            },
+            {
+              "path": "libc/bionic/pthread_internal.h",
+              "range": {
+                "startLine": 188,
+                "startChar": 0,
+                "endLine": 188,
+                "endChar": 0
+              },
+              "replacement": "\n  // A pointer to the bottom of the stack. This lets android_unsafe_frame_pointer_chase\n  // determine the bottom of the stack quickly, which would otherwise require special\n  // logic for the main thread.\n  uintptr_t stack_bottom;\n"
+            }
+          ]
+        }
+      ],
+      "revId": "beb33150e9f5cd46ec3f4cf878049f689f9036a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
