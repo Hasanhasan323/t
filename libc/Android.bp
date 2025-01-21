@@ -793,6 +793,11 @@ cc_library_static {
                 "arch-riscv64/string/__memcpy_chk.S",
             ],
         },
+        x86_64: {
+            srcs: [
+                "arch-x86_64/string/__memcpy_chk.S",
+            ],
+        },
     },
 }
 
