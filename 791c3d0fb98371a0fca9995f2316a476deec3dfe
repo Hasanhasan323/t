@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84755b6f_b4ed4114",
+        "filename": "libc/arch-x86_64/string/__memcpy_chk.S",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-21T22:53:01Z",
+      "side": 1,
+      "message": "ENTRY will do this for you",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c83160db_9bd0155c",
+        "filename": "libc/bionic/fortify.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-21T22:53:01Z",
+      "side": 1,
+      "message": "do 32-bit x86 too while you\u0027re here, and then delete this?",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
