@@ -87,6 +87,24 @@
       "parentUuid": "98942f64_96569e76",
       "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4196a69a_ac7ee160",
+        "filename": "libc/bionic/fortify.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-01-22T20:57:03Z",
+      "side": 1,
+      "message": "I don\u0027t doubt the C version works in general, but it seems to get (mis-?)optimized into an unconditional call to `__memcpy_chk_fail()` in the case I\u0027ve been looking into, which involves Rust running in a bare-metal (ish) environment (b/389669171), which is very similar to a previous aarch64 problem: https://android-review.git.corp.google.com/c/platform/bionic/+/2337445/comment/86904fc4_9fdfd2f5/\n\nIt\u0027s possible this is because of some compiler misconfiguration on our end, but the asm version papers over the issues.\n\n(I\u0027m happy to add/improve these for general use and performance improvement anyway, but I am in the middle of debugging some other stuff right now, so it may be a little while.)",
+      "parentUuid": "cbf8deb6_e91591d7",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
