@@ -141,6 +141,24 @@
       "parentUuid": "c2259e8e_fe692f55",
       "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0c65902_06af66de",
+        "filename": "libc/bionic/fortify.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-01-22T22:04:33Z",
+      "side": 1,
+      "message": "Yeah, sorry for the confusion and lack of context - I uploaded this mostly to share with other folks looking into the same problem, but the review is very welcome too.",
+      "parentUuid": "530dac10_02e03056",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
