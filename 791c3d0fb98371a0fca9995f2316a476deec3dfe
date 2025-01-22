@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9b9bf2f_508f776a",
+        "filename": "libc/arch-x86_64/string/__memcpy_chk.S",
+        "patchSetId": 3
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-01-22T20:18:46Z",
+      "side": 1,
+      "message": "Removed the extra `.section` statement.",
+      "parentUuid": "84755b6f_b4ed4114",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c83160db_9bd0155c",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-01-21T22:53:01Z",
       "side": 1,
       "message": "do 32-bit x86 too while you\u0027re here, and then delete this?",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98942f64_96569e76",
+        "filename": "libc/bionic/fortify.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-01-22T20:18:46Z",
+      "side": 1,
+      "message": "I added a 32-bit x86 implementation, although I am not sure how to test it.\n\n(It\u0027s also not clear to me why the C version doesn\u0027t work correctly; this seems to be working around a bug or compiler misconfiguration somewhere, but it\u0027s what we are doing on other architectures, so at least it will be consistent now.)",
+      "parentUuid": "c83160db_9bd0155c",
       "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
