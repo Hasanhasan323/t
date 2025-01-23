@@ -159,6 +159,24 @@
       "parentUuid": "530dac10_02e03056",
       "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29517e3a_c7f11cfc",
+        "filename": "libc/bionic/fortify.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-01-23T16:42:50Z",
+      "side": 1,
+      "message": "\u003e now you\u0027ve made me look, i do think that \"adding the extra check and falling through into our now-sole x86/x86-64 memcpy implementation(s)\" is a solid plan here for someone, possibly also gbiv\n\nsounds fine to me for x86 memmove (we already do the fallthrough trick for memset there, too), though i\u0027m not sure which direction x86-64 will end up taking. if we end up using ifuncs for these functions, seems we\u0027d either need `_chk` ifuncs or to swap back to this impl?",
+      "parentUuid": "a0c65902_06af66de",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
