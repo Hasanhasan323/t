@@ -195,6 +195,24 @@
       "parentUuid": "29517e3a_c7f11cfc",
       "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71861158_ef58d177",
+        "filename": "libc/bionic/fortify.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 494,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-01-24T22:30:25Z",
+      "side": 1,
+      "message": "I scoped this change down to just add x86 __memcpy_chk asm versions (not dealing with the librust_baremetal parts yet) and sent a couple of test fixes as follow-ups; please take a look when you have a moment.",
+      "parentUuid": "f0606043_5093fc0a",
+      "revId": "791c3d0fb98371a0fca9995f2316a476deec3dfe",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
