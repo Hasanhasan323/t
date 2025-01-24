@@ -16,6 +16,24 @@
       "message": "Thank you for the review so far, I believe one more +2 is needed as this is a non google CL.",
       "revId": "7cdecd9ed3e8ad7ba79df60d427146973ccfdba5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f6ce097_fbfcb249",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-24T13:11:38Z",
+      "side": 1,
+      "message": "your bigger problem is that you have a merge conflict on the frameworks/base cl, and no-one\u0027s signed off on the api change there... schfan\u0027s back on monday, so we\u0027ll see what they say then...",
+      "parentUuid": "b1a32272_f45aec74",
+      "revId": "7cdecd9ed3e8ad7ba79df60d427146973ccfdba5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
