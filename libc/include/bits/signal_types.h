@@ -34,27 +34,22 @@
 #include <linux/signal.h>
 #include <sys/types.h>
 
-/* The arm and x86 kernel header files don't define _NSIG. */
-#ifndef _KERNEL__NSIG
-#define _KERNEL__NSIG 64
-#endif
-
-/* Userspace's NSIG is the kernel's _NSIG + 1. */
-#define _NSIG (_KERNEL__NSIG + 1)
-#define NSIG _NSIG
+/** The number of signals (the highest supported signal number plus one). */
+#define NSIG 65
+/** A traditional alternative name for NSIG. */
+#define _NSIG 65
 
 typedef int sig_atomic_t;
 
 typedef __sighandler_t sig_t; /* BSD compatibility. */
 typedef __sighandler_t sighandler_t; /* glibc compatibility. */
 
-/* sigset_t is already large enough on LP64, but LP32's sigset_t
- * is just `unsigned long`.
- */
 #if defined(__LP64__)
+/* The kernel LP64 sigset_t is fine; this typedef is just for source compatibility. */
 typedef sigset_t sigset64_t;
 #else
-typedef struct { unsigned long __bits[_KERNEL__NSIG/(8*sizeof(long))]; } sigset64_t;
+/* The LP32 sigset_t is only 32 bits, so we need a 64-bit sigset64_t for RT signals. */
+typedef struct { unsigned long __bits[64/(8*sizeof(long))]; } sigset64_t;
 #endif
 
 /* The kernel's struct sigaction doesn't match the POSIX one. */
