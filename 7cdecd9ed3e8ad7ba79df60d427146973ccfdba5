@@ -34,6 +34,24 @@
       "parentUuid": "b1a32272_f45aec74",
       "revId": "7cdecd9ed3e8ad7ba79df60d427146973ccfdba5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3f36e9f_2ef8c674",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1290458
+      },
+      "writtenOn": "2025-01-24T18:23:09Z",
+      "side": 1,
+      "message": "Also problematic is they\u0027re asking for flags, and Gantry is corp-only. So hopefully they have a generic catch-all flag you can re-use.",
+      "parentUuid": "7f6ce097_fbfcb249",
+      "revId": "7cdecd9ed3e8ad7ba79df60d427146973ccfdba5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
