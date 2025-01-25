@@ -1,0 +1,62 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "83d55be4_2bc76e96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067793
+      },
+      "writtenOn": "2025-01-25T04:03:04Z",
+      "side": 1,
+      "message": "nice, this was a mystery",
+      "revId": "4f7d3d620e19de2895d077fc9569de01c45221bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9badf36_e17e40aa",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 961,
+      "author": {
+        "id": 1067793
+      },
+      "writtenOn": "2025-01-25T04:03:04Z",
+      "side": 1,
+      "message": "add a comment here that this is to work around compiler understanding and pre-optimizing so that the tested function does not get called?\n\n(I haven\u0027t tested but doing things like taking a reference to the function and calling the function pointer might also force calling of the function?)",
+      "range": {
+        "startLine": 961,
+        "startChar": 0,
+        "endLine": 961,
+        "endChar": 31
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "b0e6f4af_7293b3e0",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "tests/fortify_test.cpp",
+              "range": {
+                "startLine": 961,
+                "startChar": 0,
+                "endLine": 961,
+                "endChar": 0
+              },
+              "replacement": "  // Use atoi(\"-1\") to work around compiler understanding and pre-optimizing so\n  // that the tested function does not get called.\n"
+            }
+          ]
+        }
+      ],
+      "revId": "4f7d3d620e19de2895d077fc9569de01c45221bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
