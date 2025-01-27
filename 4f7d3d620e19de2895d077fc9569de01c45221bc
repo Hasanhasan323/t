@@ -57,6 +57,30 @@
       ],
       "revId": "4f7d3d620e19de2895d077fc9569de01c45221bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "597fd542_e7b307f6",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 961,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-27T14:23:31Z",
+      "side": 1,
+      "message": "yeah, in the rest of the file we\u0027ve gone with \n```\n  size_t n \u003d atoi(\"10\"); // avoid compiler optimizations\n```\nbut don\u0027t worry about it... i\u0027ll come along in a separate patch and change all the other constants over --- we made the same mistake for all the _chk() functions.",
+      "parentUuid": "b9badf36_e17e40aa",
+      "range": {
+        "startLine": 961,
+        "startChar": 0,
+        "endLine": 961,
+        "endChar": 31
+      },
+      "revId": "4f7d3d620e19de2895d077fc9569de01c45221bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
