@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a7c7ffd_7c7ec469",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-27T22:42:47Z",
+      "side": 1,
+      "message": "(obviously it would help to have documentation in \u003csignal.h\u003e too, but there\u0027s none currently. i\u0027ll try to at least get _something_ in there this week...)",
+      "revId": "6345095221e43a600efaeee3623d9998c2413970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "39245558_ae1a626f",
@@ -48,6 +65,47 @@
           ]
         }
       ],
+      "revId": "6345095221e43a600efaeee3623d9998c2413970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f758ac0a_d692226c",
+        "filename": "libc/include/bits/signal_types.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-27T22:42:47Z",
+      "side": 1,
+      "message": "well, this is the NSIG versus _NSIG distinction... there isn\u0027t really one true answer to this question for ILP32 because sigset_t can only hold 32, but sigset64_t can hold 64.\n\nif that\u0027s not clear, just looking at https://source.corp.google.com/search?q\u003dfile:external%2Fkernel%20NSIG%5Cb%20case:yes\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main%20-file:prebuilts%2Fvndk%2F%20-file:prebuilts%2Fruntime%2F might be clearer :-)\n\ni think _technically_ what i\u0027ve written here as a doc comment is true... 65 is the \"correct\" answer \"for the kernel\". but it\u0027ll be 33 if you\u0027re talking to the kernel via a sigset_t on ILP32.\n\nmaybe this is as good a place as any to link to https://android.googlesource.com/platform/bionic/+/main/docs/32-bit-abi.md#is-too-small-for-real_time-signals ?",
+      "parentUuid": "39245558_ae1a626f",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 15
+      },
+      "revId": "6345095221e43a600efaeee3623d9998c2413970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c410341_2a15d1fb",
+        "filename": "libc/include/bits/signal_types.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-27T22:42:47Z",
+      "side": 1,
+      "message": "or maybe just s/supported/supported by the kernel/ above, and elaborate on the need for sigset_t with ILP32 here (and the lack of need for it for LP64 below)?",
       "revId": "6345095221e43a600efaeee3623d9998c2413970",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
