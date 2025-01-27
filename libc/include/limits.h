@@ -96,6 +96,9 @@
 /** Maximum value of a ssize_t. */
 #define SSIZE_MAX LONG_MAX
 
+/** The highest supported signal number plus one. POSIX 2024's name for NSIG. */
+#define NSIG_MAX 65
+
 /** Maximum number of bytes in a multibyte character. */
 #define MB_LEN_MAX 4
 
