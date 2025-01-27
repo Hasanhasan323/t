@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18a3281a_9ed4d9a9",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 977,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-27T14:29:22Z",
+      "side": 1,
+      "message": "assign to buf[] like on L960 to make the assertion on L990 valid (because android builds with stack zero initialization enabled by default)",
+      "revId": "84745f0a3aed5dd1844f81e3f6ba2d7b0015fb98",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
