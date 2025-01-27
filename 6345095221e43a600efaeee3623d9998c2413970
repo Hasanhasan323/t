@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39245558_ae1a626f",
+        "filename": "libc/include/bits/signal_types.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2025-01-27T21:23:58Z",
+      "side": 1,
+      "message": "For 32 bit, it seems like the kernel nsig value is 32. So it seems like there might be a difference in this value.",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 15
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "c557515c_5f3779d9",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/include/bits/signal_types.h",
+              "range": {
+                "startLine": 37,
+                "startChar": 0,
+                "endLine": 37,
+                "endChar": 0
+              },
+              "replacement": "#if defined(__LP64__)\n"
+            },
+            {
+              "path": "libc/include/bits/signal_types.h",
+              "range": {
+                "startLine": 41,
+                "startChar": 0,
+                "endLine": 41,
+                "endChar": 0
+              },
+              "replacement": "#else\n/** The number of signals (the highest supported signal number plus one). */\n#define NSIG 32\n/** A traditional alternative name for NSIG. */\n#define _NSIG 32\n#endif\n"
+            }
+          ]
+        }
+      ],
+      "revId": "6345095221e43a600efaeee3623d9998c2413970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
