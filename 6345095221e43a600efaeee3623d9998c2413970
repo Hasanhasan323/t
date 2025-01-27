@@ -108,6 +108,24 @@
       "message": "or maybe just s/supported/supported by the kernel/ above, and elaborate on the need for sigset_t with ILP32 here (and the lack of need for it for LP64 below)?",
       "revId": "6345095221e43a600efaeee3623d9998c2413970",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cd968c1_6f7c3653",
+        "filename": "libc/include/bits/signal_types.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2025-01-27T23:58:23Z",
+      "side": 1,
+      "message": "I think the support by the kernel language change with some extra explanation sounds good. Sorry about being pedantic since I don\u0027t think it really matters that much.",
+      "parentUuid": "1c410341_2a15d1fb",
+      "revId": "6345095221e43a600efaeee3623d9998c2413970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
