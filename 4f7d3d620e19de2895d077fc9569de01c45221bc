@@ -81,6 +81,30 @@
       },
       "revId": "4f7d3d620e19de2895d077fc9569de01c45221bc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b33fbdc_43a9ad28",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 961,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-01-28T16:16:08Z",
+      "side": 1,
+      "message": "post-review nitpick (sorry for not getting to this prior to merge): I\u0027d recommend using `volatile` instead of `atoi`.\n\nAIUI, LLVM can technically choose to optimize the latter if it wants. `volatile` is the hammer for \"you can make no assumptions about what happens to this value between loads/stores.\"",
+      "parentUuid": "597fd542_e7b307f6",
+      "range": {
+        "startLine": 961,
+        "startChar": 0,
+        "endLine": 961,
+        "endChar": 31
+      },
+      "revId": "4f7d3d620e19de2895d077fc9569de01c45221bc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
