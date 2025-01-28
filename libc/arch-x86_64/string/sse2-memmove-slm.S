@@ -541,4 +541,4 @@ L(mm_large_page_loop_backward):
 
 END (MEMMOVE)
 
-ALIAS_SYMBOL(memcpy, MEMMOVE)
+//ALIAS_SYMBOL(memcpy, MEMMOVE)
