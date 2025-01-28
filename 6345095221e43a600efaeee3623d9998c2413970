@@ -93,6 +93,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "94df342c_488a0681",
+        "filename": "libc/include/bits/signal_types.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-28T15:29:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f758ac0a_d692226c",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 15
+      },
+      "revId": "6345095221e43a600efaeee3623d9998c2413970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1c410341_2a15d1fb",
@@ -124,6 +148,24 @@
       "side": 1,
       "message": "I think the support by the kernel language change with some extra explanation sounds good. Sorry about being pedantic since I don\u0027t think it really matters that much.",
       "parentUuid": "1c410341_2a15d1fb",
+      "revId": "6345095221e43a600efaeee3623d9998c2413970",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b9d62e3_39df47d1",
+        "filename": "libc/include/bits/signal_types.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-28T15:29:26Z",
+      "side": 1,
+      "message": "\u003e I think the support by the kernel language change with some extra explanation sounds good.\n\nhow about now?\n\n\u003e Sorry about being pedantic since I don\u0027t think it really matters that much.\n\neh, \"if cferris doesn\u0027t get it, 99% of app developers aren\u0027t going to get it either\". and the 1% that would probably already know all this anyway, and wouldn\u0027t be reading the docs in the first place :-)",
+      "parentUuid": "9cd968c1_6f7c3653",
       "revId": "6345095221e43a600efaeee3623d9998c2413970",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
