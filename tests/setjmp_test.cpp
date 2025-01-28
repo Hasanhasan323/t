@@ -200,17 +200,15 @@ TEST(setjmp, sigsetjmp_1_signal_mask) {
 
 #elif defined(__riscv)
 // riscv64 has callee save registers fs0-fs11.
-// TODO: use Zfa to get 1.0 rather than the one_p trick.
 #define SET_FREGS \
-  double one = 1, *one_p = &one; \
-  asm volatile("fmv.d.x fs0, zero ; fld fs1, (%0) ; \
+  asm volatile("fmv.d.x fs0, zero ; fli.d fs1, 1.0 ; \
                 fadd.d fs2, fs1, fs1 ; fadd.d fs3, fs2, fs1 ; \
                 fadd.d fs4, fs3, fs1 ; fadd.d fs5, fs4, fs1 ; \
                 fadd.d fs6, fs5, fs1 ; fadd.d fs7, fs6, fs1 ; \
                 fadd.d fs8, fs7, fs1 ; fadd.d fs9, fs8, fs1 ; \
                 fadd.d fs10, fs9, fs1 ; fadd.d fs11, fs10, fs1" \
                : \
-               : "r"(one_p) \
+               : \
                : "fs0", "fs1", "fs2", "fs3", "fs4", "fs5", \
                   "fs6", "fs7", "fs8", "fs9", "fs10", "fs11")
 #define CLEAR_FREGS \
