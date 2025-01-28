@@ -6,6 +6,7 @@
  */
 #ifndef _UAPI_LINUX_UDP_H
 #define _UAPI_LINUX_UDP_H
+#include <netinet/udp.h>
 #include <linux/types.h>
 struct __kernel_udphdr {
   __be16 source;
