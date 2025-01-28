@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0bede4e0_a818266d",
+        "filename": "libc/arch-x86_64/string/sse2-memmove-slm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-28T14:17:55Z",
+      "side": 1,
+      "message": "note that you have an ODR violation here, so you should check (via objdump) that you really were running what you thought you were, rather than just seeing run-to-run variation.",
+      "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
