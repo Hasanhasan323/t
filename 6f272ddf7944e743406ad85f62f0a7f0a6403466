@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03dcb432_27c17d7e",
+        "filename": "libc/include/dlfcn.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-29T21:51:41Z",
+      "side": 1,
+      "message": "\"including\" I think makes it more clear that this is also required to load from your APK, which was the thing that confused the person that asked me about this behavior (and confused me too, because I didn\u0027t think that was necessary, but apparently is). Or maybe that\u0027s worth a sentence of its own?",
+      "range": {
+        "startLine": 74,
+        "startChar": 40,
+        "endLine": 74,
+        "endChar": 48
+      },
+      "revId": "6f272ddf7944e743406ad85f62f0a7f0a6403466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
