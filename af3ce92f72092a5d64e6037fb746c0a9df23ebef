@@ -34,6 +34,24 @@
       "parentUuid": "0bede4e0_a818266d",
       "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "055f315d_2110ca20",
+        "filename": "libc/arch-x86_64/string/sse2-memmove-slm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 3245829
+      },
+      "writtenOn": "2025-01-29T07:07:53Z",
+      "side": 1,
+      "message": "Yes, we still use the bionic implementation for memmove but swich memcpy to llvm-libc.",
+      "parentUuid": "be58f8a0_b90667e9",
+      "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
