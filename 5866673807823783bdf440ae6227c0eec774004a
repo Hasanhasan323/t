@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66ee3d29_daea3859",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-01-29T14:42:41Z",
+      "side": 1,
+      "message": "optional: might be good to add a comment saying something like \"use `volatile` here and elsewhere to prevent optimizations from changing behavior (e.g., optimizing a FORTIFYed `foo` to `__foo_real` if Clang can statically determine that the call is safe).\"",
+      "range": {
+        "startLine": 56,
+        "startChar": 2,
+        "endLine": 56,
+        "endChar": 10
+      },
+      "revId": "5866673807823783bdf440ae6227c0eec774004a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
