@@ -22,6 +22,30 @@
       },
       "revId": "5866673807823783bdf440ae6227c0eec774004a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5020734c_91e8a524",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-29T14:48:55Z",
+      "side": 1,
+      "message": "i noticed that we\u0027d been inconsistent about commenting atoi() trick, and there\u0027s no other reason to be doing silly tricks...\n\nthe annoying part is that although most of these should fail to compile if you fuck up (because they\u0027ll become compile-time errors), others are like the problem that brought us here where we don\u0027t have a good way to assert that \"we really are calling the function we\u0027re trying to test\".",
+      "parentUuid": "66ee3d29_daea3859",
+      "range": {
+        "startLine": 56,
+        "startChar": 2,
+        "endLine": 56,
+        "endChar": 10
+      },
+      "revId": "5866673807823783bdf440ae6227c0eec774004a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
