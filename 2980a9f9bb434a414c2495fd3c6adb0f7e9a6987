@@ -52,6 +52,24 @@
       "parentUuid": "2c7c84a6_6d88e3b6",
       "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "caca0067_7f870e1e",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-29T19:59:10Z",
+      "side": 1,
+      "message": "did you measure the power consumption?\n\ndid you measure the effect on small memsets? they tend to be the most common, but your benchmarking starts at 8KiB. for comparison, the bionic benchmarks -- https://android.googlesource.com/platform/bionic/+/refs/heads/main/benchmarks/README.md -- test these sizes:\n```\n  8,\n  16,\n  32,\n  64,\n  512,\n  1 * KB,\n  8 * KB,\n  16 * KB,\n  32 * KB,\n  64 * KB,\n  128 * KB,\n```",
+      "parentUuid": "4070e26e_8451c566",
+      "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
