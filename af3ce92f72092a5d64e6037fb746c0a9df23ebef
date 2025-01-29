@@ -52,6 +52,24 @@
       "parentUuid": "be58f8a0_b90667e9",
       "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "190e1fa5_9908ba36",
+        "filename": "libc/arch-x86_64/string/sse2-memmove-slm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-29T20:00:22Z",
+      "side": 1,
+      "message": "well, that\u0027s not supported --- Android requires that memcpy behaves like memmove.",
+      "parentUuid": "055f315d_2110ca20",
+      "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
