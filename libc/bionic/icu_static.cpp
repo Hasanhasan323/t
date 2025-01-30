@@ -26,7 +26,7 @@
  * SUCH DAMAGE.
  */
 
-#include "private/icu.h"
+#include "private/icu4x.h"
 
 // We don't have dlopen/dlsym for static binaries yet.
 void* __find_icu_symbol(const char*) {
