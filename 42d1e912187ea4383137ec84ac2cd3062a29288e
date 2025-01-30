@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99ac900d_da55f744",
+        "filename": "libc/include/dlfcn.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T22:16:21Z",
+      "side": 1,
+      "message": "typo",
+      "range": {
+        "startLine": 74,
+        "startChar": 40,
+        "endLine": 74,
+        "endChar": 49
+      },
+      "revId": "42d1e912187ea4383137ec84ac2cd3062a29288e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
