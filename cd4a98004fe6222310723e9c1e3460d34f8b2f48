@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "027601e2_d4c435e7",
+        "filename": "linker/linker.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 3338,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T20:57:09Z",
+      "side": 1,
+      "message": "This appears to be a behavior change. Is that intentional?",
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bd912911_18da5188",
+        "filename": "linker/linker_globals.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T20:57:09Z",
+      "side": 1,
+      "message": "Pre-existing so probably for a follow up: prefer explicit \"targetSdkVersion\" over \"API level\"",
+      "range": {
+        "startLine": 64,
+        "startChar": 75,
+        "endLine": 64,
+        "endChar": 84
+      },
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5e24b53_5613de18",
+        "filename": "linker/linker_globals.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T20:57:09Z",
+      "side": 1,
+      "message": "Why\u0027s this named like a macro?",
+      "range": {
+        "startLine": 54,
+        "startChar": 5,
+        "endLine": 54,
+        "endChar": 19
+      },
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc589193_79b1181d",
+        "filename": "linker/linker_globals.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T20:57:09Z",
+      "side": 1,
+      "message": "`dl_error_after_targetsdkversion` is a clearer name IMO",
+      "range": {
+        "startLine": 54,
+        "startChar": 5,
+        "endLine": 54,
+        "endChar": 19
+      },
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
