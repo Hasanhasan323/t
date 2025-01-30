@@ -29,14 +29,75 @@
 #include "private/icu.h"
 
 int8_t __icu_charType(wint_t wc) {
-  typedef int8_t (*u_charType_t)(UChar32);
-  static auto u_charType = reinterpret_cast<u_charType_t>(__find_icu_symbol("u_charType"));
-  return u_charType ? u_charType(wc) : -1;
+  CodePointMapData8* data = icu4x_CodePointMapData8_create_general_category_mv1();
+  int8_t ret = static_cast<int8_t>(icu4x_CodePointMapData8_get_mv1(data, wc));
+  icu4x_CodePointMapData8_destroy_mv1(data);
+  return ret;
 }
 
 int32_t __icu_getIntPropertyValue(wint_t wc, UProperty property) {
-  typedef int32_t (*u_getIntPropertyValue_t)(UChar32, UProperty);
-  static auto u_getIntPropertyValue =
-      reinterpret_cast<u_getIntPropertyValue_t>(__find_icu_symbol("u_getIntPropertyValue"));
-  return u_getIntPropertyValue ? u_getIntPropertyValue(wc, property) : 0;
+  int32_t ret = 0;
+  if (property == UCHAR_EAST_ASIAN_WIDTH) {
+    CodePointMapData8* data = icu4x_CodePointMapData8_create_east_asian_width_mv1();
+    ret = static_cast<int32_t>(icu4x_CodePointMapData8_get_mv1(data, wc));
+    icu4x_CodePointMapData8_destroy_mv1(data);
+  } else if (property == UCHAR_HANGUL_SYLLABLE_TYPE) {
+    CodePointMapData8* data = icu4x_CodePointMapData8_create_hangul_syllable_type_mv1();
+    ret = static_cast<int32_t>(icu4x_CodePointMapData8_get_mv1(data, wc));
+    icu4x_CodePointMapData8_destroy_mv1(data);
+  } else {
+    CodePointSetData* data;
+
+    switch (property) {
+      case UCHAR_ALPHABETIC:
+        data = icu4x_CodePointSetData_create_alphabetic_mv1();
+        break;
+      case UCHAR_DEFAULT_IGNORABLE_CODE_POINT:
+        data = icu4x_CodePointSetData_create_default_ignorable_code_point_mv1();
+        break;
+      case UCHAR_LOWERCASE:
+        data = icu4x_CodePointSetData_create_lowercase_mv1();
+        break;
+      case UCHAR_POSIX_ALNUM:
+        data = icu4x_CodePointSetData_create_alnum_mv1();
+        break;
+      case UCHAR_POSIX_BLANK:
+        data = icu4x_CodePointSetData_create_blank_mv1();
+        break;
+      case UCHAR_POSIX_GRAPH:
+        data = icu4x_CodePointSetData_create_graph_mv1();
+        break;
+      case UCHAR_POSIX_PRINT:
+        data = icu4x_CodePointSetData_create_print_mv1();
+        break;
+      case UCHAR_POSIX_XDIGIT:
+        data = icu4x_CodePointSetData_create_xdigit_mv1();
+        break;
+      case UCHAR_UPPERCASE:
+        data = icu4x_CodePointSetData_create_white_space_mv1();
+        break;
+      case UCHAR_WHITE_SPACE:
+        data = icu4x_CodePointSetData_create_uppercase_mv1();
+        break;
+      default:
+        return 0;
+    }
+    ret = icu4x_CodePointSetData_contains_mv1(data, wc) ? 1 : 0;
+
+    icu4x_CodePointSetData_destroy_mv1(data);
+  }
+
+  return ret;
+}
+
+wint_t __icu_toUpper(wint_t wc) {
+  // DO NOT SUBMIT
+  // TODO
+  return toupper(wc);
+}
+
+wint_t __icu_toLower(wint_t wc) {
+  // DO NOT SUBMIT
+  // TODO
+  return tolower(wc);
 }

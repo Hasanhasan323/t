@@ -29,6 +29,7 @@
 #ifndef _PRIVATE_ICU_H
 #define _PRIVATE_ICU_H
 
+#include <ctype.h>
 #include <stdint.h>
 #include <wchar.h>
 
@@ -56,8 +57,11 @@ enum UProperty {
 enum UCharCategory {
   U_NON_SPACING_MARK = 6,
   U_ENCLOSING_MARK = 7,
+  U_DECIMAL_NUMBER = 9,
   U_CONTROL_CHAR = 15,
   U_FORMAT_CHAR = 16,
+  U_DASH_PUNCTUATION = 19,
+  U_OTHER_PUNCTUATION = 23,
 };
 
 enum UEastAsianWidth {
@@ -79,10 +83,29 @@ enum UHangulSyllableType {
 };
 
 int8_t __icu_charType(wint_t wc);
+wint_t __icu_toLower(wint_t wc);
+wint_t __icu_toUpper(wint_t wc);
 int32_t __icu_getIntPropertyValue(wint_t wc, UProperty property);
 
-typedef UBool (*u_hasBinaryProperty_t)(UChar32, UProperty);
+typedef struct CodePointMapData8 CodePointMapData8;
+uint8_t icu4x_CodePointMapData8_get_mv1(const CodePointMapData8* self, char32_t cp);
+CodePointMapData8* icu4x_CodePointMapData8_create_general_category_mv1(void);
+CodePointMapData8* icu4x_CodePointMapData8_create_east_asian_width_mv1(void);
+CodePointMapData8* icu4x_CodePointMapData8_create_hangul_syllable_type_mv1(void);
+void icu4x_CodePointMapData8_destroy_mv1(CodePointMapData8* self);
 
-void* __find_icu_symbol(const char* symbol_name);
+typedef struct CodePointSetData CodePointSetData;
+bool icu4x_CodePointSetData_contains_mv1(const CodePointSetData* self, char32_t cp);
+CodePointSetData* icu4x_CodePointSetData_create_alphabetic_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_default_ignorable_code_point_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_lowercase_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_alnum_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_blank_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_graph_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_print_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_xdigit_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_white_space_mv1(void);
+CodePointSetData* icu4x_CodePointSetData_create_uppercase_mv1(void);
+void icu4x_CodePointSetData_destroy_mv1(CodePointSetData* self);
 
 #endif  // _PRIVATE_ICU_H

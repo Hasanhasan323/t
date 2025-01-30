@@ -1189,6 +1189,7 @@ cc_library_static {
     whole_static_libs: [
         "//external/llvm-libc:llvmlibc",
         "libsystemproperties",
+        "//external/rust/android-crates-io/crates/icu_capi:libicu_capi",
     ],
 
     cppflags: ["-Wold-style-cast"],
@@ -1440,7 +1441,6 @@ filegroup {
         "bionic/android_mallopt.cpp",
         "bionic/gwp_asan_wrappers.cpp",
         "bionic/heap_tagging.cpp",
-        "bionic/icu.cpp",
         "bionic/malloc_common.cpp",
         "bionic/malloc_common_dynamic.cpp",
         "bionic/android_profiling_dynamic.cpp",
