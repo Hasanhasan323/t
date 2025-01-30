@@ -22,6 +22,30 @@
       },
       "revId": "6f272ddf7944e743406ad85f62f0a7f0a6403466",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "852ffbb5_1156fab5",
+        "filename": "libc/include/dlfcn.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-30T15:03:55Z",
+      "side": 1,
+      "message": "yeah, that was what the \"arbitrary\" was for, but since this has actually caused confusion for at least one real user, no harm going for belt and braces...",
+      "parentUuid": "03dcb432_27c17d7e",
+      "range": {
+        "startLine": 74,
+        "startChar": 40,
+        "endLine": 74,
+        "endChar": 48
+      },
+      "revId": "6f272ddf7944e743406ad85f62f0a7f0a6403466",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
