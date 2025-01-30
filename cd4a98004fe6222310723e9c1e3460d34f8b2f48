@@ -36,6 +36,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6dad10a7_6f3e34bc",
+        "filename": "linker/linker.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 3338,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T22:13:31Z",
+      "side": 1,
+      "message": "Actually the previous one also confused me, I just figured that one out before posting the review 😊",
+      "parentUuid": "5827228b_452c14f0",
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bd912911_18da5188",
@@ -167,6 +185,54 @@
       "side": 1,
       "message": "do you think `DL_ERROR_AFTER(23, ...)` is clear enough, given that the api number comes directly after? that makes the call sites less right-aligned (which was the problem with the longer names i came up with).",
       "parentUuid": "dc589193_79b1181d",
+      "range": {
+        "startLine": 54,
+        "startChar": 5,
+        "endLine": 54,
+        "endChar": 19
+      },
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecc7f98d_c66ab8a3",
+        "filename": "linker/linker_globals.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T22:13:31Z",
+      "side": 1,
+      "message": "All the others _are_ macros 😊\n\n(not a codebase I touch so I don\u0027t have a strong opinion, and I guess it\u0027s inconsistent with either the functions in the file or with the other APIs in the group, so non-blocking)",
+      "parentUuid": "991b1ec6_2d8ccd19",
+      "range": {
+        "startLine": 54,
+        "startChar": 5,
+        "endLine": 54,
+        "endChar": 19
+      },
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1183b4a1_c864278e",
+        "filename": "linker/linker_globals.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-01-30T22:13:31Z",
+      "side": 1,
+      "message": "Yes, but which API number? Target? Min? Current OS version (not a problem today, but if the linker ever became an updatable module...)",
+      "parentUuid": "312588bd_ad080a8a",
       "range": {
         "startLine": 54,
         "startChar": 5,
