@@ -283,6 +283,30 @@
       },
       "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c61cd91a_8323c474",
+        "filename": "linker/linker_globals.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-31T15:55:58Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "730e4448_0efdb420",
+      "range": {
+        "startLine": 54,
+        "startChar": 5,
+        "endLine": 54,
+        "endChar": 19
+      },
+      "revId": "cd4a98004fe6222310723e9c1e3460d34f8b2f48",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
