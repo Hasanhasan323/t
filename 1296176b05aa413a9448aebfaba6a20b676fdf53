@@ -50,6 +50,24 @@
       "message": "danalbert: do linker scripts actually do anything for cc_library_static? (it would be great to be able to assert \"these are the things we\u0027re expecting to be in this library\" so we don\u0027t break this when stuff gets moved around.)\n\ndverkamp: x86 is dead to you?",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3a943f0_ba4023be",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-01-31T21:41:28Z",
+      "side": 1,
+      "message": "We don\u0027t need (32-bit) x86 for this particular case, and I don\u0027t expect it to be needed in the future, but I am also happy to add the corresponding x86 files just for consistency if you prefer.",
+      "parentUuid": "b4af852a_a089828f",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
