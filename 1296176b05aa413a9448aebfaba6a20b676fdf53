@@ -86,6 +86,24 @@
       "parentUuid": "f3a943f0_ba4023be",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "471c950f_480ee5a7",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-01-31T22:51:52Z",
+      "side": 1,
+      "message": "I do not foresee any need for 32-bit x86 in protected VMs/Android Virtualization Framework, since any x86 CPU that is modern enough to support the virtualization bits we need will also have 64-bit long mode support.\n\n(In theory, we might want librust_baremetal for other purposes later, but for now, explicitly disabling on x86 seems most prudent - then it will result in an obvious linker failure if someone does try to use it later.)",
+      "parentUuid": "b37ec6ec_d26f537c",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
