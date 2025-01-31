@@ -68,6 +68,24 @@
       "parentUuid": "b4af852a_a089828f",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b37ec6ec_d26f537c",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-31T21:47:08Z",
+      "side": 1,
+      "message": "yeah, either that or an explicit `enabled: false` probably makes sense. the latter might make more sense if //packages/modules/Virtualization/libs/libvmbase is inherently a 64-bit thing?",
+      "parentUuid": "f3a943f0_ba4023be",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
