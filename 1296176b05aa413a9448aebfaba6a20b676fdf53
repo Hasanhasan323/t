@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c805a3e8_06baf5a1",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2089,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-31T21:39:06Z",
+      "side": 1,
+      "message": "add to this while you\u0027re here?",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4af852a_a089828f",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-31T21:39:06Z",
+      "side": 1,
+      "message": "danalbert: do linker scripts actually do anything for cc_library_static? (it would be great to be able to assert \"these are the things we\u0027re expecting to be in this library\" so we don\u0027t break this when stuff gets moved around.)\n\ndverkamp: x86 is dead to you?",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
