@@ -123,6 +123,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f5fb6c9e_42c599f6",
+        "filename": "libc/bionic/wcwidth.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:43:39Z",
+      "side": 1,
+      "message": "(btw, even if you did want to do that, it might still make more sense to commit this more literal translation first and then come back in another patch.)",
+      "parentUuid": "9cd25f49_842540bc",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "87984824_39fda397",
         "filename": "libc/private/icu4x.h",
         "patchSetId": 12
