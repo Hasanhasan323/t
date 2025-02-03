@@ -19,6 +19,10 @@
 #include "fpmath.h"
 
 #if defined(__arm__) && (__ARM_ARCH <= 7)
+#error non-armv8 arm32 build?!
+#endif
+
+#if defined(__arm__) && (__ARM_ARCH <= 7)
 // armv7 arm32 has no instructions to implement these builtins,
 // so we include the msun source in the .bp file instead.
 #else
