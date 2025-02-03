@@ -16,6 +16,24 @@
       "message": "did you want to add a similar comment here as well?  // __memset_chk() only",
       "revId": "8b179a3253b26c115ec1a90ac6d512b496df4c21",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ffcf54a3_9e4a6d4e",
+        "filename": "libc/arch-riscv64/string/memset.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T14:07:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7783d5e4_e0746782",
+      "revId": "8b179a3253b26c115ec1a90ac6d512b496df4c21",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
