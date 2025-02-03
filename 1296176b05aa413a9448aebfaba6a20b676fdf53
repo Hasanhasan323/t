@@ -35,6 +35,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e685e4d3_327f9313",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2089,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-02-03T22:33:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c805a3e8_06baf5a1",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b4af852a_a089828f",
@@ -120,6 +138,24 @@
       "side": 1,
       "message": "and there\u0027s no 32-bit arm either, right?",
       "parentUuid": "471c950f_480ee5a7",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f6d9182_2b8d325d",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-02-03T22:33:40Z",
+      "side": 1,
+      "message": "I believe that\u0027s true; I explicitly disabled 32-bit arm now as well (I guess we will find out if anybody is actually using it if it fails to build).",
+      "parentUuid": "ee19b3d4_9f692654",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
