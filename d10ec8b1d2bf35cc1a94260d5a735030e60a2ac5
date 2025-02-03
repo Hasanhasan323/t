@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "94e0092b_76551146",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T22:07:29Z",
+      "side": 1,
+      "message": "+gbiv fyi",
+      "revId": "d10ec8b1d2bf35cc1a94260d5a735030e60a2ac5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a301fe29_4a626b69",
+        "filename": "libc/Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 2108,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T22:07:29Z",
+      "side": 1,
+      "message": "(sadly i\u0027ve given you a merge conflict by cleaning up this crap ... should be easy to resolve though!)",
+      "revId": "d10ec8b1d2bf35cc1a94260d5a735030e60a2ac5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

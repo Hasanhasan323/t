@@ -104,6 +104,24 @@
       "parentUuid": "b37ec6ec_d26f537c",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee19b3d4_9f692654",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T22:07:29Z",
+      "side": 1,
+      "message": "and there\u0027s no 32-bit arm either, right?",
+      "parentUuid": "471c950f_480ee5a7",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
