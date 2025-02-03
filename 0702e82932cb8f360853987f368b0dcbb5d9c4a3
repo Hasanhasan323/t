@@ -54,6 +54,40 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "42b95b07_699686aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3376383
+      },
+      "writtenOn": "2025-02-03T06:41:51Z",
+      "side": 1,
+      "message": "We recently tried this out but this gave black screen when we launched Chrome. Can you see if you can repro on your side?",
+      "revId": "0702e82932cb8f360853987f368b0dcbb5d9c4a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a0d27f8_28d77ce0",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 3376383
+      },
+      "writtenOn": "2025-02-03T06:41:51Z",
+      "side": 1,
+      "message": "Please make sure that the CFI directives are correct, see https://android-review.googlesource.com/3452392. Ideally, please take a simpleperf profile and check that the stacks are correct.",
+      "revId": "0702e82932cb8f360853987f368b0dcbb5d9c4a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "acdf8795_144f14de",
         "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
         "patchSetId": 1
