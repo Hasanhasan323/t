@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "df1758f9_9e340e6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:43:59Z",
+      "side": 1,
+      "message": "```\nerror: bionic/libc/Android.bp:803:1: dependency \"//external/rust/android-crates-io/crates/icu_casemap:libicu_casemap\" of \"libicu4x_bionic\" missing variant:\n  os:android,image:ramdisk,rust_libraries:rlib,rust_stdlinkage:rlib-std\n```",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "24f4864e_512a6dac",
         "filename": "libc/Android.bp",
         "patchSetId": 12
