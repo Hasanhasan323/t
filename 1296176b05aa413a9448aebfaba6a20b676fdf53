@@ -158,6 +158,24 @@
       "parentUuid": "ee19b3d4_9f692654",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d6011fc_b4d9eac4",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T22:35:02Z",
+      "side": 1,
+      "message": "yeah, for lack of any kind of assertion about what\u0027s in there, i suspect it\u0027s broken already ... but you never know.",
+      "parentUuid": "9f6d9182_2b8d325d",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
