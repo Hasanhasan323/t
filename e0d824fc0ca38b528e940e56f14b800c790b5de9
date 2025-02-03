@@ -20,6 +20,41 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "52c69953_7149a77d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-03T18:54:59Z",
+      "side": 1,
+      "message": "Yep. I have a different CL open for that, I left something out when landing the other patches.",
+      "parentUuid": "df1758f9_9e340e6b",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e14f732_b7c4a0d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-03T18:54:59Z",
+      "side": 1,
+      "message": "ty for the review!",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "24f4864e_512a6dac",
         "filename": "libc/Android.bp",
         "patchSetId": 12
@@ -31,6 +66,30 @@
       "writtenOn": "2025-02-03T18:31:28Z",
       "side": 1,
       "message": "apex_inherit\n\nbut do you actually need this, given the next line?",
+      "range": {
+        "startLine": 825,
+        "startChar": 22,
+        "endLine": 825,
+        "endChar": 24
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9bb912e7_396c44cc",
+        "filename": "libc/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-03T18:54:59Z",
+      "side": 1,
+      "message": "Yeah this is a holdover from when I was trying to figure out what was necessary. Will try removing now that everything else is working.",
+      "parentUuid": "24f4864e_512a6dac",
       "range": {
         "startLine": 825,
         "startChar": 22,
@@ -77,6 +136,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1ccb9fcc_166f2082",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-03T18:54:59Z",
+      "side": 1,
+      "message": "Yeah I had these initially because I was feeding them through Diplomat and then decided it didn\u0027t matter.",
+      "parentUuid": "ef5549ab_506557a9",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2242042a_74cbf709",
         "filename": "libc/bionic/icu4x.rs",
         "patchSetId": 12
@@ -100,6 +177,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7bca9912_4d483b05",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-03T18:54:59Z",
+      "side": 1,
+      "message": "GeneralCategory returns an enum, which needs to be cast to an integer to be returned over FFI. The other two don\u0027t typically expose their underlying ICU4C-compatible value, they\u0027re supposed to be opaque, so we\u0027re using a to-u32 API that\u0027s needed for encoding in tries. I plan to add proper to-u8 APIs upstream, we\u0027ve just not had people needing ICU4C values yet.",
+      "parentUuid": "2242042a_74cbf709",
+      "range": {
+        "startLine": 11,
+        "startChar": 57,
+        "endLine": 11,
+        "endChar": 62
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "85640af9_72673bf0",
         "filename": "libc/bionic/icu4x.rs",
         "patchSetId": 12
@@ -111,6 +212,30 @@
       "writtenOn": "2025-02-03T18:31:28Z",
       "side": 1,
       "message": "prefer a bug over a username\n\n(can be on github)",
+      "range": {
+        "startLine": 95,
+        "startChar": 12,
+        "endLine": 95,
+        "endChar": 23
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb9b960e_17582a67",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-03T18:54:59Z",
+      "side": 1,
+      "message": "will do! this was very much a \"todo while the CL is todo\"",
+      "parentUuid": "85640af9_72673bf0",
       "range": {
         "startLine": 95,
         "startChar": 12,
@@ -152,6 +277,24 @@
       "side": 1,
       "message": "(btw, even if you did want to do that, it might still make more sense to commit this more literal translation first and then come back in another patch.)",
       "parentUuid": "9cd25f49_842540bc",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "608ddc0a_0a5a1de6",
+        "filename": "libc/bionic/wcwidth.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-03T18:54:59Z",
+      "side": 1,
+      "message": "Correct, this is all compile-time. It\u0027s all statically linked together, C function calls.\n\n\u003e (because there\u0027s no particular reason why the whole of wcwidth() couldn\u0027t move into rust, which would let us drop a lot of stuff from icu4x.h...)\n\n\nGood point, but yeah I didn\u0027t want to understand the nuances of a bunch of these impls!",
+      "parentUuid": "f5fb6c9e_42c599f6",
       "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
