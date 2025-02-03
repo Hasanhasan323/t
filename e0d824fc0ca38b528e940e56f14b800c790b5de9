@@ -1,0 +1,158 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24f4864e_512a6dac",
+        "filename": "libc/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "apex_inherit\n\nbut do you actually need this, given the next line?",
+      "range": {
+        "startLine": 825,
+        "startChar": 22,
+        "endLine": 825,
+        "endChar": 24
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "664f2f87_ae2830d2",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "missing copyright header. new code only needs\n```\n// Copyright (C) 2025 The Android Open Source Project\n// SPDX-License-Identifier: Apache-2.0\n```",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef5549ab_506557a9",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "none of these comments seems to have any value?",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2242042a_74cbf709",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "why the casts?",
+      "range": {
+        "startLine": 11,
+        "startChar": 57,
+        "endLine": 11,
+        "endChar": 62
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85640af9_72673bf0",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "prefer a bug over a username\n\n(can be on github)",
+      "range": {
+        "startLine": 95,
+        "startChar": 12,
+        "endLine": 95,
+        "endChar": 23
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cd25f49_842540bc",
+        "filename": "libc/bionic/wcwidth.cpp",
+        "patchSetId": 12
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "you keep saying \"FFI\" but that\u0027s all _compile-time_, right? these are just going to look like normal C function calls in the resulting code?\n\n(because there\u0027s no particular reason why the whole of wcwidth() couldn\u0027t move into rust, which would let us drop a lot of stuff from icu4x.h...)",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87984824_39fda397",
+        "filename": "libc/private/icu4x.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "just switch to `#pragma once`",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28c06771_c7d9b5ad",
+        "filename": "libc/private/icu4x.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-03T18:31:28Z",
+      "side": 1,
+      "message": "__BEGIN_DECLS/__END_DECLS around these instead",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
