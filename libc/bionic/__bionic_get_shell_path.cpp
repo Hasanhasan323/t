@@ -30,10 +30,10 @@
 
 const char* __bionic_get_shell_path() {
   // For the host Bionic, we use the standard /bin/sh.
-  // Since P there's a /bin -> /system/bin symlink that means this will work
-  // for the device too, but as long as the NDK supports earlier API levels,
-  // we should probably make sure that this works in static binaries run on
-  // those OS versions too.
+  // Since API level 28 there's a /bin -> /system/bin symlink
+  // that means this will work for the device too,
+  // but as long as the NDK supports earlier API levels,
+  // this ensures static binaries run on those OS versions too.
 #if !defined(__ANDROID__)
   return "/bin/sh";
 #else
