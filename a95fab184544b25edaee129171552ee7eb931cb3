@@ -34,6 +34,23 @@
       "parentUuid": "3f919c74_f4b95a50",
       "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edf8f50c_e6a7eef5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-04T14:26:57Z",
+      "side": 1,
+      "message": "i think +ndesaulniers is planning on taking the bionic c implementation into llvm-libc, at which point we\u0027d reimport it from there and drop our own copy. i don\u0027t think llvm-libc has any rust plans atm?",
+      "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
