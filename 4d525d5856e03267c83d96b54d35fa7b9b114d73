@@ -33,6 +33,24 @@
       "message": "Apologies for the delayed reply, we can certainly change Minijail policy generation to not use socketcall anymore.",
       "revId": "4d525d5856e03267c83d96b54d35fa7b9b114d73",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0335225_e8f9668b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-04T15:48:29Z",
+      "side": 1,
+      "message": "(filed http://b/359597005 for minijail.)",
+      "parentUuid": "a560d1fb_6ff303d8",
+      "revId": "4d525d5856e03267c83d96b54d35fa7b9b114d73",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
