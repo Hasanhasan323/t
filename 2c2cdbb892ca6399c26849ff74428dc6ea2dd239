@@ -81,6 +81,24 @@
       "parentUuid": "b88de72e_c7b162e5",
       "revId": "2c2cdbb892ca6399c26849ff74428dc6ea2dd239",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9391185c_875284fc",
+        "filename": "libc/bionic/__bionic_get_shell_path.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-05T22:31:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1e9c7dea_b48f0013",
+      "revId": "2c2cdbb892ca6399c26849ff74428dc6ea2dd239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
