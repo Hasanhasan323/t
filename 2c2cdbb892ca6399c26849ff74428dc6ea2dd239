@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e05d445b_232f651b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-05T00:38:58Z",
+      "side": 1,
+      "message": "I don\u0027t know either. I expect that most executables (static or otherwise) are termux type things, which probably skew heavily towards newer OS versions. OTOH _static_ binaries probably skew towards people like me trying to debug something on an ancient OS, but even I do that quite rarely.\n\nI don\u0027t really have much of a stake in whether the host tests work, but how difficult would it be to make those no longer a giant hack that runs the x86_64 _Android_ tests on the host, and instead actually builds a real host-bionic test binary? That seems like it\u0027s the better solution, if it\u0027s feasible.",
+      "range": {
+        "startLine": 11,
+        "startChar": 161,
+        "endLine": 11,
+        "endChar": 247
+      },
+      "revId": "2c2cdbb892ca6399c26849ff74428dc6ea2dd239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b88de72e_c7b162e5",
+        "filename": "libc/bionic/__bionic_get_shell_path.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-05T00:38:58Z",
+      "side": 1,
+      "message": "Does this need to be called anywhere where it\u0027s critical that the first run be fast? You could check if `/bin/sh` exists and return `/system/bin/sh` if it doesn\u0027t (and cache it) and then you\u0027ve solved the problem for both host tests and old devices.\n\nIf it is, would having two versions of this function help at all? One that\u0027s actually a compile time constant and one that can fallback reliably?",
+      "revId": "2c2cdbb892ca6399c26849ff74428dc6ea2dd239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
