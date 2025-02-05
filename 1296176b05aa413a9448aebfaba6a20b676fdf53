@@ -176,6 +176,24 @@
       "parentUuid": "9f6d9182_2b8d325d",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ad0c3b7_462b069e",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-05T00:44:11Z",
+      "side": 1,
+      "message": "\u003e danalbert: do linker scripts actually do anything for cc_library_static?\n\nNope. No linker, no linker script.",
+      "parentUuid": "9d6011fc_b4d9eac4",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
