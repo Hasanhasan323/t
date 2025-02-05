@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "064cdfa2_1436c8a3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-05T17:28:29Z",
+      "side": 1,
+      "message": "well, i think the `run-tests.sh` (\"set up a /system on your host\") hack is probably the best way to do things. i do wish we could easily and non-disruptively provide a better failure diagnostic when you haven\u0027t done that (since it took me a while to debug, and only strace [with the relatively unknown backtrace option] really worked)... but i don\u0027t have a good answer.",
+      "parentUuid": "e05d445b_232f651b",
+      "range": {
+        "startLine": 11,
+        "startChar": 161,
+        "endLine": 11,
+        "endChar": 247
+      },
+      "revId": "2c2cdbb892ca6399c26849ff74428dc6ea2dd239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b88de72e_c7b162e5",
@@ -37,6 +61,24 @@
       "writtenOn": "2025-02-05T00:38:58Z",
       "side": 1,
       "message": "Does this need to be called anywhere where it\u0027s critical that the first run be fast? You could check if `/bin/sh` exists and return `/system/bin/sh` if it doesn\u0027t (and cache it) and then you\u0027ve solved the problem for both host tests and old devices.\n\nIf it is, would having two versions of this function help at all? One that\u0027s actually a compile time constant and one that can fallback reliably?",
+      "revId": "2c2cdbb892ca6399c26849ff74428dc6ea2dd239",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e9c7dea_b48f0013",
+        "filename": "libc/bionic/__bionic_get_shell_path.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-05T17:28:29Z",
+      "side": 1,
+      "message": "\u003e Does this need to be called anywhere where it\u0027s critical that the first run be fast? You could check if /bin/sh exists and return /system/bin/sh if it doesn\u0027t (and cache it) and then you\u0027ve solved the problem for both host tests and old devices.\n\nyeah, i wondered about that but didn\u0027t want to add a new syscall that any seccomp jail would need to add ... but now you\u0027ve made me say that out loud, \"you\u0027re in a seccomp jail and you\u0027re _shelling out_?!\".\n\nso, yeah, that probably is the right choice after all...",
+      "parentUuid": "b88de72e_c7b162e5",
       "revId": "2c2cdbb892ca6399c26849ff74428dc6ea2dd239",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
