@@ -51,6 +51,24 @@
       "message": "i think +ndesaulniers is planning on taking the bionic c implementation into llvm-libc, at which point we\u0027d reimport it from there and drop our own copy. i don\u0027t think llvm-libc has any rust plans atm?",
       "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b984378_f2965486",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-05T00:41:22Z",
+      "side": 1,
+      "message": "This is just a proof of concept anyway. I chose to rewrite the unicode stuff because I was familiar with it and it\u0027s relatively isolated from the rest of libc, not becuase it\u0027s the part most worth rewriting :)",
+      "parentUuid": "edf8f50c_e6a7eef5",
+      "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
