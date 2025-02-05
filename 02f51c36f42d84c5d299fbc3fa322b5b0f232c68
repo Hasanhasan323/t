@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f98595b5_9492b5e1",
+        "filename": "libc/bionic/spawn.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-05T15:02:24Z",
+      "side": 0,
+      "message": "https://source.android.com/docs/core/architecture/kernel/android-common makes me think we need at least another year to be confident that no-one\u0027s upgrading the OS but keeping their 5.4 kernel?",
+      "revId": "02f51c36f42d84c5d299fbc3fa322b5b0f232c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
