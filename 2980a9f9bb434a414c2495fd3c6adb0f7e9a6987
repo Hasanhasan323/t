@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "07742751_c755d0fa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3365718
+      },
+      "writtenOn": "2025-02-05T06:50:17Z",
+      "side": 1,
+      "message": "Feadback for benchmark test:\n\nA: Bionic_benchmark_64 test\nName\tPatch\tvs Old Base (CPU ns time)\nBM_string_memset/8/0_mean\t1.94/1.94/1.94\tvs\t1.95/1.94/1.95\nBM_string_memset/16/0_mean\t1.65/1.65/1.65\tvs\t1.96/1.967/1.96\nBM_string_memset/32/0_mean\t1.68/1.68/1.68\tvs\t1.72/1.714/1.715\nBM_string_memset/64/0_mean\t1.81/1.80/1.81\tvs\t1.957/1.957/1.957\nBM_string_memset/512/0_mean\t6.06/6.07/6.067\tvs\t26.02/31.91/28.97\nBM_string_memset/1024/0_mean\t13.4/13.0/13.2\tvs\t23.7467/14.7674/19.25705\nBM_string_memset/8192/0_mean\t105.7/105.74/105.7\tvs\t118.95/105.74/112.34\nBM_string_memset/16384/0_mean\t211.53/211.46/211.50\tvs\t211.46/211.46/211.46\nBM_string_memset/32768/0_mean\t434.09/434.24/434.16\tvs\t448.90/433.00/440.93\nBM_string_memset/65536/0_mean\t864.87/859.64/862.25\tvs\t856.61/862.98/859.79\nBM_string_memset/131072/0_mean\t1712.9/1701/1706.95\t\tvs\t1739.42/1701.34/1720.38\n\nIssue:\nI think that some of the results from the bionic benchmark tests may not be accurate, \nas the while loop computation time often cancels out some of the gains. \nbut for medium lengths, the results are still somewhat meaningful.\nwhile (state.KeepRunning()) { //overhead\n    memset(buf_aligned, 0, nbytes);\n}\n\nWe need a large accumulation to reduce extra benchmark overhead, \nsimilar to the ARM memset benchmark:\nfor (int size \u003d 8; size \u003c\u003d 512; size *\u003d 2) {\n    uint64_t t \u003d clock_get_ns();\n    for (int i \u003d 0; i \u003c 20000000; i++)\n        funtab[f].fun(a, 0, size);\n    t \u003d clock_get_ns() - t;\n    printf(\"%dB: %5.2f \", size, (double)size * ITERS2 / t);\n}\n\nB: ARM memset benchmark\n(https://github.com/ARM-software/optimized-routines/blob/master/string/bench/memset.c\nor\n/external/arm-optimized-routines/string/bench/memset.c)\nARM\u0027s memset benchmark can provide more accurate and better feedback.\n\nRandom memset (bytes/ns):\nkernel6.6     32K:  6.85 64K:  6.97 128K:  7.03 256K:  6.96\nOryon_libc    32K: 13.39 64K: 13.20 128K: 13.12 256K: 12.66\nsimd_optimize 32K: 21.25 64K: 20.85 128K: 20.71 256K: 20.18\n\nkernel6.6     512K:  6.93 1024K:  6.91 avg  6.94\nOryon_libc    512K: 12.60 1024K: 12.41 avg 12.89\nsimd_optimize 512K: 19.91 1024K: 19.57 avg 20.40\n\nMedium memset (bytes/ns):\nkernel6.6     8B: 5.71 16B:  7.62 32B: 15.25 64B: 37.30\nOryon_libc    8B: 3.81 16B:  9.81 32B: 22.44 64B: 32.94\nsimd_optimize 8B: 6.71 16B: 13.03 32B: 21.83 64B: 41.98\n\nkernel6.6     128B: 24.86 256B: 47.87 512B: 71.43\nOryon_libc    128B: 18.89 256B: 34.40 512B: 70.14\nsimd_optimize 128B: 83.55 256B: 109.24 512B: 122.86\n\nLarge memset (bytes/ns):\nkernel6.6     1K: 112.06 2K: 188.91 4K: 211.70 8K: 191.21\nOryon_libc    1K: 111.80 2K: 192.75 4K: 216.88 8K: 193.40\nsimd_optimize 1K: 113.41 2K: 194.57 4K: 217.65 8K: 194.86\n\nkernel6.6     8k: 191.21 16K: 208.23 32K: 223.32 64K: 227.25\nOryon_libc    8K: 193.40 16K: 209.33 32K: 223.86 64K: 227.99\nsimd_optimize 8K: 194.86 16K: 212.74 32K: 225.66 64K: 226.46\n\n\nMy understanding is that we should focus on the hotspot areas, \nincluding Random memset, 4K, 16K... \nRandom Memset:each time with a random length, but the total is fixed; \n                   this is one of the most commonly used methods.\nmedium/large memset:we are more concerned with the 4K and 16K scenarios.\nBut I think this is a Pareto optimal solution, because I haven\u0027t seen any dimension with a downside so far. \n\n\nThe only concern is whether there might be an issue with Q0 and V0 registers not coexisting if future Oryon series supports SVE, \nbut I think the situation is fine for now.",
+      "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ff6652e_49f1249a",
@@ -67,6 +84,24 @@
       "writtenOn": "2025-01-29T19:59:10Z",
       "side": 1,
       "message": "did you measure the power consumption?\n\ndid you measure the effect on small memsets? they tend to be the most common, but your benchmarking starts at 8KiB. for comparison, the bionic benchmarks -- https://android.googlesource.com/platform/bionic/+/refs/heads/main/benchmarks/README.md -- test these sizes:\n```\n  8,\n  16,\n  32,\n  64,\n  512,\n  1 * KB,\n  8 * KB,\n  16 * KB,\n  32 * KB,\n  64 * KB,\n  128 * KB,\n```",
+      "parentUuid": "4070e26e_8451c566",
+      "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "168096dc_06e821a6",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 3365718
+      },
+      "writtenOn": "2025-02-05T06:50:17Z",
+      "side": 1,
+      "message": "BTW:\nA: The latest ARM ZVA should support automatic alignment, but Oryon still requires manual alignment. If Qualcomm supports this feature in future series, it could further optimize current instructions on upcoming platforms.\nB: This has shown substantial gains after being re-tested with the Bionic benchmark, and it aligns with the Pareto optimal solution, particularly in the middle-tier approach, where performance benefits are most noticeable. Specifically, the range of (64B \u003c middle-tier \u003c low_value_with_ZVA) has demonstrated significant improvement.\nFor example, the BM_string_memset benchmark with a 512-byte buffer:\nOptimized (cpu time): 6.06111, 6.07356, 6.067335\nBefore optimization (cpu time): 26.022, 31.9123, 28.96715\nPerformance gain: 79.05%",
       "parentUuid": "4070e26e_8451c566",
       "revId": "2980a9f9bb434a414c2495fd3c6adb0f7e9a6987",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
