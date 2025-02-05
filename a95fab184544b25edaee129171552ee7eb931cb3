@@ -69,6 +69,24 @@
       "parentUuid": "edf8f50c_e6a7eef5",
       "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65b09214_9ad8362a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-05T17:13:41Z",
+      "side": 1,
+      "message": "yeah, sorry, i assumed you\u0027d restored this because -- given the icu4x work -- you thought it was a good time to actually switch over ... but then i saw your response on the icu4x thread saying that this is just an existing proof of concept that it\u0027s at least possible to use rust in libc.",
+      "parentUuid": "7b984378_f2965486",
+      "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
