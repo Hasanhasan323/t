@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bf2d9a0_2d4d2c77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-05T21:43:56Z",
+      "side": 1,
+      "message": "i noticed this when i was poking at other stuff... even more interestingly, this is the last use of the return type. so if we delete this, we can also delete that (and remove it from the .txt files). but i\u0027m not sure whether that makes those files better or worse? (better because \"one less thing to worry about/look up/copy+paste\", worse because \"it\u0027s a bit unusual to omit return types\", but maybe that isn\u0027t very relevant because it\u0027s already not exactly the usual function declaration syntax anyway?)\n\nthoughts?",
+      "revId": "54a047fa5efa3be8060a80186d8d52b3d568d7aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
