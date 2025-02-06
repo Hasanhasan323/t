@@ -87,6 +87,24 @@
       "parentUuid": "7b984378_f2965486",
       "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cbe6375_40f3ba89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-06T00:03:50Z",
+      "side": 1,
+      "message": "No, I restored it because I wanted it to continue to show up in my dashboard 😊",
+      "parentUuid": "65b09214_9ad8362a",
+      "revId": "a95fab184544b25edaee129171552ee7eb931cb3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
