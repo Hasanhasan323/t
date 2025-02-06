@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "98bdd072_1c82084b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-06T21:28:26Z",
+      "side": 1,
+      "message": "thanks!",
+      "parentUuid": "12edb7b9_f6ec40d4",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 0
+      },
+      "revId": "f32cb14df7f1d0e1a748e04bdd1c522b98da8f03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5abe754d_d5848843",
@@ -72,6 +96,30 @@
       "writtenOn": "2025-02-06T21:23:48Z",
       "side": 1,
       "message": "i assume this is an intentional part of bionic\u0027s style - why\n\n```\n#if foo\n// bar\n#endif\n\n#if foo\n// baz\n#endif\n```\n\nover\n\n```\n#if foo\n// bar\n\n// baz\n#endif\n```\n\n?",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 44
+      },
+      "revId": "f32cb14df7f1d0e1a748e04bdd1c522b98da8f03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fcea0bc_456f1574",
+        "filename": "libc/include/sys/io.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-06T21:28:26Z",
+      "side": 1,
+      "message": "yeah, mainly just \"because we lose track when such a block is longer than a screenful and you can no longer tell what block(s) you\u0027re in\".\n\nunlikely to be a real problem in a fundamentally x86-only header like this one, but, yes, as you guessed, i try to be ridiculously self-consistent, because i never know where the next copy \u0026 paste is coming from.\n\n(you\u0027ll see less of this for some of the headers that still don\u0027t have doc comments. i think the problem\u0027s far more acute when doc comments are present, and the #if often serves as \"documentation\" of a kind. though, again, in _this_ file it\u0027s (a) pretty clear from the overall context and (b) explicitly called out in every single doc comment anyway.)\n\nthis is actually a rare case where it might have been nice to have per-arch overlay include/ directories, so the arm64 sysroot, say, wouldn\u0027t even have this file.",
+      "parentUuid": "935d733d_37636fc8",
       "range": {
         "startLine": 81,
         "startChar": 0,
