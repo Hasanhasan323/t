@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "12edb7b9_f6ec40d4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-02-06T21:23:48Z",
+      "side": 1,
+      "message": "(i pasted a few of these into godbolt to ensure the insn streams looked like what i\u0027d expect, too. best kind of testing)",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 14,
+        "endChar": 0
+      },
+      "revId": "f32cb14df7f1d0e1a748e04bdd1c522b98da8f03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5abe754d_d5848843",
@@ -14,6 +37,47 @@
       "writtenOn": "2025-02-06T20:38:06Z",
       "side": 1,
       "message": "(also let me know if you\u0027d prefer a couple of macros rather than the repetition. i flip-flopped on that while writing this...)",
+      "revId": "f32cb14df7f1d0e1a748e04bdd1c522b98da8f03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7cc43f62_36c529f0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-02-06T21:23:48Z",
+      "side": 1,
+      "message": "asm being what it is, i\u0027m perfectly fine with the repetition here",
+      "parentUuid": "5abe754d_d5848843",
+      "revId": "f32cb14df7f1d0e1a748e04bdd1c522b98da8f03",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "935d733d_37636fc8",
+        "filename": "libc/include/sys/io.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-02-06T21:23:48Z",
+      "side": 1,
+      "message": "i assume this is an intentional part of bionic\u0027s style - why\n\n```\n#if foo\n// bar\n#endif\n\n#if foo\n// baz\n#endif\n```\n\nover\n\n```\n#if foo\n// bar\n\n// baz\n#endif\n```\n\n?",
+      "range": {
+        "startLine": 81,
+        "startChar": 0,
+        "endLine": 81,
+        "endChar": 44
+      },
       "revId": "f32cb14df7f1d0e1a748e04bdd1c522b98da8f03",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
