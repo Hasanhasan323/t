@@ -88,6 +88,24 @@
       "parentUuid": "190e1fa5_9908ba36",
       "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f64d424_05b286b9",
+        "filename": "libc/arch-x86_64/string/sse2-memmove-slm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-06T16:59:42Z",
+      "side": 1,
+      "message": "you\u0027ll be delighted to hear we also have `_FORTIFY_SOURCE\u003d2` all the time too :-)",
+      "parentUuid": "8338f051_1262f433",
+      "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
