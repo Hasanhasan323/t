@@ -194,6 +194,24 @@
       "parentUuid": "9d6011fc_b4d9eac4",
       "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e1eb0370_fa231e34",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2117,
+      "author": {
+        "id": 1572669
+      },
+      "writtenOn": "2025-02-06T18:48:34Z",
+      "side": 1,
+      "message": "I think this thread of comments is resolved, so closing - please let me know if you have any further concerns.",
+      "parentUuid": "8ad0c3b7_462b069e",
+      "revId": "1296176b05aa413a9448aebfaba6a20b676fdf53",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
