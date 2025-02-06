@@ -70,6 +70,24 @@
       "parentUuid": "055f315d_2110ca20",
       "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8338f051_1262f433",
+        "filename": "libc/arch-x86_64/string/sse2-memmove-slm.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 1467076
+      },
+      "writtenOn": "2025-02-06T10:44:02Z",
+      "side": 1,
+      "message": "\u003e Android requires that memcpy behaves like memmove\n\nThat\u0027s unfortunate because `memcpy` does less work than `memmove` so we\u0027re paying the cost of `memmove` for each `memcpy`.",
+      "parentUuid": "190e1fa5_9908ba36",
+      "revId": "af3ce92f72092a5d64e6037fb746c0a9df23ebef",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
