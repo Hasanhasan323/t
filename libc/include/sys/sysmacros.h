@@ -43,9 +43,11 @@
   )
 
 /** Extracts the major part of a device number. */
-#define major(__dev) \
-  ((unsigned) ((((unsigned long long) (__dev) >> 32) & 0xfffff000) | (((__dev) >> 8) & 0xfff)))
+static __inline unsigned major(unsigned long long __dev) {
+  return (unsigned) (((__dev >> 32) & 0xfffff000) | ((__dev >> 8) & 0xfff));
+}
 
 /** Extracts the minor part of a device number. */
-#define minor(__dev) \
-  ((unsigned) ((((__dev) >> 12) & 0xffffff00) | ((__dev) & 0xff)))
+static __inline unsigned minor(unsigned long long __dev) {
+  return (unsigned) (((__dev >> 12) & 0xffffff00) | (__dev & 0xff));
+}
