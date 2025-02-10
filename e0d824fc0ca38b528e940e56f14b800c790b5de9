@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e87a16a9_dc063d99",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 12
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "52c69953_7149a77d",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "24f4864e_512a6dac",
@@ -117,6 +135,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb6be3b5_a8b3bb16",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "664f2f87_ae2830d2",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ef5549ab_506557a9",
@@ -148,6 +184,24 @@
       "side": 1,
       "message": "Yeah I had these initially because I was feeding them through Diplomat and then decided it didn\u0027t matter.",
       "parentUuid": "ef5549ab_506557a9",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0bef7b4_e1427a58",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ccb9fcc_166f2082",
       "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -246,6 +300,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "16b5f608_105a3a55",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bb9b960e_17582a67",
+      "range": {
+        "startLine": 95,
+        "startChar": 12,
+        "endLine": 95,
+        "endChar": 23
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9cd25f49_842540bc",
@@ -316,6 +394,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4780f1d_04fccf82",
+        "filename": "libc/private/icu4x.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87984824_39fda397",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "28c06771_c7d9b5ad",
@@ -329,6 +425,24 @@
       "writtenOn": "2025-02-03T18:31:28Z",
       "side": 1,
       "message": "__BEGIN_DECLS/__END_DECLS around these instead",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b2e98e5_eba88432",
+        "filename": "libc/private/icu4x.h",
+        "patchSetId": 12
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "28c06771_c7d9b5ad",
       "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

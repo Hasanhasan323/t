@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99e60cce_7553d69c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 16
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "Dependencies merged, fixed up this CL. let\u0027s see if stuff works now",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8994ec3_538df2f0",
+        "filename": "libc/NOTICE",
+        "patchSetId": 16
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:44:50Z",
+      "side": 1,
+      "message": "I don\u0027t know why this is happening, I used the license comment enh@ provided and the presubmit forced me to add these lines",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
