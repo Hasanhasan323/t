@@ -71,6 +71,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6da1d4a_9898e811",
+        "filename": "libc/NOTICE",
+        "patchSetId": 16
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-10T14:26:11Z",
+      "side": 1,
+      "message": "(script fix uploaded: https://android-review.git.corp.google.com/c/platform/bionic/+/3486730)",
+      "parentUuid": "b2bbaf3a_48908c84",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1375c335_f5932a3b",

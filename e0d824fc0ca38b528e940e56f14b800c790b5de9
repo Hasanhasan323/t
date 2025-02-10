@@ -250,6 +250,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a72496b6_8bf66f06",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-10T14:26:11Z",
+      "side": 1,
+      "message": "eh, just bypass the lint rather than check in zero-value comments... saying things twice is questionable, but _three_ times? general_category general_category general_category ... it\u0027s not even a good tongue twister :-)",
+      "parentUuid": "a047f254_ee6f7749",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2242042a_74cbf709",
         "filename": "libc/bionic/icu4x.rs",
         "patchSetId": 12
