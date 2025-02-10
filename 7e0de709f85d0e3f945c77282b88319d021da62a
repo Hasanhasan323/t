@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7053c73a_07bea2b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T12:12:38Z",
+      "side": 1,
+      "message": "Dependencies have all landed. This is in theory mergeable, but if we wait for ICU4X 2.0.0-beta2 it will be slightly cleaner",
+      "revId": "7e0de709f85d0e3f945c77282b88319d021da62a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
