@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2bbaf3a_48908c84",
+        "filename": "libc/NOTICE",
+        "patchSetId": 16
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T13:34:14Z",
+      "side": 1,
+      "message": "ah yes, that one",
+      "parentUuid": "ac90255d_b55656f9",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1375c335_f5932a3b",
@@ -70,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca920590_b8cba9af",
+        "filename": "libc/bionic/icu_static.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T13:34:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1375c335_f5932a3b",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "272e9afc_c647163e",
@@ -83,6 +119,24 @@
       "writtenOn": "2025-02-10T13:16:56Z",
       "side": 1,
       "message": "ah, from this i\u0027m assuming the answer is \"yes, the repo upload hook\". i\u0027ll fix that...",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f2f0f8f_8c9f083b",
+        "filename": "tests/NOTICE",
+        "patchSetId": 16
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T13:34:14Z",
+      "side": 1,
+      "message": "correct, thanks!",
+      "parentUuid": "272e9afc_c647163e",
       "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

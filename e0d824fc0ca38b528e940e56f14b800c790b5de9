@@ -118,6 +118,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc45167c_d0437156",
+        "filename": "libc/Android.bp",
+        "patchSetId": 12
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T13:34:14Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9bb912e7_396c44cc",
+      "range": {
+        "startLine": 825,
+        "startChar": 22,
+        "endLine": 825,
+        "endChar": 24
+      },
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "664f2f87_ae2830d2",
@@ -202,6 +226,24 @@
       "side": 1,
       "message": "Done",
       "parentUuid": "1ccb9fcc_166f2082",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a047f254_ee6f7749",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-10T13:34:14Z",
+      "side": 1,
+      "message": "Oh, no, turns out that I needed these because there\u0027s a lint in CI that requires them. I can silence the lint, but these comments aren\u0027t *bad* per se so it feels easier to keep them around.",
+      "parentUuid": "a0bef7b4_e1427a58",
       "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
