@@ -33,6 +33,58 @@
       "message": "I don\u0027t know why this is happening, I used the license comment enh@ provided and the presubmit forced me to add these lines",
       "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac90255d_b55656f9",
+        "filename": "libc/NOTICE",
+        "patchSetId": 16
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-10T13:16:56Z",
+      "side": 1,
+      "message": "\"presubmit\" meaning what? the repo upload hook?",
+      "parentUuid": "f8994ec3_538df2f0",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1375c335_f5932a3b",
+        "filename": "libc/bionic/icu_static.cpp",
+        "patchSetId": 16
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-10T13:16:56Z",
+      "side": 1,
+      "message": "this file can just be deleted now, no?",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "272e9afc_c647163e",
+        "filename": "tests/NOTICE",
+        "patchSetId": 16
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-10T13:16:56Z",
+      "side": 1,
+      "message": "ah, from this i\u0027m assuming the answer is \"yes, the repo upload hook\". i\u0027ll fix that...",
+      "revId": "766f7ccfc028bcadd61a62b8511dca01819beddf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
