@@ -52,6 +52,24 @@
       "parentUuid": "7f6ce097_fbfcb249",
       "revId": "7cdecd9ed3e8ad7ba79df60d427146973ccfdba5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a0fb58e_8d779c51",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1246512
+      },
+      "writtenOn": "2025-02-11T07:23:45Z",
+      "side": 1,
+      "message": "Additional reviews are still needed for https://android-review.googlesource.com/c/platform/frameworks/base/+/3459439\n\nTo my understanding as the api is changed, the new permission must be flagged.\n\n\nCould you please help in adding suitable reviewer that can feedback on the aconfig related parts?\n\nThanks!",
+      "parentUuid": "b3f36e9f_2ef8c674",
+      "revId": "7cdecd9ed3e8ad7ba79df60d427146973ccfdba5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
