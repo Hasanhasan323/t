@@ -141,6 +141,24 @@
       "parentUuid": "cbc1852a_14308f37",
       "revId": "9a5b190e6f346d8e2193ce06107d94bdf51d1f8d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f14ed7e_b1cd4466",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2025-02-12T23:21:36Z",
+      "side": 1,
+      "message": "No, I don\u0027t plan on bringing that one back. I don\u0027t want to enable this by default for the shell. At least not yet, since I\u0027m still worried that there is going to be some behavior change I don\u0027t expect.",
+      "parentUuid": "71f07e4e_5a607d59",
+      "revId": "9a5b190e6f346d8e2193ce06107d94bdf51d1f8d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
