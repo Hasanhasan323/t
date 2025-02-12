@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1c8996f_53b7531d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-12T22:30:31Z",
+      "side": 1,
+      "message": "I think everything is resolved! If CI passes, then this might be landable: Ideally I\u0027d like to fix up the codesize and remove the hacky `mem::forget`, but I think the best thing to do there is wait for ICU4X 2.0.0-beta2 (coming soon: 1-3 weeks). We can still land this before that if desired, and upgrade when the release happens.",
+      "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

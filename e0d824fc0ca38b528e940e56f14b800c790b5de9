@@ -266,6 +266,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "79fa7da8_b0d382fd",
+        "filename": "libc/bionic/icu4x.rs",
+        "patchSetId": 12
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-12T22:30:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a72496b6_8bf66f06",
+      "revId": "e0d824fc0ca38b528e940e56f14b800c790b5de9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2242042a_74cbf709",
