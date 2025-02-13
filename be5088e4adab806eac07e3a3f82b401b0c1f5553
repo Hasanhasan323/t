@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c165110_7bc62e70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-13T22:04:02Z",
+      "side": 1,
+      "message": "it\u0027s kind of crazy to me that all of these come _before_ /system/bin, but \"not a regression\"...",
+      "revId": "be5088e4adab806eac07e3a3f82b401b0c1f5553",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
