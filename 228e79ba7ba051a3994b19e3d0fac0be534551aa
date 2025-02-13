@@ -16,6 +16,23 @@
       "message": "I think everything is resolved! If CI passes, then this might be landable: Ideally I\u0027d like to fix up the codesize and remove the hacky `mem::forget`, but I think the best thing to do there is wait for ICU4X 2.0.0-beta2 (coming soon: 1-3 weeks). We can still land this before that if desired, and upgrade when the release happens.",
       "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae43015b_ad3046b8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-13T22:22:38Z",
+      "side": 1,
+      "message": "nice! did you try deleting https://source.corp.google.com/h/android/platform/superproject/main/+/main:bionic/tests/utils.h;l\u003d68?q\u003dfile:bionic%20file:test%20icu%20case:yes\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main%20-file:prebuilts%2Fvndk%2F%20-file:prebuilts%2Fruntime%2F (and the callers) and running the static tests to see whether your code works in static binaries.\n\notherwise lgtm, and i\u0027ll let you decide whether you want to submit now or wait for your other cleanups to land!",
+      "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
