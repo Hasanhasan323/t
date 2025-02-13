@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e46a675b_71bd3f39",
+        "filename": "tests/malloc_stress_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-13T15:15:47Z",
+      "side": 1,
+      "message": "(let me know if your intention was for this to be `%#m` instead [see comment on your memory_replay change])",
+      "revId": "6abc7d1ceed4aa4b1f4cc1661dfd295d91be0ffd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
