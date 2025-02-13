@@ -52,6 +52,24 @@
       "parentUuid": "978e7831_d27f2066",
       "revId": "3d4918e0d3e5b38ed00e7d048be266257137f90a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f69fb52_5d2a0bc7",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-13T20:20:19Z",
+      "side": 1,
+      "message": "that would make this test always a no-op (in production) because CTS is (currently) built for armv7.\n\n(though ccross was asking recently if it\u0027s okay for him to remove this hard-coded hack in the build system.)\n\nthis is specifically why i think it\u0027s a _runtime_ test that\u0027s missing here.\n```\nif (hwcap2 \u0026 HWCAP2_CRC32) {\n  // _now_ we can assert that you built the OS with the compiler knowing\n  // it could use the feature...\n}\n```\nkind of thing.\n\nto be clear: \"i think this change is fine for now\" but also \"i think some more thought is needed for the long term\".",
+      "parentUuid": "4509ac08_52ac06c6",
+      "revId": "3d4918e0d3e5b38ed00e7d048be266257137f90a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
