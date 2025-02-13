@@ -70,6 +70,24 @@
       "parentUuid": "4509ac08_52ac06c6",
       "revId": "3d4918e0d3e5b38ed00e7d048be266257137f90a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57eccd76_f7da705f",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 2015671
+      },
+      "writtenOn": "2025-02-13T21:13:16Z",
+      "side": 1,
+      "message": "Got it, I\u0027ll merge this and close the bug but I would feel better if we do add some runtime test about the SoC.",
+      "parentUuid": "6f69fb52_5d2a0bc7",
+      "revId": "3d4918e0d3e5b38ed00e7d048be266257137f90a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
