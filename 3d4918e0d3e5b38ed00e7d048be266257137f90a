@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22d3f252_49df610d",
+        "filename": "tests/cpu_target_features_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-13T15:01:03Z",
+      "side": 1,
+      "message": "fwiw, this can still fail in some cases ... despite the name, `cpu-target-features` is really just telling you what the OS was _compiled_ with. what we really want to test is \"if the SoC i\u0027m _running_ on has feature $A, the OS should have been compiled with $A enabled\". and we\u0027re still missing the first part of that.\n\nbut since we\u0027re separately assuming that \"no-one is shipping new armv7 devices/upgrading existing armv7 devices to a current version of the OS\", this ought to be fine for real hardware. and any dynamic binary translator that only supports armv7 [because that\u0027s the ndk abi] should only _report_ armv7 features.\n\nso this is probably okay, as long as we\u0027re only checking stuff that was in armv8.0?",
+      "revId": "3d4918e0d3e5b38ed00e7d048be266257137f90a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
