@@ -16,6 +16,23 @@
       "message": "Is there any other place I should document this?",
       "revId": "2ae7ceefa2e13ff6edd40261286dd7e1d7199d4d",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b45c4448_825f6e27",
+        "filename": "docs/native_allocator.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 153,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-14T13:49:37Z",
+      "side": 1,
+      "message": "maybe be more explicit that \"This environment variable is only available since API level 36, but the behavioral differences exist before that.\"?",
+      "revId": "2ae7ceefa2e13ff6edd40261286dd7e1d7199d4d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
