@@ -33,6 +33,24 @@
       "message": "nice! did you try deleting https://source.corp.google.com/h/android/platform/superproject/main/+/main:bionic/tests/utils.h;l\u003d68?q\u003dfile:bionic%20file:test%20icu%20case:yes\u0026sq\u003drepo:android%2Fplatform%2Fsuperproject%2Fmain%20b:main%20-file:prebuilts%2Fvndk%2F%20-file:prebuilts%2Fruntime%2F (and the callers) and running the static tests to see whether your code works in static binaries.\n\notherwise lgtm, and i\u0027ll let you decide whether you want to submit now or wait for your other cleanups to land!",
       "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5dd54dc_9e7c9f5a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-14T08:12:11Z",
+      "side": 1,
+      "message": "Will do! Is this removal of have_dl something you\u0027d like me to land, or something you\u0027d just like me to try locally?\n\n(It appears to be something we should land since it\u0027s a cleanup)\n\n\nRegarding landing this CL: we\u0027ve still got two failures that mmaurer is helping me with, I\u0027ll probably submit whenever we\u0027ve gotten them fixed, and if I can update ICU4X to 2.0.0-beta2 (not yet available) by then I\u0027ll do so, otherwise i\u0027ll just wait for it.",
+      "parentUuid": "ae43015b_ad3046b8",
+      "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
