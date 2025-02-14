@@ -87,6 +87,23 @@
       "parentUuid": "3c8b6373_28fa635f",
       "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9b901d2_00795d21",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 20
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-14T22:03:33Z",
+      "side": 1,
+      "message": "For those following along at home, the CI failures are b/396666286. Might take a while to fix.",
+      "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
