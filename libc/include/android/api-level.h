@@ -174,6 +174,12 @@ __BEGIN_DECLS
  */
 #define __ANDROID_API_V__ 35
 
+/**
+ * Names the Android 16 (aka "Baklava") API level (36),
+ * for comparison against `__ANDROID_API__`.
+ */
+#define __ANDROID_API_25Q2__ 36
+
 /* This file is included in <features.h>, and might be used from .S files. */
 #if !defined(__ASSEMBLY__)
 
