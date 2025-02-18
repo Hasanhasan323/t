@@ -87,6 +87,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef9070a8_3856304c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3245829
+      },
+      "writtenOn": "2025-02-18T10:46:47Z",
+      "side": 1,
+      "message": "Hi, thanks for uploading the new patch. I ran the speedometer benchmark with it and it worked on an alder lake CPU. Thanks!",
+      "parentUuid": "c48f917a_b64eda94",
+      "revId": "0702e82932cb8f360853987f368b0dcbb5d9c4a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7a0d27f8_28d77ce0",
