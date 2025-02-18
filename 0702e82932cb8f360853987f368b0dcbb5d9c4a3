@@ -104,6 +104,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "396e13db_97a0f3b2",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-02-18T06:19:17Z",
+      "side": 1,
+      "message": "added CFI directives, also I verified it and getting correct stacks in simpleperf profile.",
+      "parentUuid": "7a0d27f8_28d77ce0",
+      "revId": "0702e82932cb8f360853987f368b0dcbb5d9c4a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "acdf8795_144f14de",
