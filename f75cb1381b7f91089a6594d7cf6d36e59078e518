@@ -16,6 +16,24 @@
       "message": "we\u0027ve given up on this nonsense, and have been actively switching code over to explicit api levels. even the symbol versions are now LIBC_36 etc.\n\n(we haven\u0027t deleted the existing macros for source compatibility reasons.)",
       "revId": "f75cb1381b7f91089a6594d7cf6d36e59078e518",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "403a72d3_a1d9d09e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-02-18T18:38:36Z",
+      "side": 1,
+      "message": "So is the recommendation to simply hardcode \u002736\u0027 in the relevant code?",
+      "parentUuid": "b6b65c06_6bea9d05",
+      "revId": "f75cb1381b7f91089a6594d7cf6d36e59078e518",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
