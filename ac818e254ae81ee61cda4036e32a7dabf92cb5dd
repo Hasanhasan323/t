@@ -52,6 +52,24 @@
       "parentUuid": "0d1e629a_3b062e5d",
       "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffb9fd07_45ff7305",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-18T21:56:33Z",
+      "side": 1,
+      "message": "Oh, I\u0027d read the thing backwards when I suggested the name. The opposite of what I said, which I\u0027m having a tougher time naming. `abi_capable_of()` or something like that, I suppose. Or maybe still `ilp32_has_min_version()` and invert the callsites. Or just do what you said and move the lp64 check outside this function. Any of the above belongs in a separate CL anyway though.",
+      "parentUuid": "c7dcf56e_a190e7ac",
+      "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
