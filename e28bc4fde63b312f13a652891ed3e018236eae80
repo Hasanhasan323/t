@@ -51,6 +51,23 @@
       "message": "(i\u0027ll not merge this until tomorrow morning...)",
       "revId": "e28bc4fde63b312f13a652891ed3e018236eae80",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cb6ce96_ff6acbba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2025-02-18T22:06:36Z",
+      "side": 1,
+      "message": "Since revert submitted, +2\u0027ing now.",
+      "revId": "e28bc4fde63b312f13a652891ed3e018236eae80",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
