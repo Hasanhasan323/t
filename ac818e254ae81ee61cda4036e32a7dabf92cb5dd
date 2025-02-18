@@ -34,6 +34,24 @@
       "parentUuid": "2d1a575a_24774336",
       "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7dcf56e_a190e7ac",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-18T21:20:49Z",
+      "side": 1,
+      "message": "well, that\u0027s why i\u0027m thinking we need the extra `is_64bit ||` on every call site. \"put 32 in the name\" was my first thought, but in the call sites i looked at (there\u0027s one on L309 just below this function in this file) that seemed to make it _less_ obvious that \"the answer is _true_ for lp64\".\n\ncurrent:\n```\nconst ElfW(Versym)* get_versym_table() const {\n    return has_min_version(2) ? versym_ : nullptr;\n}\n```\nobvious proposal:\n```\nconst ElfW(Versym)* get_versym_table() const {\n    return ilp32_has_min_version(2) ? versym_ : nullptr;\n}\n```\nbut that to me makes it less clear that on lp64 this code is going to return `versym_`.\n\nhence the wordy alternative:\n```\nconst ElfW(Versym)* get_versym_table() const {\n    return (is64bit || ilp32_has_min_version(2)) ? versym_ : nullptr;\n}\n```\nwhich is kind of awful, but at least it\u0027s unambiguous. (the \"32\" doesn\u0027t seem necessary then, but i feel like that will prevent _new_ use cases from being added where the author doesn\u0027t realize until it\u0027s too late that this is a no-op [well, \"tautology\"] for lp64.)\n\nit would be nice if there were a good name for this function, but i\u0027m starting to think it\u0027s maybe just too conceptually weird to have one!",
+      "parentUuid": "0d1e629a_3b062e5d",
+      "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
