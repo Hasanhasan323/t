@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6b65c06_6bea9d05",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-18T16:02:02Z",
+      "side": 1,
+      "message": "we\u0027ve given up on this nonsense, and have been actively switching code over to explicit api levels. even the symbol versions are now LIBC_36 etc.\n\n(we haven\u0027t deleted the existing macros for source compatibility reasons.)",
+      "revId": "f75cb1381b7f91089a6594d7cf6d36e59078e518",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
