@@ -16,6 +16,24 @@
       "message": "fwiw, i\u0027m actually wondering whether it would be better at the call sites to just have an `is_64bit ||` before any has_min_version().",
       "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d1e629a_3b062e5d",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-18T21:00:08Z",
+      "side": 1,
+      "message": "`lp32_requires_workaround_for(version)`?",
+      "parentUuid": "2d1a575a_24774336",
+      "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
