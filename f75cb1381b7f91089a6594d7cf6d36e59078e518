@@ -34,6 +34,24 @@
       "parentUuid": "b6b65c06_6bea9d05",
       "revId": "f75cb1381b7f91089a6594d7cf6d36e59078e518",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57e75787_c64575ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-18T18:53:44Z",
+      "side": 1,
+      "message": "yeah. i\u0027ll update the docs here to make that less unclear: https://android-review.git.corp.google.com/c/platform/bionic/+/3497280",
+      "parentUuid": "403a72d3_a1d9d09e",
+      "revId": "f75cb1381b7f91089a6594d7cf6d36e59078e518",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
