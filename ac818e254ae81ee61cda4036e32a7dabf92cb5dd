@@ -70,6 +70,24 @@
       "parentUuid": "c7dcf56e_a190e7ac",
       "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e66a809_da34b3b5",
+        "filename": "linker/linker_soinfo.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 297,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-19T15:33:49Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "ffb9fd07_45ff7305",
+      "revId": "ac818e254ae81ee61cda4036e32a7dabf92cb5dd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
