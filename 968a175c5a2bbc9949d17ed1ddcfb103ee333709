@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dfee22c9_0f4e2668",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-02-19T05:35:28Z",
+      "side": 1,
+      "message": "This only changes comments.\n\nLooking at the linked bug, it looks like infrastructure failure: the builder has run out of quota.",
+      "revId": "968a175c5a2bbc9949d17ed1ddcfb103ee333709",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
