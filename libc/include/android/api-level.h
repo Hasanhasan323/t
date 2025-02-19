@@ -31,13 +31,13 @@
 /**
  * @defgroup apilevels API Levels
  *
- * Defines functions for working with Android API levels.
+ * Defines functions and constants for working with Android API levels.
  * @{
  */
 
 /**
  * @file android/api-level.h
- * @brief Functions for dealing with multiple API levels.
+ * @brief Functions and constants for dealing with multiple API levels.
  *
  * See
  * https://android.googlesource.com/platform/bionic/+/main/docs/defines.md.
@@ -96,64 +96,82 @@ __BEGIN_DECLS
 #define __ANDROID_API__ __ANDROID_API_FUTURE__
 #endif
 
-/** Deprecated name for API level 9. Prefer numeric API levels in new code. */
+/** Names the Gingerbread API level (9), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_G__ 9
 
-/** Deprecated name for API level 14. Prefer numeric API levels in new code. */
+/** Names the Ice-Cream Sandwich API level (14), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_I__ 14
 
-/** Deprecated name for API level 16. Prefer numeric API levels in new code. */
+/** Names the Jellybean API level (16), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_J__ 16
 
-/** Deprecated name for API level 17. Prefer numeric API levels in new code. */
+/** Names the Jellybean MR1 API level (17), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_J_MR1__ 17
 
-/** Deprecated name for API level 18. Prefer numeric API levels in new code. */
+/** Names the Jellybean MR2 API level (18), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_J_MR2__ 18
 
-/** Deprecated name for API level 19. Prefer numeric API levels in new code. */
+/** Names the KitKat API level (19), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_K__ 19
 
-/** Deprecated name for API level 21. Prefer numeric API levels in new code. */
+/** Names the Lollipop API level (21), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_L__ 21
 
-/** Deprecated name for API level 22. Prefer numeric API levels in new code. */
+/** Names the Lollipop MR1 API level (22), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_L_MR1__ 22
 
-/** Deprecated name for API level 23. Prefer numeric API levels in new code. */
+/** Names the Marshmallow API level (23), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_M__ 23
 
-/** Deprecated name for API level 24. Prefer numeric API levels in new code. */
+/** Names the Nougat API level (24), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_N__ 24
 
-/** Deprecated name for API level 25. Prefer numeric API levels in new code. */
+/** Names the Nougat MR1 API level (25), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_N_MR1__ 25
 
-/** Deprecated name for API level 26. Prefer numeric API levels in new code. */
+/** Names the Oreo API level (26), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_O__ 26
 
-/** Deprecated name for API level 27. Prefer numeric API levels in new code. */
+/** Names the Oreo MR1 API level (27), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_O_MR1__ 27
 
-/** Deprecated name for API level 28. Prefer numeric API levels in new code. */
+/** Names the Pie API level (28), for comparison against `__ANDROID_API__`. */
 #define __ANDROID_API_P__ 28
 
-/** Deprecated name for API level 29. Prefer numeric API levels in new code. */
+/**
+ * Names the Android 10 (aka "Q" or "Quince Tart") API level (29), for
+ * comparison against `__ANDROID_API__`.
+ */
 #define __ANDROID_API_Q__ 29
 
-/** Deprecated name for API level 30. Prefer numeric API levels in new code. */
+/**
+ * Names the Android 11 (aka "R" or "Red Velvet Cake") API level (30), for
+ * comparison against `__ANDROID_API__`.
+ */
 #define __ANDROID_API_R__ 30
 
-/** Deprecated name for API level 31. Prefer numeric API levels in new code. */
+/**
+ * Names the Android 12 (aka "S" or "Snowcone") API level (31), for
+ * comparison against `__ANDROID_API__`.
+ */
 #define __ANDROID_API_S__ 31
 
-/** Deprecated name for API level 33. Prefer numeric API levels in new code. */
+/**
+ * Names the Android 13 (aka "T" or "Tiramisu") API level (33), for
+ * comparison against `__ANDROID_API__`.
+ */
 #define __ANDROID_API_T__ 33
 
-/** Deprecated name for API level 34. Prefer numeric API levels in new code. */
+/**
+ * Names the Android 14 (aka "U" or "UpsideDownCake") API level (34),
+ * for comparison against `__ANDROID_API__`.
+ */
 #define __ANDROID_API_U__ 34
 
-/** Deprecated name for API level 35. Prefer numeric API levels in new code. */
+/**
+ * Names the Android 15 (aka "V" or "VanillaIceCream") API level (35),
+ * for comparison against `__ANDROID_API__`.
+ */
 #define __ANDROID_API_V__ 35
 
 /* This file is included in <features.h>, and might be used from .S files. */
