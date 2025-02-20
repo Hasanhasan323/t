@@ -32,9 +32,9 @@
 #include <stddef.h>
 #include <stdint.h>
 
-const uint32_t kSmallObjectMaxSizeLog2 = 10;
 const uint32_t kSmallObjectMinSizeLog2 = 4;
-const uint32_t kSmallObjectAllocatorsCount = kSmallObjectMaxSizeLog2 - kSmallObjectMinSizeLog2 + 1;
+// Equal to max size of small object log2 (12) - kSmallObjectMinSizeLog2 (4) + 1
+const uint32_t kMaxSmallObjectAllocatorCount = 9;
 
 class BionicSmallObjectAllocator;
 
@@ -120,6 +120,7 @@ class BionicAllocator {
   BionicSmallObjectAllocator* get_small_object_allocator(page_info* pi, void* ptr);
   void initialize_allocators();
 
+  size_t small_object_max_size_log2_;
   BionicSmallObjectAllocator* allocators_;
-  uint8_t allocators_buf_[sizeof(BionicSmallObjectAllocator)*kSmallObjectAllocatorsCount];
+  uint8_t allocators_buf_[sizeof(BionicSmallObjectAllocator)*kMaxSmallObjectAllocatorCount];
 };
