@@ -48,9 +48,13 @@
 // functionality as the malloc/free/realloc/memalign libc functions.
 //
 // On alloc:
-// If size is > 1k allocator proxies malloc call directly to mmap.
-// If size <= 1k allocator uses BionicSmallObjectAllocator for the size
-// rounded up to the nearest power of two.
+// If size is greater than the threshold, the allocator proxies the call
+// directly to mmap. The threshold is determined by the system's page size:
+//   - 1KB for 4KB page sizes.
+//   - 4KB for page sizes larger than 4KB.
+// If size is less than or equal to the threshold, the allocator uses
+// BionicSmallObjectAllocator for the size rounded up to the nearest power of
+// two.
 //
 // On free:
 //
@@ -73,8 +77,6 @@
 //      determinisitic.
 
 static const char kSignature[4] = {'L', 'M', 'A', 1};
-
-static const size_t kSmallObjectMaxSize = 1 << kSmallObjectMaxSizeLog2;
 
 // This type is used for large allocations (with size >1k)
 static const uint32_t kLargeObject = 111;
@@ -250,10 +252,16 @@ void BionicAllocator::initialize_allocators() {
     return;
   }
 
+  // Determine the threshold for small object allocation based on page size.
+  if (page_size() == 4096)
+    small_object_max_size_log2_ = 10;  // 1KB
+  else
+    small_object_max_size_log2_ = 12;  // 4KB
+
   BionicSmallObjectAllocator* allocators =
       reinterpret_cast<BionicSmallObjectAllocator*>(allocators_buf_);
 
-  for (size_t i = 0; i < kSmallObjectAllocatorsCount; ++i) {
+  for (size_t i = 0; i < small_object_max_size_log2_; ++i) {
     uint32_t type = i + kSmallObjectMinSizeLog2;
     new (allocators + i) BionicSmallObjectAllocator(type, 1 << type);
   }
@@ -289,7 +297,7 @@ void* BionicAllocator::alloc_mmap(size_t align, size_t size) {
 
 
 inline void* BionicAllocator::alloc_impl(size_t align, size_t size) {
-  if (size > kSmallObjectMaxSize) {
+  if (size > (1 << small_object_max_size_log2_)) {
     return alloc_mmap(align, size);
   }
 
@@ -401,7 +409,7 @@ size_t BionicAllocator::get_chunk_size(void* ptr) {
 }
 
 BionicSmallObjectAllocator* BionicAllocator::get_small_object_allocator_unchecked(uint32_t type) {
-  if (type < kSmallObjectMinSizeLog2 || type > kSmallObjectMaxSizeLog2) {
+  if (type < kSmallObjectMinSizeLog2 || type > kMaxSmallObjectAllocatorCount) {
     async_safe_fatal("invalid type: %u", type);
   }
 
