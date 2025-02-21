@@ -104,6 +104,29 @@
       "message": "For those following along at home, the CI failures are b/396666286. Might take a while to fix.",
       "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "01d3665d_09a461f8",
+        "filename": "libc/Android.bp",
+        "patchSetId": 20
+      },
+      "lineNbr": 796,
+      "author": {
+        "id": 1115178
+      },
+      "writtenOn": "2025-02-21T20:02:11Z",
+      "side": 1,
+      "message": "nit: Unless this is also going to be used as a direct `rustlibs` dep in rust_* modules in the future, this should be defined as a `rust_ffi` or `rust_ffi_static` instead.\n\n(`rust_library` produces a `rust_library_rlib`, which is equivalent to `rust_ffi_static` in Soong today, but that may not always be true. Having this as a `rust_ffi_static` communicates clearly the intent of this module if it\u0027s only meant for use with cc_* modules)",
+      "range": {
+        "startLine": 796,
+        "startChar": 0,
+        "endLine": 796,
+        "endChar": 12
+      },
+      "revId": "228e79ba7ba051a3994b19e3d0fac0be534551aa",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
