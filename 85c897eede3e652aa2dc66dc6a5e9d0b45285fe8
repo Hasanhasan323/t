@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a2bd37d_ddb7f383",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 23
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-21T23:51:58Z",
+      "side": 1,
+      "message": "CI is *finally* green! Using ivanlozano@\u0027s fixes in the topic, we need to wait for them to land first, and then probably wait for there to be consensus on how to solve the issue with Rust static linkage in the legacy Make ecosystem (go/android-mto-staticlibs-in-make)",
+      "revId": "85c897eede3e652aa2dc66dc6a5e9d0b45285fe8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
