@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb7b3326_60585b4f",
+        "filename": "libc/Android.bp",
+        "patchSetId": 24
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-22T03:51:15Z",
+      "side": 1,
+      "message": "we shouldn\u0027t need to refer to this library from make?",
+      "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
