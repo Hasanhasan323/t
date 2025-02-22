@@ -16,6 +16,24 @@
       "message": "we shouldn\u0027t need to refer to this library from make?",
       "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81f04678_db28c0d9",
+        "filename": "libc/Android.bp",
+        "patchSetId": 24
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-22T18:56:07Z",
+      "side": 1,
+      "message": "We do, those were the sources of the last two failures in CI, ivanlozano@ has been helpfully debugging and writing patches (see other CLs in the topic)\n\nPlus there\u0027s a risk partners also use legacy make in ways that depend on bionic.\n\ngo/android-mto-staticlibs-in-make\n\nHopefully this can be phased out.",
+      "parentUuid": "fb7b3326_60585b4f",
+      "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
