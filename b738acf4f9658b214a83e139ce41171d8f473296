@@ -52,6 +52,24 @@
       "parentUuid": "81f04678_db28c0d9",
       "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02af90bd_9e6479f7",
+        "filename": "libc/Android.bp",
+        "patchSetId": 24
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-24T18:44:10Z",
+      "side": 1,
+      "message": "ah, okay: \"current rust implementation detail; will be removed as part of a larger cleanup later\"... maybe worth a comment linking to the doc (just the link seems fine) until this is removed?",
+      "parentUuid": "0d93bdec_e43e56af",
+      "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
