@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "5bd02d31_ae56674f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-02-24T22:49:09Z",
+      "side": 1,
+      "message": "I didn\u0027t realize you were asking for opinions. I guess I don\u0027t have much of an opinion on it. We can\u0027t know if anyone depends on this behavior. The cautious approach would be to alter the behavior based on the targetSdkVersion.",
+      "parentUuid": "7f13852d_4fa6e57e",
+      "revId": "886440f354b83ca519e9e49e84a23947246481f8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "26e15c01_110dcf31",
