@@ -34,6 +34,24 @@
       "parentUuid": "fb7b3326_60585b4f",
       "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d93bdec_e43e56af",
+        "filename": "libc/Android.bp",
+        "patchSetId": 24
+      },
+      "lineNbr": 825,
+      "author": {
+        "id": 1115178
+      },
+      "writtenOn": "2025-02-24T14:10:17Z",
+      "side": 1,
+      "message": "The topic\u0027d CLs, once they\u0027re reviewed, should allow us to land this without any risk to downstream users or existing Make modules. Some of this is reflected in the comments in that doc as we\u0027ve discussed it; I plan to update the doc to reflect the path forward.",
+      "parentUuid": "81f04678_db28c0d9",
+      "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
