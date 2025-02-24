@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "677b5f33_976d6aa2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 24
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-24T18:51:17Z",
+      "side": 1,
+      "message": "This can be submitted alongside those patches if desired, or we can wait. I do plan to import ICU4X 2.0.0-beta2 when it gets released (this week or next) and that will improve codesize and clean up some hacks from icu4x.rs, but it\u0027s fine to land beforehand.",
+      "revId": "b738acf4f9658b214a83e139ce41171d8f473296",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fb7b3326_60585b4f",
