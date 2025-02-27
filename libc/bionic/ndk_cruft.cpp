@@ -46,6 +46,7 @@
 #include <wchar.h>
 
 #include "platform/bionic/macros.h"
+#include "platform/bionic/tls.h"
 
 extern "C" {
 
@@ -73,7 +74,6 @@ int __open() {
 
 // TODO: does anything still need this?
 void** __get_tls() {
-#include "platform/bionic/tls.h"
   return __get_tls();
 }
 
