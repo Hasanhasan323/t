@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8e4766c8_86cf1182",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-02-27T22:20:45Z",
+      "side": 1,
+      "message": "why is this being `COMPILATION_TESTS`ed? \n\n(if the answer is \"lol why test `memset` with a size of zero,\" please add a comment to that effect, and feel free to remove the `EXPECT*` surrounding it)",
+      "range": {
+        "startLine": 173,
+        "startChar": 0,
+        "endLine": 173,
+        "endChar": 24
+      },
+      "revId": "9c1e81f6347745ff5988ccf7ff468b3875da2c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9371419a_0d9abb22",
         "filename": "tests/clang_fortify_tests.cpp",
         "patchSetId": 1
