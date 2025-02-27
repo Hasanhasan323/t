@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "14620393_f4adb25e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-27T01:12:07Z",
+      "side": 1,
+      "message": "Isn\u0027t yet ready; needs https://android-review.git.corp.google.com/c/platform/external/rust/android-crates-io/+/3512130?checksPatchset\u003d4 to land first.",
+      "revId": "428dd8c8054db42e68c7e4f109a2102b11101d74",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
