@@ -22,6 +22,54 @@
       },
       "revId": "9c1e81f6347745ff5988ccf7ff468b3875da2c0f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e99ce30_2413ac66",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-27T22:06:58Z",
+      "side": 1,
+      "message": "hmm... i guess [and testing confirms] that it doesn\u0027t actually matter because it\u0027s compilation-only. but \"NO\" seems more honest, so i\u0027ll change it back.",
+      "parentUuid": "9371419a_0d9abb22",
+      "range": {
+        "startLine": 175,
+        "startChar": 11,
+        "endLine": 175,
+        "endChar": 18
+      },
+      "revId": "9c1e81f6347745ff5988ccf7ff468b3875da2c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a16e83fa_318c311a",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-27T22:06:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9371419a_0d9abb22",
+      "range": {
+        "startLine": 175,
+        "startChar": 11,
+        "endLine": 175,
+        "endChar": 18
+      },
+      "revId": "9c1e81f6347745ff5988ccf7ff468b3875da2c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
