@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "babbe689_9f81f536",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 17
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3902511
+      },
+      "writtenOn": "2025-02-28T14:25:18Z",
+      "side": 1,
+      "message": "Hello world",
+      "revId": "f6e5b582604715729b09db3e36a7aeb8c24b36a4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
