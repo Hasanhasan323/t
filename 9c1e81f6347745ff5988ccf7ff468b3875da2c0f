@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "17f2007b_c28b04df",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-28T04:13:11Z",
+      "side": 1,
+      "message": "well, because it\u0027s a compilation error, not a runtime one. (this is harmless at runtime, which isn\u0027t a change.)\n\nbut, yeah, you\u0027re right --- the existing compilation error checks don\u0027t have any EXPECT at all, so i\u0027ll make this match those rather than its immediate neighbors...",
+      "parentUuid": "8e4766c8_86cf1182",
+      "range": {
+        "startLine": 173,
+        "startChar": 0,
+        "endLine": 173,
+        "endChar": 24
+      },
+      "revId": "9c1e81f6347745ff5988ccf7ff468b3875da2c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9371419a_0d9abb22",
