@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13f2454f_88bd741a",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 3
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 3245829
+      },
+      "writtenOn": "2025-02-28T01:48:25Z",
+      "side": 1,
+      "message": "memcpy is much more used for small size copy than large size copy according to workload analysis. I investigated the reason of performance regression for small sizes and it turned out that vzeroupper cost isn\u0027t negligible. Can we change not to call vzeroupper unless dirtying ymms by like spliting \u003c256B copy to a different function?",
+      "range": {
+        "startLine": 567,
+        "startChar": 8,
+        "endLine": 567,
+        "endChar": 18
+      },
+      "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
