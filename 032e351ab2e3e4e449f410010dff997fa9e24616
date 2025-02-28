@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "63fe0cdd_6312c7f2",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 823,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-28T20:06:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7143e7b3_e8717c9c",
+      "range": {
+        "startLine": 818,
+        "startChar": 0,
+        "endLine": 823,
+        "endChar": 0
+      },
+      "revId": "032e351ab2e3e4e449f410010dff997fa9e24616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1cbf4564_93cb1d8d",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-02-28T20:02:12Z",
       "side": 1,
       "message": "```suggestion\n    apex_available: [\n        \"//apex_available:platform\",\n        \"//apex_available:anyapex\",\n    ],\n    vendor_available: true,\n    product_available: true,\n    ramdisk_available: true,\n    vendor_ramdisk_available: true,\n    recovery_available: true,\n    native_bridge_supported: true,\n}\n```",
+      "range": {
+        "startLine": 830,
+        "startChar": 0,
+        "endLine": 830,
+        "endChar": 1
+      },
+      "revId": "032e351ab2e3e4e449f410010dff997fa9e24616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4858554_60f58a26",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 830,
+      "author": {
+        "id": 1885365
+      },
+      "writtenOn": "2025-02-28T20:06:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1cbf4564_93cb1d8d",
       "range": {
         "startLine": 830,
         "startChar": 0,
