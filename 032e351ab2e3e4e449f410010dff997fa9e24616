@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7143e7b3_e8717c9c",
+        "filename": "libc/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 823,
+      "author": {
+        "id": 1115178
+      },
+      "writtenOn": "2025-02-28T20:01:36Z",
+      "side": 1,
+      "message": "```suggestion\n    defaults: [\"linux_bionic_supported\"],\n}\n```",
+      "range": {
+        "startLine": 818,
+        "startChar": 0,
+        "endLine": 823,
+        "endChar": 0
+      },
+      "revId": "032e351ab2e3e4e449f410010dff997fa9e24616",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
