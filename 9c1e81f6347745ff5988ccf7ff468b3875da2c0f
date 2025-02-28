@@ -48,6 +48,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2313e840_bd2a51f6",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-02-28T16:38:56Z",
+      "side": 1,
+      "message": "sgtm!",
+      "parentUuid": "17f2007b_c28b04df",
+      "range": {
+        "startLine": 173,
+        "startChar": 0,
+        "endLine": 173,
+        "endChar": 24
+      },
+      "revId": "9c1e81f6347745ff5988ccf7ff468b3875da2c0f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9371419a_0d9abb22",
