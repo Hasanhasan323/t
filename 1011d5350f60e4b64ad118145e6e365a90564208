@@ -56,6 +56,30 @@
       },
       "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dfb1e14_d2da6b0b",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 3
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-28T17:15:10Z",
+      "side": 1,
+      "message": "yeah, for memset there are multiple returns (distinguishing between the ones that need vzeroupper and the ones that don\u0027t) to avoid this problem.",
+      "parentUuid": "13f2454f_88bd741a",
+      "range": {
+        "startLine": 567,
+        "startChar": 8,
+        "endLine": 567,
+        "endChar": 18
+      },
+      "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
