@@ -1129,6 +1129,7 @@ cc_test {
         ":libdlext_test_runpath_zip_zipaligned",
         ":libdlext_test_zip_zipaligned",
     ],
+    standalone_test: true,
 }
 
 cc_defaults {
