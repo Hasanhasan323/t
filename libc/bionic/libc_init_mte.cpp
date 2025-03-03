@@ -57,7 +57,7 @@
 #include "sys/system_properties.h"
 #include "sysprop_helpers.h"
 
-#ifdef __aarch64__
+#if defined(__aarch64__) && !__has_feature(hwaddress_sanitizer)
 extern "C" const char* __gnu_basename(const char* path);
 
 static HeapTaggingLevel __get_memtag_level_from_note(const ElfW(Phdr) * phdr_start, size_t phdr_ct,
