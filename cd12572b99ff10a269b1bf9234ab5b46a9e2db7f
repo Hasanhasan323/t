@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8956703_0daad8b1",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-04T21:36:15Z",
+      "side": 1,
+      "message": "really? huh, that\u0027ll save a bit of typing if i can ever lose the muscle memory!",
+      "parentUuid": "fd5efcee_3cd7c871",
+      "range": {
+        "startLine": 373,
+        "startChar": 9,
+        "endLine": 373,
+        "endChar": 11
+      },
+      "revId": "cd12572b99ff10a269b1bf9234ab5b46a9e2db7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0a8469e1_a2457a1f",
@@ -37,6 +61,24 @@
       "writtenOn": "2025-03-04T21:16:39Z",
       "side": 1,
       "message": "Do you intend for this to actually be on a separate line? I\u0027m assuming so since you broke the line without editing it. If so, you need a blank line between this and L451.",
+      "revId": "cd12572b99ff10a269b1bf9234ab5b46a9e2db7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71d4dcd4_e61ec44b",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-04T21:36:15Z",
+      "side": 1,
+      "message": "no, just using \"semantic line breaks\" after my parenthetical addition took this way over the line length limit.",
+      "parentUuid": "0a8469e1_a2457a1f",
       "revId": "cd12572b99ff10a269b1bf9234ab5b46a9e2db7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
