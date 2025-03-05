@@ -34,6 +34,24 @@
       "parentUuid": "bf15ff4b_05855b92",
       "revId": "a4bc8fd696a2f1f8fbb786a1157e19630fa7c559",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "92d60e1c_5e805feb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2025-03-05T21:56:21Z",
+      "side": 1,
+      "message": "It\u0027s a somewhaty different issue. According to https://cplusplus.github.io/LWG/issue3659 it was deprecated and then undeprecated.\n\nIf this is still supported on PA-RISC, I expect an atomic_flag is 16 bytes, and its representation is very different from a bool. So this would also require compiler support.",
+      "parentUuid": "b5362523_e5a7a29b",
+      "revId": "a4bc8fd696a2f1f8fbb786a1157e19630fa7c559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
