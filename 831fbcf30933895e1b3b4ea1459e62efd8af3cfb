@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "403cd94b_9d650adb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2025-03-05T19:27:19Z",
+      "side": 1,
+      "message": "We expect to respin clang with a fix later this week for b/395613374.  I can include this change as well.",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 210
+      },
+      "revId": "831fbcf30933895e1b3b4ea1459e62efd8af3cfb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
