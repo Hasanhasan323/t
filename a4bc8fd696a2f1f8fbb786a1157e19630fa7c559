@@ -52,6 +52,24 @@
       "parentUuid": "b5362523_e5a7a29b",
       "revId": "a4bc8fd696a2f1f8fbb786a1157e19630fa7c559",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "736de24b_92866424",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-05T22:14:07Z",
+      "side": 1,
+      "message": "ah, and now you\u0027ve given me the keyword \"pa-risc\", i find https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2018/p0995r0.html which i think explains the otherwise mystifying existance of atomic_flag as \"suppose you have a platform where you can\u0027t have a lock-free atomic integral type but you can have a different type lock-free\". and https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1857.htm implies that pa-risc has a test-and-clear instruction rather than a test-and-set, so you can do this with an \"anti-bool\" representation where false is true and true is false.\n\nthat\u0027s an interesting and non-obvious enough historical accident i\u0027m tempted to add it to the docs!",
+      "parentUuid": "92d60e1c_5e805feb",
+      "revId": "a4bc8fd696a2f1f8fbb786a1157e19630fa7c559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
