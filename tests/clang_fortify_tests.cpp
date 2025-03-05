@@ -277,6 +277,7 @@ FORTIFY_TEST(fcntl) {
   openat(0, "/", 0, 0, 0);
   // expected-error@+1{{too many arguments}}
   openat64(0, "/", 0, 0, 0);
+  break the build
 #endif
 
   // expected-error@+1{{missing mode}}

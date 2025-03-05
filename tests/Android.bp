@@ -1414,11 +1414,8 @@ cc_defaults {
     name: "bionic_compile_time_tests_defaults",
     enabled: false,
     target: {
-        linux_x86: {
-            enabled: true,
-        },
-        linux_x86_64: {
-            enabled: true,
+        bionic: {
+            enabled: true
         },
     },
     clang_verify: true,
