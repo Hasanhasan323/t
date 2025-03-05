@@ -16,6 +16,24 @@
       "message": "Interesting. Posix says it deferes to C in the case of conflicts, so I guess ATOMIC_VAR_INIT() is no longer required in Posix either, but it continues to exist.\n\nThe difficulty with the change in C is of course that atomic initialization might require some slightly weird compiler support if atomics actually contain locks.",
       "revId": "a4bc8fd696a2f1f8fbb786a1157e19630fa7c559",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5362523_e5a7a29b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-05T21:47:31Z",
+      "side": 1,
+      "message": "\u003e Interesting. Posix says it deferes to C in the case of conflicts, so I guess ATOMIC_VAR_INIT() is no longer required in Posix either, but it continues to exist.\n\ntechnically i don\u0027t think POSIX counts this as a _conflict_ because they\u0027re just saying \"everything ISO says ... plus this\". (in the same way that there\u0027s a bunch of stuff in POSIX\u0027s \u003cstdio.h\u003e that isn\u0027t in ISO\u0027s.)\n\nthe \"FUTURE DIRECTIONS\" text says they may remove it in a later version. (but having done little but piss off developers to no real advantage when i removed all the stuff that POSIX 2008 deleted ... i don\u0027t think i\u0027d recommend that again. certainly not for something harmless like a no-op macro.)\n\n\u003e The difficulty with the change in C is of course that atomic initialization might require some slightly weird compiler support if atomics actually contain locks.\n\nyeah, which is why it\u0027s a bit weird to me that ISO _didn\u0027t_ get rid of ATOMIC_FLAG_INIT(). i feel like i\u0027m missing something with the atomic flag stuff --- i _assumed_ that was just \"it\u0027s the smallest atomic integral type that doesn\u0027t require a lock, or presumably bool if everything requires a lock\". but then there would have been no reason to keep ATOMIC_FLAG_INIT() when getting rid of ATOMIC_VAR_INIT()?",
+      "parentUuid": "bf15ff4b_05855b92",
+      "revId": "a4bc8fd696a2f1f8fbb786a1157e19630fa7c559",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
