@@ -16,6 +16,24 @@
       "message": "I guess on device left-shifitng a tid by 3 still does not risk overflow?",
       "revId": "cd2d423761bb165d7219dae9768dfe9a939fafcf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc005d30_ebeb0ffd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-07T21:53:16Z",
+      "side": 1,
+      "message": "yeah, we\u0027re fine because (as you remember from the jdwp stuff) we\u0027re limited to a 16-bit pid_max anyway.\n\nwhat\u0027s the \"max pid_max\"?\n```\n/*\n * This controls the default maximum pid allocated to a process\n */\n#define PID_MAX_DEFAULT (IS_ENABLED(CONFIG_BASE_SMALL) ? 0x1000 : 0x8000)\n\n/*\n * A maximum of 4 million PIDs should be enough for a while.\n * [NOTE: PID/TIDs are limited to 2^30 ~\u003d 1 billion, see FUTEX_TID_MASK.]\n */\n#define PID_MAX_LIMIT (IS_ENABLED(CONFIG_BASE_SMALL) ? PAGE_SIZE * 8 : \\\n\t(sizeof(long) \u003e 4 ? 4 * 1024 * 1024 : PID_MAX_DEFAULT))\n```\n...which is fine except for the comment and arguably the `sizeof()` too. (`clockid_t` is an `int`, not a `long`, and we only get 29 bits of that.)\n\ni\u0027ll at least send a mail to the lkml...",
+      "parentUuid": "5e3757ad_0e567d6f",
+      "revId": "cd2d423761bb165d7219dae9768dfe9a939fafcf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
