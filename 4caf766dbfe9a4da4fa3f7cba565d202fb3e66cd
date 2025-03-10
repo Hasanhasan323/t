@@ -46,6 +46,30 @@
       },
       "revId": "4caf766dbfe9a4da4fa3f7cba565d202fb3e66cd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5cd5558_11f676ed",
+        "filename": "libc/include/bits/stdatomic.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2025-03-10T21:38:32Z",
+      "side": 1,
+      "message": "I like this version of the comment.",
+      "parentUuid": "c16d1abf_ce9d9849",
+      "range": {
+        "startLine": 219,
+        "startChar": 1,
+        "endLine": 221,
+        "endChar": 50
+      },
+      "revId": "4caf766dbfe9a4da4fa3f7cba565d202fb3e66cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
