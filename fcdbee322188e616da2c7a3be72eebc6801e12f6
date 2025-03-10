@@ -34,6 +34,24 @@
       "parentUuid": "06444d98_2e9410ef",
       "revId": "fcdbee322188e616da2c7a3be72eebc6801e12f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "17b8c785_95d24394",
+        "filename": "libc/platform/bionic/mte.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-10T20:12:59Z",
+      "side": 1,
+      "message": "yeah. interestingly there\u0027s quite a mix of tests that check one but not the other vs checking both. not sure if any of the not-both cases are similar bugs to your debuggerd one?",
+      "parentUuid": "74b2e97c_bdfe4e4a",
+      "revId": "fcdbee322188e616da2c7a3be72eebc6801e12f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
