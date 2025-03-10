@@ -16,6 +16,24 @@
       "message": "i was wondering \"how did you never need this before?\" ... and it looks like you can now get rid of\n```\nstatic inline bool running_with_mte() {\n#ifdef __aarch64__\n  int level \u003d prctl(PR_GET_TAGGED_ADDR_CTRL, 0, 0, 0, 0);\n  return level \u003e\u003d 0 \u0026\u0026 (level \u0026 PR_TAGGED_ADDR_ENABLE) \u0026\u0026\n         (level \u0026 PR_MTE_TCF_MASK) !\u003d PR_MTE_TCF_NONE;\n#else\n  return false;\n#endif\n}\n```\n:-)",
       "revId": "fcdbee322188e616da2c7a3be72eebc6801e12f6",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74b2e97c_bdfe4e4a",
+        "filename": "libc/platform/bionic/mte.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2025-03-10T20:08:54Z",
+      "side": 1,
+      "message": "In bionic/tests/utils.h? will do in follow up",
+      "parentUuid": "06444d98_2e9410ef",
+      "revId": "fcdbee322188e616da2c7a3be72eebc6801e12f6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
