@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a059c2b5_a783995a",
+        "filename": "linker/linker.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 3617,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-10T14:12:46Z",
+      "side": 1,
+      "message": "whitespace\n\n(and `type*`)",
+      "range": {
+        "startLine": 3617,
+        "startChar": 43,
+        "endLine": 3617,
+        "endChar": 44
+      },
+      "revId": "eeeb541d4286e51f02fa251f3d0566f65bfa4d28",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
