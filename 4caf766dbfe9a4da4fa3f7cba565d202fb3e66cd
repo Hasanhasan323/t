@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1033d08c_b6b1697c",
+        "filename": "libc/include/bits/stdatomic.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 1042828
+      },
+      "writtenOn": "2025-03-10T20:30:46Z",
+      "side": 1,
+      "message": "I think it\u0027s a bit more complicated than that. For modern, non-embedded CPUs, I agree. I don\u0027t think ARMv5 had exclusive loads and stores, so supporting lock-free atomics there required some sort of restartable code sequences. There are still some very small dual-thread embedded controllers that I don\u0027t think provide a way to implement compare_exchange, and thus probably don\u0027t have lock-free atomic\u003cbool\u003e.",
+      "range": {
+        "startLine": 219,
+        "startChar": 1,
+        "endLine": 221,
+        "endChar": 50
+      },
+      "revId": "4caf766dbfe9a4da4fa3f7cba565d202fb3e66cd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
