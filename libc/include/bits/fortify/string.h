@@ -59,21 +59,15 @@ void* _Nonnull memmove(void* _Nonnull const dst __pass_object_size0, const void*
         __overloadable {
     return __builtin___memmove_chk(dst, src, len, __bos0(dst));
 }
-#endif
 
-/* TODO: remove __clang_warning_if when https://issuetracker.google.com/400937647 is fixed. */
+/* No diag -- clang diagnoses misuses of this on its own.  */
 __BIONIC_FORTIFY_INLINE
 void* _Nonnull memset(void* _Nonnull const s __pass_object_size0, int c, size_t n)
         __diagnose_as_builtin(__builtin_memset, 1, 2, 3)
-        __overloadable
-        /* If you're a user who wants this warning to go away: use `(&memset)(foo, bar, baz)`. */
-        __clang_warning_if(c && !n, "'memset' will set 0 bytes; maybe the arguments got flipped?") {
-#if __BIONIC_FORTIFY_RUNTIME_CHECKS_ENABLED
+        __overloadable {
     return __builtin___memset_chk(s, c, n, __bos0(s));
-#else
-    return __builtin_memset(s, c, n);
-#endif
 }
+#endif
 
 #if defined(__USE_GNU)
 #if __ANDROID_API__ >= 30
