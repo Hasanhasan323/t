@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb49a94d_02ebbd9e",
+        "filename": "tests/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1415,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-12T19:47:38Z",
+      "side": 1,
+      "message": "fwiw, i think you either want to delete _everything_ [since `enabled: true` is the default], or have `enabled: true` with the existing \"and also the host targets\".",
+      "revId": "6ed04afcfc8b48955bcafe3616bd6a05b864b3f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
