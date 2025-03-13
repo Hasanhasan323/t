@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a14427b_ed265a50",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 3
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-03-13T04:51:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "dbae6e1e_d6a347e9",
+      "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f11c0ecc_515c6462",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-02-28T01:54:03Z",
       "side": 1,
       "message": "also nit: either tabs or spaces is fine, but please use one of them consistently for indent.",
+      "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2490dbb_302539bb",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 3
+      },
+      "lineNbr": 152,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-03-13T04:51:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f11c0ecc_515c6462",
       "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
