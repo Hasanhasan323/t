@@ -16,6 +16,24 @@
       "message": "fwiw, i think you either want to delete _everything_ [since `enabled: true` is the default], or have `enabled: true` with the existing \"and also the host targets\".",
       "revId": "6ed04afcfc8b48955bcafe3616bd6a05b864b3f2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a6cd61d7_8a47e5f2",
+        "filename": "tests/Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1415,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-03-13T14:01:20Z",
+      "side": 1,
+      "message": "yeah, agreed. i started with just `bionic: enabled: true`, but wanted to see if there\u0027d be any diff in presubmit between that and a blanket `enabled: true`\n\n+1 for simplicity to start with, and if that breaks bots, happy to get more specific with a `target:` block",
+      "parentUuid": "fb49a94d_02ebbd9e",
+      "revId": "6ed04afcfc8b48955bcafe3616bd6a05b864b3f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
