@@ -116,6 +116,30 @@
       },
       "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "96d09e5e_8e282cab",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 3
+      },
+      "lineNbr": 567,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-03-13T04:52:11Z",
+      "side": 1,
+      "message": "@chibar@google.com, Thanks for putting effort into investigating this issue.\nI removed the vzeroupper call for sizes \u003c 256B, which helps to fix the regression in small sizes.",
+      "parentUuid": "6dfb1e14_d2da6b0b",
+      "range": {
+        "startLine": 567,
+        "startChar": 8,
+        "endLine": 567,
+        "endChar": 18
+      },
+      "revId": "1011d5350f60e4b64ad118145e6e365a90564208",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
