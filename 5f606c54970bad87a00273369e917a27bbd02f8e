@@ -22,6 +22,30 @@
       },
       "revId": "5f606c54970bad87a00273369e917a27bbd02f8e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42772e86_a1f0268c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-03-14T07:35:09Z",
+      "side": 1,
+      "message": "updated commit messgae.",
+      "parentUuid": "d0430bbe_15a75ff6",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 31
+      },
+      "revId": "5f606c54970bad87a00273369e917a27bbd02f8e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
