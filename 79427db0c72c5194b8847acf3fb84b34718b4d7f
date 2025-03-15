@@ -33,6 +33,42 @@
       "message": "3368657",
       "revId": "79427db0c72c5194b8847acf3fb84b34718b4d7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10df33e0_3caffc58",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3931911
+      },
+      "writtenOn": "2025-03-15T02:19:14Z",
+      "side": 1,
+      "message": "\u003e thanks!\nhttps://android-review.googlesource.com/c/platform/bionic/+/3368657",
+      "parentUuid": "f933939a_52d60388",
+      "revId": "79427db0c72c5194b8847acf3fb84b34718b4d7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "017450b4_9f793fdb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3931911
+      },
+      "writtenOn": "2025-03-15T02:19:14Z",
+      "side": 1,
+      "message": "\u003e 3368657\n3368657: libc: swap strlcat to llvm-libc for all arches | https://android-review.googlesource.com/c/platform/bionic/+/3368657",
+      "parentUuid": "6ddbc9dc_0b9853d8",
+      "revId": "79427db0c72c5194b8847acf3fb84b34718b4d7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
