@@ -1,0 +1,106 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23450948_ad7d169e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-17T21:20:42Z",
+      "side": 1,
+      "message": "seems like there are still too many vzerouppers?",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98810326_4c9518d3",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-17T21:20:42Z",
+      "side": 1,
+      "message": "i\u0027m a bit confused with the `vzeroupper`s now ...",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc4e5ce1_9f66d15a",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-17T21:20:42Z",
+      "side": 1,
+      "message": "this would vzeroupper (without using ymm or zmm registers)",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1f524e3_3ebe1387",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-17T21:20:42Z",
+      "side": 1,
+      "message": "as would this",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9557fa93_22e15af5",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-17T21:20:42Z",
+      "side": 1,
+      "message": "as would...",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31284467_7be074ce",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-17T21:20:42Z",
+      "side": 1,
+      "message": "...etc?",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

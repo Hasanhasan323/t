@@ -155,6 +155,24 @@
       "message": "heh, good --- missing `vzeroupper` is the only bug i remember finding in the existing avx2 code. nice that it\u0027s clearly on the common return here so i don\u0027t even have to think :-)",
       "revId": "0702e82932cb8f360853987f368b0dcbb5d9c4a3",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9c6d526_6355ab00",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-17T21:20:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "acdf8795_144f14de",
+      "revId": "0702e82932cb8f360853987f368b0dcbb5d9c4a3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
