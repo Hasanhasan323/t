@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37aad238_6434e07e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-19T19:20:06Z",
+      "side": 1,
+      "message": "(this was pcc\u0027s suggested workaround, aiui?)",
+      "revId": "b26ec8b3a099bdba5e458aec54af84f2501eb9e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
