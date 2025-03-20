@@ -984,8 +984,10 @@ bool ElfReader::LoadSegments() {
     return false;
   }
 
-  if (!Setup16KiBAppCompat()) {
-    DL_ERR("\"%s\" failed to setup 16KiB App Compat", name_.c_str());
+  std::string layout;
+  if (!Setup16KiBAppCompat(layout)) {
+    DL_ERR("\"%s\" Failed to setup 16KiB App Compat: ELF Layout: [ %s ]",
+            name_.c_str(), layout.c_str());
     return false;
   }
 
