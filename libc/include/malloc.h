@@ -123,8 +123,16 @@ __nodiscard void* _Nullable memalign(size_t __alignment, size_t __byte_count) __
  * returns the actual size of the given heap block.
  */
 __nodiscard size_t malloc_usable_size(const void* _Nullable __ptr)
-#if defined(_FORTIFY_SOURCE)
-    __clang_error_if(_FORTIFY_SOURCE == 3, "malloc_usable_size() and _FORTIFY_SOURCE=3 are incompatible")
+#if defined(_FORTIFY_SOURCE) && !defined(_BIONIC_ASSERT_MALLOC_USABLE_SIZE_IS_SAFE)
+    /**
+     * As seen in the error message below, malloc_usable_size() and _FORTIFY_SOURCE=3 are
+     * incompatible if you are using more of the allocation than you asked. However, there
+     * are exceptions like using it to keep track of allocation/deallocation byte counts.
+     * In this case, you can define _BIONIC_ASSERT_MALLOC_USABLE_SIZE_IS_SAFE to circumvent
+     * the clang error.
+     */
+    __clang_error_if(_FORTIFY_SOURCE == 3,
+      "malloc_usable_size() and _FORTIFY_SOURCE=3 are incompatible normally. If you believe this an exception, check the comment above this error.")
 #endif
 ;
 
