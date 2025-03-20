@@ -101,6 +101,24 @@
       "message": "...etc?",
       "revId": "86a60e386c9a9935eb91728300140334ad533e20",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa8eb15b_b49f2ec5",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 287,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-03-20T08:58:17Z",
+      "side": 1,
+      "message": "yes we don\u0027t need vzeroupper for copy remaining bytes \u003c\u003d 32 as you said no ymm registers are used in this case.",
+      "parentUuid": "31284467_7be074ce",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
