@@ -34,6 +34,29 @@
       "parentUuid": "3576ca1f_f1d357ea",
       "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5ef6089_c21937fa",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-03-20T16:41:40Z",
+      "side": 1,
+      "message": "nit: I\u0027m not sure about the style here, but I would do this to reduce the scope:\n\n```\nif (std::string layout; !Setup16KiBAppCompat(\u0026layout)) { ... }\n```\n\n(also, I always do out arguments as pointers, but maybe owners here don\u0027t do that?)",
+      "range": {
+        "startLine": 988,
+        "startChar": 2,
+        "endLine": 988,
+        "endChar": 6
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
