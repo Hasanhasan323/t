@@ -94,7 +94,7 @@
 /** Maximum value of a size_t. */
 #define SIZE_T_MAX ULONG_MAX
 /** Maximum value of a ssize_t. */
-#define SSIZE_MAX LONG_MAX
+#define SSIZE_MAX S64_MAX
 
 /**
  * POSIX 2024's name for NSIG.
