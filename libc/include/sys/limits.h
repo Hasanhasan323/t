@@ -7,4 +7,6 @@
  * New code should use `<limits.h>` directly.
  */
 
-#include <limits.h>
+#if __has_include_next(<limits.h>)
+#include_next <limits.h>
+#endif
