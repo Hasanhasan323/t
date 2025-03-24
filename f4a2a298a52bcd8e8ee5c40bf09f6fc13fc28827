@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cf32c803_906b55b7",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-24T15:34:57Z",
+      "side": 1,
+      "message": "nit: bionic macros are all double-underscore.\n\nmaybe `__BIONIC_DISABLE_MALLOC_USABLE_SIZE_FORTIFY_WARNINGS` to be a bit more explicit exactly what this macro actually does? (as a systems person you\u0027d be surprised how many people never look at the implementation, or even consider the possibility of doing so.)\n\n(+danalbert for an independent opinion on whether that name is sufficiently clear.)",
+      "range": {
+        "startLine": 126,
+        "startChar": 41,
+        "endLine": 126,
+        "endChar": 82
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2e9e72f4_5dfbdc32",
         "filename": "libc/include/malloc.h",
         "patchSetId": 2
@@ -44,6 +67,122 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8ac1d1cd_9cbe39f7",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-24T15:34:57Z",
+      "side": 1,
+      "message": "correct ... but honestly this is probably more useful up in the doc comment on L121 anyway. it\u0027s more likely to be shown to developers that way.",
+      "parentUuid": "2e9e72f4_5dfbdc32",
+      "range": {
+        "startLine": 127,
+        "startChar": 0,
+        "endLine": 127,
+        "endChar": 7
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36b2d8f2_7363e478",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-24T15:34:57Z",
+      "side": 1,
+      "message": "drop this.\n\n(aka \"avoid schopenhauer\u0027s item 30 https://en.wikipedia.org/wiki/The_Art_of_Being_Right#Synopsis\" :-) )",
+      "range": {
+        "startLine": 128,
+        "startChar": 7,
+        "endLine": 128,
+        "endChar": 43
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77d8e48a_534d091e",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-24T15:34:57Z",
+      "side": 1,
+      "message": "\"than you asked for\" (or \"than originally requested\")",
+      "range": {
+        "startLine": 129,
+        "startChar": 65,
+        "endLine": 129,
+        "endChar": 74
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97d2062f_411935c2",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-24T15:34:57Z",
+      "side": 1,
+      "message": "\"such as\" when listing examples. but...\n\ngbiv: are there any _other_ examples? (i can only think of \"because i want to write to more than i should\" and \"because i want to track heap size\" as uses. maybe we should just list the one known safe use?)",
+      "range": {
+        "startLine": 130,
+        "startChar": 22,
+        "endLine": 130,
+        "endChar": 26
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff328ee8_d7c5477e",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-24T15:34:57Z",
+      "side": 1,
+      "message": "\"disable the compiler error\"",
+      "range": {
+        "startLine": 131,
+        "startChar": 81,
+        "endLine": 132,
+        "endChar": 22
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4d09162a_d431e16e",
         "filename": "libc/include/malloc.h",
         "patchSetId": 2
@@ -60,6 +199,29 @@
         "startChar": 111,
         "endLine": 135,
         "endChar": 145
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "967eda70_a13c3b22",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-24T15:34:57Z",
+      "side": 1,
+      "message": "i\u0027m tempted to leave this out on the principle of \"if you don\u0027t know what you\u0027re doing ... step away\"?\n\nbut \"malloc_usable_size() and _FORTIFY_SOURCE\u003d3 are incompatible: see malloc_usable_size() documentation\" probably works, given that https://man7.org/linux/man-pages/man3/malloc_usable_size.3.html is pretty clear about this too.",
+      "range": {
+        "startLine": 135,
+        "startChar": 67,
+        "endLine": 135,
+        "endChar": 146
       },
       "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
