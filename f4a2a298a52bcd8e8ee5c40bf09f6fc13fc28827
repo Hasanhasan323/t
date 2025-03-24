@@ -1,0 +1,68 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e9e72f4_5dfbdc32",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-03-24T15:00:50Z",
+      "side": 1,
+      "message": "(i think `/*` is the right thing here, since `/**` is more of a doc comment? enh@ knows better though)",
+      "range": {
+        "startLine": 127,
+        "startChar": 0,
+        "endLine": 127,
+        "endChar": 7
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "73a58619_a0db46f9",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/include/malloc.h",
+              "range": {
+                "startLine": 127,
+                "startChar": 0,
+                "endLine": 128,
+                "endChar": 0
+              },
+              "replacement": "    /*\n"
+            }
+          ]
+        }
+      ],
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d09162a_d431e16e",
+        "filename": "libc/include/malloc.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-03-24T15:00:50Z",
+      "side": 1,
+      "message": "```suggestion\n      \"malloc_usable_size() and _FORTIFY_SOURCE\u003d3 are incompatible normally. If you believe this an exception, check the instructions in the comment above this error.\")\n```",
+      "range": {
+        "startLine": 135,
+        "startChar": 111,
+        "endLine": 135,
+        "endChar": 145
+      },
+      "revId": "f4a2a298a52bcd8e8ee5c40bf09f6fc13fc28827",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
