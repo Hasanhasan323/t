@@ -16,6 +16,24 @@
       "message": "didn\u0027t the last attempt cause trouble, and we decided that trying to enforce what can/can\u0027t be inlined/duplicated was infeasible?\n\nor is there an autofdo that\u0027s less aggressive than lto was?\n\n(just collecting data is fine regardless though, so +2ed...)",
       "revId": "26d0af26cc5f8dc48d9f917019270c2471c741bf",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73a82409_b77430f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087625
+      },
+      "writtenOn": "2025-03-26T13:33:34Z",
+      "side": 1,
+      "message": "Unlike LTO, AutoFDO does not fundamentally change to how the code is compiled (mostly just the same set of optimizations but with additional data to guide it). Will test throughly in correctness and performance once we have the profiles.",
+      "parentUuid": "5e6992ee_0f9c7ad9",
+      "revId": "26d0af26cc5f8dc48d9f917019270c2471c741bf",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
