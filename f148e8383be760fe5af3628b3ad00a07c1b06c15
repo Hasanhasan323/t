@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf56b101_981faa56",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2025-03-26T18:12:40Z",
+      "side": 1,
+      "message": "I think this works if the arguments are the same (see e.g. the definition of EXPECT_FORTIFY_DEATH_STRUCT above). The build failure here turned out to be caused by the missing definition if defined(COMPILATION_TESTS) -- added.",
+      "parentUuid": "c5aba49e_97216fce",
+      "revId": "f148e8383be760fe5af3628b3ad00a07c1b06c15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "39164423_10d86051",
@@ -35,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad8ddf96_2391c141",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2025-03-26T18:12:40Z",
+      "side": 1,
+      "message": "(same)",
+      "parentUuid": "39164423_10d86051",
+      "revId": "f148e8383be760fe5af3628b3ad00a07c1b06c15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e43228c5_80c1fbdf",
@@ -48,6 +84,24 @@
       "writtenOn": "2025-03-26T15:47:59Z",
       "side": 1,
       "message": "does DoNotOptimize() from \"DoNotOptimize.h\" work too?",
+      "revId": "f148e8383be760fe5af3628b3ad00a07c1b06c15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae60651b_f52e6504",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2025-03-26T18:12:40Z",
+      "side": 1,
+      "message": "Yes, that works, done.",
+      "parentUuid": "e43228c5_80c1fbdf",
       "revId": "f148e8383be760fe5af3628b3ad00a07c1b06c15",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
