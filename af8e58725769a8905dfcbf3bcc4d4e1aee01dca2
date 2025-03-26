@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c519c87c_07829309",
+        "filename": "libc/include/fcntl.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-26T21:21:42Z",
+      "side": 1,
+      "message": "i stand corrected ... it looks like this _is_ what glibc intends doing: https://sourceware.org/pipermail/libc-alpha/2025-March/165427.html",
+      "parentUuid": "20b9f2b0_33e1d045",
+      "range": {
+        "startLine": 134,
+        "startChar": 92,
+        "endLine": 134,
+        "endChar": 108
+      },
+      "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dcfcb035_bda45698",
         "filename": "tests/fcntl_test.cpp",
         "patchSetId": 3
@@ -54,6 +78,24 @@
       "writtenOn": "2024-11-13T20:12:11Z",
       "side": 1,
       "message": "(this too seems unlikely to be appropriate --- this should go in \u003cfcntl.h\u003e instead.)",
+      "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3994852e_e96867c7",
+        "filename": "tests/fcntl_test.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-26T21:21:42Z",
+      "side": 1,
+      "message": "(though they do agree with me on this at least :-) )",
+      "parentUuid": "dcfcb035_bda45698",
       "revId": "af8e58725769a8905dfcbf3bcc4d4e1aee01dca2",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
