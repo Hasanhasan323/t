@@ -46,6 +46,30 @@
       },
       "revId": "56c44999622c653ab27a1906b0b5f7e30098796c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2135c455_8ea0f1e2",
+        "filename": "libc/Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 2196,
+      "author": {
+        "id": 1043845
+      },
+      "writtenOn": "2025-03-26T20:34:09Z",
+      "side": 1,
+      "message": "Well, it\u0027s supposed to work. Like I said though, this should be pulling up automatically too and this patch should be a no-op. Is that not the case?",
+      "parentUuid": "ea0fe760_59e10999",
+      "range": {
+        "startLine": 2196,
+        "startChar": 22,
+        "endLine": 2196,
+        "endChar": 24
+      },
+      "revId": "56c44999622c653ab27a1906b0b5f7e30098796c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
