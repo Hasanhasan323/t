@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5aba49e_97216fce",
+        "filename": "tests/clang_fortify_tests.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-26T15:47:59Z",
+      "side": 1,
+      "message": "(needs to be a function-like macro)",
+      "revId": "f148e8383be760fe5af3628b3ad00a07c1b06c15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39164423_10d86051",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-26T15:47:59Z",
+      "side": 1,
+      "message": "(same)",
+      "revId": "f148e8383be760fe5af3628b3ad00a07c1b06c15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e43228c5_80c1fbdf",
+        "filename": "tests/fortify_test.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 485,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-26T15:47:59Z",
+      "side": 1,
+      "message": "does DoNotOptimize() from \"DoNotOptimize.h\" work too?",
+      "revId": "f148e8383be760fe5af3628b3ad00a07c1b06c15",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
