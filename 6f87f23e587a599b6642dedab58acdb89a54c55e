@@ -269,6 +269,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d33f4eae_f78f6495",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-03-27T20:49:15Z",
+      "side": 1,
+      "message": "Since it\u0027s defined by the .so, maybe `\"(RELRO ??? \"+ std::to_string(segment.relro_pos)\"`",
+      "parentUuid": "cdef33cd_bd3f9eec",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8893be71_84589504",
         "filename": "linker/linker_phdr_16kib_compat.cpp",
         "patchSetId": 2
