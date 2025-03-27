@@ -75,6 +75,242 @@
       },
       "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a576705_e3c10994",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "we\u0027re not as strict as google3, but, yeah, we tend to use \u0026. (i\u0027d be tempted to move more of the error message into Setup16KiBAppCompat() so you could use the more usual name `error` too...)\n\n(new code should probably consider std::optional\u003cstd::string\u003e, but there\u0027s no precedent here yet, and this particuar case is a bit weird because the \"return value\" is an error, so the sense of std::optional would be reversed :-( )",
+      "parentUuid": "e5ef6089_c21937fa",
+      "range": {
+        "startLine": 988,
+        "startChar": 2,
+        "endLine": 988,
+        "endChar": 6
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0676a14c_4b96d90a",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 989,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "(here too)",
+      "range": {
+        "startLine": 989,
+        "startChar": 57,
+        "endLine": 989,
+        "endChar": 63
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "278a8a53_d65fd576",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 989,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "(lowercase was correct)",
+      "range": {
+        "startLine": 989,
+        "startChar": 19,
+        "endLine": 989,
+        "endChar": 25
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1c39119_0c34255f",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "don\u0027t typedef structs in c++",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e3b240d_38436225",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "no single-underscore prefixes\n\n(no need for a prefix at all for a static inline)",
+      "range": {
+        "startLine": 206,
+        "startChar": 26,
+        "endLine": 206,
+        "endChar": 36
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80750222_0dea4a52",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "same line or braces everywhere",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d270587_92e95895",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "unnecessary",
+      "range": {
+        "startLine": 285,
+        "startChar": 17,
+        "endLine": 285,
+        "endChar": 22
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63db4e49_718b41c5",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "but more than that ... why aren\u0027t all of these just `return`?",
+      "range": {
+        "startLine": 291,
+        "startChar": 6,
+        "endLine": 291,
+        "endChar": 12
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cdef33cd_bd3f9eec",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "prefer not to have `default` to make it more obvious when code needs to be checked if an enum changes.",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8893be71_84589504",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "KiB",
+      "range": {
+        "startLine": 316,
+        "startChar": 49,
+        "endLine": 316,
+        "endChar": 51
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e823695_d2e9ca4b",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T15:51:39Z",
+      "side": 1,
+      "message": "no space, right?\n\nprobably more useful to show an example with multiple entries, since that\u0027s the one thing you haven\u0027t already said on the previous line",
+      "range": {
+        "startLine": 324,
+        "startChar": 27,
+        "endLine": 324,
+        "endChar": 28
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
