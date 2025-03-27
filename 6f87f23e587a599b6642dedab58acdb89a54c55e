@@ -287,6 +287,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "169b490b_cc8f1b1c",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-27T20:58:32Z",
+      "side": 1,
+      "message": "not directly though, right? the enum values are coming from `_relro_pos()` _based on_ the .so but if we\u0027re returning invalid values from that, well, that\u0027s our bug.\n\n(and be careful because i was already wondering whether we could add fuzzing for this code!)",
+      "parentUuid": "d33f4eae_f78f6495",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8893be71_84589504",
         "filename": "linker/linker_phdr_16kib_compat.cpp",
         "patchSetId": 2
