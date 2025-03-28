@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8f38e9ff_edaf38a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-28T14:48:38Z",
+      "side": 1,
+      "message": "there are two interesting limits here. the best-known is the log line limit of 1024 bytes. but, yes, the dlerror limit is only 512 bytes. since this is only _program_ headers rather than section headers, you\u0027re probably okay, but you might want to check with some real-world examples?",
+      "parentUuid": "2c630f41_143ff0c9",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e5ef6089_c21937fa",
         "filename": "linker/linker_phdr.cpp",
         "patchSetId": 2
