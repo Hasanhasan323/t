@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5b3b682_d101303b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-31T12:25:29Z",
+      "side": 1,
+      "message": "again, this patch doesn\u0027t do what the commit message says.\n\nplease stop using llms to write patches/commit messages.",
+      "revId": "9f7ef16490aed681e7b8454ac628b60074667261",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
