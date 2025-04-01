@@ -323,6 +323,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "16f7e04b_7e4c23a0",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1120458
+      },
+      "writtenOn": "2025-04-01T01:21:04Z",
+      "side": 1,
+      "message": "Since it\u0027s not an enum class, I thought you wouldn\u0027t get a warning. So maybe abort in the default case, if it\u0027s validated. Aborting like this, it makes it easy to debug the fuzzer and see where the invalid value comes from.",
+      "parentUuid": "169b490b_cc8f1b1c",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8893be71_84589504",
         "filename": "linker/linker_phdr_16kib_compat.cpp",
         "patchSetId": 2
