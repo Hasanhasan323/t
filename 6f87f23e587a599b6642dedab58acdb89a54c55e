@@ -72,6 +72,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7483b11d_0d51450f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "The preamble with the path and spaces `\"/data/app/~~clba5VQfB30Eu_IlVL8d-w\u003d\u003d/com.appseleration.android.selfcare-UyGP3UXL252WCWR5oAsnKA\u003d\u003d/lib/arm64/libhermes.so\"  16K app compat failed: elf layout: []`\n\ntakes ~160 characters\n\nthe worst case relro (16/64 alignment) takes `RW (ENTIRE) 16K|` 16 chars\n\nAnd the worst case non-relro takes `RW 16K|` 7 chars (assuming no RWX in the field)\n\nSo we have sufficient buffer to represent:\n\n`(512-160-16)/7 \u003d 48 non-relro segments`.\n\nI haven\u0027t seen yet with more than 8 segments, so it should be sufficient for most cases I believe.",
+      "parentUuid": "8f38e9ff_edaf38a1",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e5ef6089_c21937fa",
@@ -109,6 +127,30 @@
       "side": 1,
       "message": "we\u0027re not as strict as google3, but, yeah, we tend to use \u0026. (i\u0027d be tempted to move more of the error message into Setup16KiBAppCompat() so you could use the more usual name `error` too...)\n\n(new code should probably consider std::optional\u003cstd::string\u003e, but there\u0027s no precedent here yet, and this particuar case is a bit weird because the \"return value\" is an error, so the sense of std::optional would be reversed :-( )",
       "parentUuid": "e5ef6089_c21937fa",
+      "range": {
+        "startLine": 988,
+        "startChar": 2,
+        "endLine": 988,
+        "endChar": 6
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84b4ff60_25394b5d",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Thanks for the feedback, and sorry for the delay on this.\n\n - Move move of the message handling into `Setup16KiBAppCompat`\n - Updated `layout` -\u003e `error`\n - Scoped `error` within `if`\n - Used pointer instead of reference",
+      "parentUuid": "5a576705_e3c10994",
       "range": {
         "startLine": 988,
         "startChar": 2,
@@ -165,6 +207,54 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "11b45c46_ef1a285c",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 989,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0676a14c_4b96d90a",
+      "range": {
+        "startLine": 989,
+        "startChar": 57,
+        "endLine": 989,
+        "endChar": 63
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3687c99a_0cdd3ff3",
+        "filename": "linker/linker_phdr.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 989,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Updated to lowercase.",
+      "parentUuid": "278a8a53_d65fd576",
+      "range": {
+        "startLine": 989,
+        "startChar": 19,
+        "endLine": 989,
+        "endChar": 25
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1c39119_0c34255f",
@@ -178,6 +268,24 @@
       "writtenOn": "2025-03-27T15:51:39Z",
       "side": 1,
       "message": "don\u0027t typedef structs in c++",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd9212c2_43155995",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1c39119_0c34255f",
       "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -205,6 +313,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "290187b7_4e94f8e4",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Removed all `_` prefixes.",
+      "parentUuid": "1e3b240d_38436225",
+      "range": {
+        "startLine": 206,
+        "startChar": 26,
+        "endLine": 206,
+        "endChar": 36
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "80750222_0dea4a52",
@@ -218,6 +350,24 @@
       "writtenOn": "2025-03-27T15:51:39Z",
       "side": 1,
       "message": "same line or braces everywhere",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f437c14c_9993bef6",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Updated to same line",
+      "parentUuid": "80750222_0dea4a52",
       "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -245,6 +395,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "81b5d2df_b65c17ea",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 285,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d270587_92e95895",
+      "range": {
+        "startLine": 285,
+        "startChar": 17,
+        "endLine": 285,
+        "endChar": 22
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "63db4e49_718b41c5",
@@ -258,6 +432,30 @@
       "writtenOn": "2025-03-27T15:51:39Z",
       "side": 1,
       "message": "but more than that ... why aren\u0027t all of these just `return`?",
+      "range": {
+        "startLine": 291,
+        "startChar": 6,
+        "endLine": 291,
+        "endChar": 12
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bb5cbb38_0d4aef8b",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 291,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Sorry copy paste error. Updated to return.",
+      "parentUuid": "63db4e49_718b41c5",
       "range": {
         "startLine": 291,
         "startChar": 6,
@@ -339,6 +537,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c670467_364f3b21",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Removed default added std::abort for the unreachable case.",
+      "parentUuid": "16f7e04b_7e4c23a0",
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8893be71_84589504",
@@ -362,6 +578,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3224eb0b_3c761739",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "I\u0027d like to shorten this to `K` to save buffer space. Also dropped `RELRO` from the relro positions",
+      "parentUuid": "8893be71_84589504",
+      "range": {
+        "startLine": 316,
+        "startChar": 49,
+        "endLine": 316,
+        "endChar": 51
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3e823695_d2e9ca4b",
@@ -375,6 +615,30 @@
       "writtenOn": "2025-03-27T15:51:39Z",
       "side": 1,
       "message": "no space, right?\n\nprobably more useful to show an example with multiple entries, since that\u0027s the one thing you haven\u0027t already said on the previous line",
+      "range": {
+        "startLine": 324,
+        "startChar": 27,
+        "endLine": 324,
+        "endChar": 28
+      },
+      "revId": "6f87f23e587a599b6642dedab58acdb89a54c55e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30463d8f_871ceae4",
+        "filename": "linker/linker_phdr_16kib_compat.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 1499410
+      },
+      "writtenOn": "2025-04-04T22:28:25Z",
+      "side": 1,
+      "message": "Thanks, you are right no space. Added  example with multiple entries.",
+      "parentUuid": "3e823695_d2e9ca4b",
       "range": {
         "startLine": 324,
         "startChar": 27,
