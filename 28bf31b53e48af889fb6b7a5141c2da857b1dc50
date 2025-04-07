@@ -1,5 +1,24 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b066ca8_37e82d47",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-07T15:27:12Z",
+      "side": 1,
+      "message": "On Tue, Dec 31, 2019 at 12:20 PM Wilco Dijkstra (Gerrit)\n\u003cnoreply-gerritcodereview-TYSFAYTnAQFtxhOLwlvMzA\u003d\u003d@google.com\u003e wrote:\n\nwhat would that look like?",
+      "tag": "mailMessageId\u003d\u003cCAJgzZopv8knqnOpVQRBtJh5hpXQG6RPrkNnEwwPMVQb7TOsU8A@mail.gmail.com\u003e",
+      "revId": "28bf31b53e48af889fb6b7a5141c2da857b1dc50",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
