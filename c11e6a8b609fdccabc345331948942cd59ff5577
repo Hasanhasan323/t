@@ -22,6 +22,30 @@
       },
       "revId": "c11e6a8b609fdccabc345331948942cd59ff5577",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b6c615c_82c1026c",
+        "filename": "libc/private/bsd_sys_param.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-07T18:30:22Z",
+      "side": 1,
+      "message": "https://googleplex-android-review.git.corp.google.com/c/platform/bionic/+/32923243 cleans up all the libc/private .h files too. missed that first time round (only did the public ones).",
+      "parentUuid": "56194a4d_e19b1591",
+      "range": {
+        "startLine": 20,
+        "startChar": 22,
+        "endLine": 20,
+        "endChar": 42
+      },
+      "revId": "c11e6a8b609fdccabc345331948942cd59ff5577",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
