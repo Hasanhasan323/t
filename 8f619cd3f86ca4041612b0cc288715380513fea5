@@ -3,6 +3,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a55dac08_7980ffd7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-08T19:02:34Z",
+      "side": 1,
+      "message": "`,` seems like it would be clearer than `|`?",
+      "range": {
+        "startLine": 50,
+        "startChar": 85,
+        "endLine": 50,
+        "endChar": 86
+      },
+      "revId": "8f619cd3f86ca4041612b0cc288715380513fea5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7dd196b8_a818e018",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-08T19:02:34Z",
+      "side": 1,
+      "message": "maybe \"load segments\" for clarity?",
+      "range": {
+        "startLine": 50,
+        "startChar": 67,
+        "endLine": 50,
+        "endChar": 77
+      },
+      "revId": "8f619cd3f86ca4041612b0cc288715380513fea5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "42d2679c_9ad1789b",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 4
@@ -14,6 +60,23 @@
       "writtenOn": "2025-04-04T22:28:25Z",
       "side": 1,
       "message": "Sorry for the delay on this.\n\nRe-uploading here to keep the review history.\n\nI\u0027ll CP internally once all concerns are resolved.",
+      "revId": "8f619cd3f86ca4041612b0cc288715380513fea5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4733da0_936ad39c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-08T19:02:34Z",
+      "side": 1,
+      "message": "otherwise lgtm...",
       "revId": "8f619cd3f86ca4041612b0cc288715380513fea5",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
