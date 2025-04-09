@@ -34,6 +34,24 @@
       "parentUuid": "9361c8a0_325c7768",
       "revId": "49b4267c26c2559249d71fcee23d8d4820a095bd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5b88689_ee530802",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-09T16:51:59Z",
+      "side": 1,
+      "message": "these did eventually get added.\n\n(fwiw, the %m format specifier is often the easiest way to log strerror. %#m lets you choose between \"Access denied\" and \"EACCES\".)",
+      "parentUuid": "d2841873_10e01732",
+      "revId": "49b4267c26c2559249d71fcee23d8d4820a095bd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
