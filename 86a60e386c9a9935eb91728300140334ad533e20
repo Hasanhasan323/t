@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "948ef4c5_723d80f0",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-10T15:53:42Z",
+      "side": 1,
+      "message": "i still don\u0027t get this `vzeroupper`...",
+      "parentUuid": "98810326_4c9518d3",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bc4e5ce1_9f66d15a",
         "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
         "patchSetId": 5
