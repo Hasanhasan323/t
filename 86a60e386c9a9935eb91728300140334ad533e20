@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "79fcbb5a_233d3251",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-04-11T04:36:55Z",
+      "side": 1,
+      "message": "after copying in L(mm_main_loop_forward) when we have remaining bytes less then 32 bytes in that case, we will be switching from AVX2 to SSE because L(mm_main_loop_forward) is using ymm registers. that\u0027s why this vzeroupper is required.",
+      "parentUuid": "948ef4c5_723d80f0",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bc4e5ce1_9f66d15a",
