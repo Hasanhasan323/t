@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "24778bd9_5c5149df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-04-21T12:15:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23450948_ad7d169e",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "98810326_4c9518d3",
@@ -88,6 +106,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "29c1b9e1_288c8924",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-04-21T12:15:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc4e5ce1_9f66d15a",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b1f524e3_3ebe1387",
@@ -136,6 +172,24 @@
       "writtenOn": "2025-03-17T21:20:42Z",
       "side": 1,
       "message": "as would...",
+      "revId": "86a60e386c9a9935eb91728300140334ad533e20",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9881ac75_55a57a07",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 5
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 3227152
+      },
+      "writtenOn": "2025-04-21T12:15:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9557fa93_22e15af5",
       "revId": "86a60e386c9a9935eb91728300140334ad533e20",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
