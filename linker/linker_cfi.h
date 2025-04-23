@@ -97,6 +97,10 @@ class CFIShadowWriter : private CFIShadow {
   // This is called as soon as the initial set of libraries is linked.
   bool InitialLinkDone(soinfo *solist);
 
+  // Public API for manually marking a VMA range as unchecked.
+  inline void MarkRangeUnchecked(uintptr_t begin, uintptr_t end) {
+    AddUnchecked(begin, end);
+  }
   // Handle failure to locate __cfi_check for a target address.
   static void CfiFail(uint64_t CallSiteTypeId, void* Ptr, void* DiagData, void *caller_pc);
 };

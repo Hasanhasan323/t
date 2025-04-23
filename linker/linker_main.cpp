@@ -757,6 +757,15 @@ extern "C" ElfW(Addr) __linker_init(void* raw_args) {
  */
 static ElfW(Addr) __attribute__((noinline))
 __linker_init_post_relocation(KernelArgumentBlock& args, soinfo& tmp_linker_so) {
+  // Before any CFI shadow initialization (InitialLinkDone/AfterLoad), mark the
+  // linker's own code region as CFI-unchecked. Without this, any external DSO
+  // calling into the linker via a function pointer (e.g. invoking
+  // debuggerd_signal_handler through sa_sigaction) will land in an invalid
+  // shadow range and trigger a CFI violation.
+  get_cfi_shadow()->MarkRangeUnchecked(
+      tmp_linker_so.base,
+      tmp_linker_so.base + tmp_linker_so.size);
+
   // Finish initializing the main thread.
   __libc_init_main_thread_late();
 
