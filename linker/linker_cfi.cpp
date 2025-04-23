@@ -235,6 +235,11 @@ bool CFIShadowWriter::MaybeInit(soinfo* new_si, soinfo* solist) {
   // Init shadow and add all currently loaded libraries (not just the new ones).
   if (!NotifyLibDl(solist, MapShadow()))
     return false;
+  // Lazily mark the linker's own VMA range as CFI-unchecked. This ensures any external DSO calls
+  // into the linker land in a trusted unchecked shadow range.
+  if (linker_base != 0) {
+    AddUnchecked(linker_base, linker_end);
+  }
   for (soinfo* si = solist; si != nullptr; si = si->next) {
     if (!AddLibrary(si))
       return false;

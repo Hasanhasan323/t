@@ -83,6 +83,9 @@ class CFIShadowWriter : private CFIShadow {
 
   bool initial_link_done;
 
+  uintptr_t linker_base;
+  uintptr_t linker_end;
+
  public:
   // Update shadow after loading a DSO.
   // This function will initialize the shadow if it sees a CFI-enabled DSO for the first time.
@@ -96,6 +99,13 @@ class CFIShadowWriter : private CFIShadow {
 
   // This is called as soon as the initial set of libraries is linked.
   bool InitialLinkDone(soinfo *solist);
+
+  // Record the linker's own VMA range so it can be lazily marked CFI-unchecked during the first
+  // shadow initialization.
+  void RegisterLinkerRange(uintptr_t begin, uintptr_t end) {
+    linker_base = begin;
+    linker_end = end;
+  }
 
   // Handle failure to locate __cfi_check for a target address.
   static void CfiFail(uint64_t CallSiteTypeId, void* Ptr, void* DiagData, void *caller_pc);
