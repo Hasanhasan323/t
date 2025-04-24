@@ -16,6 +16,24 @@
       "message": "We normally try to initialize the shadow lazily (upon first load of a binary with __cfi_check); this is done near the end of CFIShadowWriter::MaybeInit. Would it make sense to move this logic there?",
       "revId": "a2387c9a3f6f4844918414117959980b9273fb40",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4a3f6e5_40188817",
+        "filename": "linker/linker_main.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 765,
+      "author": {
+        "id": 1509322
+      },
+      "writtenOn": "2025-04-24T08:01:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdcea591_bdadc66a",
+      "revId": "a2387c9a3f6f4844918414117959980b9273fb40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
