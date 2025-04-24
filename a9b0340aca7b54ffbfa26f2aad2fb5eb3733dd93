@@ -52,6 +52,24 @@
       "parentUuid": "b73972cc_85f4f739",
       "revId": "a9b0340aca7b54ffbfa26f2aad2fb5eb3733dd93",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "204ab29f_a91e0328",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-04-24T11:56:06Z",
+      "side": 1,
+      "message": "so don\u0027t do that? that\u0027s clearly wrong, (a) because you get libc and its include directories for free from the build system and (b) because _sys_ is part of the name of some headers (such as \u003csys/stat.h\u003e) and should not be on the include path.",
+      "parentUuid": "a144f021_9be2ba4b",
+      "revId": "a9b0340aca7b54ffbfa26f2aad2fb5eb3733dd93",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
