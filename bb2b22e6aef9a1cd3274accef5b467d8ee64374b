@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac6f925a_126d3779",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2025-04-25T19:39:28Z",
+      "side": 1,
+      "message": "Can we add a test for this?",
+      "revId": "bb2b22e6aef9a1cd3274accef5b467d8ee64374b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a89bcf6_26d09b35",
+        "filename": "linker/linker_cfi.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 244,
+      "author": {
+        "id": 1067098
+      },
+      "writtenOn": "2025-04-25T19:39:28Z",
+      "side": 1,
+      "message": "Looking through the code more carefully it wasn\u0027t clear why this doesn\u0027t work already; AddLibrary should already be finding the linker in the solist (see the call to get_libdl_info in linker_main.cpp) and marking its region as unchecked.\n\nI think the explanation is that get_libdl_info isn\u0027t copying the base and size from the temporary soinfo, which causes AddLibrary to return early and not reach the code that initializes the shadow. Does it also work to add these lines to get_libdl_info?\n```\n    __libdl_info-\u003ebase \u003d linker_si.base;\n    __libdl_info-\u003esize \u003d linker_si.size;\n```",
+      "revId": "bb2b22e6aef9a1cd3274accef5b467d8ee64374b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
