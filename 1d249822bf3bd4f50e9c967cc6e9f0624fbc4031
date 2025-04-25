@@ -69,6 +69,29 @@
       "parentUuid": "c02adae4_3004b664",
       "revId": "1d249822bf3bd4f50e9c967cc6e9f0624fbc4031",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18bc704d_25ff94bf",
+        "filename": "libc/arch-x86_64/string/avx2-memmove-kbl.S",
+        "patchSetId": 6
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 3245829
+      },
+      "writtenOn": "2025-04-25T07:55:55Z",
+      "side": 1,
+      "message": "Just curious but why is `vmovaps` used instead of `vmovdqa`?",
+      "range": {
+        "startLine": 231,
+        "startChar": 1,
+        "endLine": 231,
+        "endChar": 8
+      },
+      "revId": "1d249822bf3bd4f50e9c967cc6e9f0624fbc4031",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
