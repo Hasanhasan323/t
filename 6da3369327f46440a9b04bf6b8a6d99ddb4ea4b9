@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a22b27fb_5b789472",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-05-02T19:40:18Z",
+      "side": 1,
+      "message": "no they don\u0027t.\n\nare you using an unsupported linker or something?\n\n(though even so, there\u0027s code in the dynamic linker to ignore {}.)",
+      "range": {
+        "startLine": 9,
+        "startChar": 262,
+        "endLine": 9,
+        "endChar": 290
+      },
+      "revId": "6da3369327f46440a9b04bf6b8a6d99ddb4ea4b9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
