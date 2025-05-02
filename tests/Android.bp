@@ -1112,7 +1112,7 @@ cc_defaults {
                 "libutils",
             ],
             ldflags: [
-                "-Wl,--rpath,${ORIGIN}/bionic-loader-test-libs",
+                "-Wl,--rpath,$ORIGIN/bionic-loader-test-libs",
                 "-Wl,--enable-new-dtags",
             ],
         },
@@ -1388,7 +1388,7 @@ cc_test_host {
     ],
 
     ldflags: [
-        "-Wl,--rpath,${ORIGIN}/../bionic-loader-test-libs",
+        "-Wl,--rpath,$ORIGIN/../bionic-loader-test-libs",
         "-Wl,--export-dynamic",
     ],
 

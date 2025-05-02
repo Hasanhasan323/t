@@ -27,7 +27,7 @@ cc_defaults {
         "-Werror",
     ],
     ldflags: [
-        "-Wl,--rpath,${ORIGIN}",
+        "-Wl,--rpath,$ORIGIN",
         "-Wl,--enable-new-dtags",
     ],
     static_libs: ["libbase"],
@@ -83,7 +83,7 @@ cc_test {
     name: "elftls_dlopen_ie_error_helper",
     defaults: ["bionic_testlib_defaults"],
     srcs: ["elftls_dlopen_ie_error_helper.cpp"],
-    ldflags: ["-Wl,--rpath,${ORIGIN}/.."],
+    ldflags: ["-Wl,--rpath,$ORIGIN/.."],
 }
 
 cc_test_library {
@@ -241,7 +241,7 @@ cc_test_library {
     defaults: ["bionic_testlib_defaults"],
     host_supported: false,
     srcs: ["dlext_test_library.cpp"],
-    ldflags: ["-Wl,--rpath,${ORIGIN}/.."],
+    ldflags: ["-Wl,--rpath,$ORIGIN/.."],
     relative_install_path: "bionic-loader-test-libs/libdlext_test_fd",
     shared_libs: ["libtest_simple"],
 }
@@ -628,7 +628,7 @@ cc_test {
         "libns_hidden_child_global",
         "libdl_android",
     ],
-    ldflags: ["-Wl,--rpath,${ORIGIN}/.."],
+    ldflags: ["-Wl,--rpath,$ORIGIN/.."],
 }
 
 cc_test_library {
@@ -696,7 +696,7 @@ cc_test_library {
     srcs: ["empty.cpp"],
     shared_libs: ["libtest_dt_runpath_a"],
     relative_install_path: "bionic-loader-test-libs/dt_runpath_b_c_x",
-    ldflags: ["-Wl,--rpath,${ORIGIN}/../dt_runpath_a"],
+    ldflags: ["-Wl,--rpath,$ORIGIN/../dt_runpath_a"],
 }
 
 // Depends on library A with an incorrect DT_RUNPATH. This does not matter
@@ -708,7 +708,7 @@ cc_test_library {
     srcs: ["empty.cpp"],
     shared_libs: ["libtest_dt_runpath_a"],
     relative_install_path: "bionic-loader-test-libs/dt_runpath_b_c_x",
-    ldflags: ["-Wl,--rpath,${ORIGIN}/invalid_dt_runpath"],
+    ldflags: ["-Wl,--rpath,$ORIGIN/invalid_dt_runpath"],
 }
 
 // D depends on B, C, and Y with DT_RUNPATH.
@@ -722,8 +722,8 @@ cc_test_library {
         "libtest_dt_runpath_y",
     ],
     ldflags: [
-        "-Wl,--rpath,${ORIGIN}/dt_runpath_b_c_x",
-        "-Wl,--rpath,${ORIGIN}/dt_runpath_y/${LIB}",
+        "-Wl,--rpath,$ORIGIN/dt_runpath_b_c_x",
+        "-Wl,--rpath,$ORIGIN/dt_runpath_y/$LIB",
     ],
 }
 
@@ -743,8 +743,8 @@ cc_test_library {
     gtest: false,
     relative_install_path: "libtest_dt_runpath_d_zip",
     ldflags: [
-        "-Wl,--rpath,${ORIGIN}/dt_runpath_b_c_x",
-        "-Wl,--rpath,${ORIGIN}/dt_runpath_y/${LIB}",
+        "-Wl,--rpath,$ORIGIN/dt_runpath_b_c_x",
+        "-Wl,--rpath,$ORIGIN/dt_runpath_y/$LIB",
     ],
     sanitize: {
         address: false,
@@ -1547,7 +1547,7 @@ cc_test {
     defaults: ["bionic_testlib_defaults"],
     srcs: ["cfi_test_helper2.cpp"],
     shared_libs: ["libcfi-test"],
-    ldflags: ["-Wl,--rpath,${ORIGIN}/.."],
+    ldflags: ["-Wl,--rpath,$ORIGIN/.."],
 }
 
 cc_test {
@@ -1570,7 +1570,7 @@ cc_test {
     defaults: ["bionic_testlib_defaults"],
     srcs: ["ld_preload_test_helper.cpp"],
     shared_libs: ["ld_preload_test_helper_lib1"],
-    ldflags: ["-Wl,--rpath,${ORIGIN}/.."],
+    ldflags: ["-Wl,--rpath,$ORIGIN/.."],
 }
 
 cc_test_library {
@@ -1593,7 +1593,7 @@ cc_test {
     defaults: ["bionic_testlib_defaults"],
     srcs: ["ld_config_test_helper.cpp"],
     shared_libs: ["ld_config_test_helper_lib1"],
-    ldflags: ["-Wl,--rpath,${ORIGIN}/.."],
+    ldflags: ["-Wl,--rpath,$ORIGIN/.."],
 }
 
 cc_test_library {
@@ -1628,7 +1628,7 @@ cc_test {
     defaults: ["bionic_testlib_defaults"],
     srcs: ["exec_linker_helper.cpp"],
     shared_libs: ["exec_linker_helper_lib"],
-    ldflags: ["-Wl,--rpath,${ORIGIN}/.."],
+    ldflags: ["-Wl,--rpath,$ORIGIN/.."],
 }
 
 cc_test_library {
