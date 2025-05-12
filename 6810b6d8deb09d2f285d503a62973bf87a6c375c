@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1af472c_67e9c122",
+        "filename": "libc/include/sys/cdefs.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-05-12T20:46:46Z",
+      "side": 1,
+      "message": "do we need this for the new _FORTIFY_SOURCE\u003d3 stuff?",
+      "revId": "6810b6d8deb09d2f285d503a62973bf87a6c375c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
