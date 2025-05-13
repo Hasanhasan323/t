@@ -52,6 +52,24 @@
       "parentUuid": "69885243_43055b17",
       "revId": "6810b6d8deb09d2f285d503a62973bf87a6c375c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbb23de0_a0c36c20",
+        "filename": "libc/include/sys/cdefs.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 2015671
+      },
+      "writtenOn": "2025-05-13T21:31:50Z",
+      "side": 1,
+      "message": "Will do. I might just reland the dynamic object CL with this line for now. I\u0027ll wait on global device fortify3 CL until the errors I found get fixed",
+      "parentUuid": "69885243_43055b17",
+      "revId": "6810b6d8deb09d2f285d503a62973bf87a6c375c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
