@@ -16,6 +16,24 @@
       "message": "do we need this for the new _FORTIFY_SOURCE\u003d3 stuff?",
       "revId": "6810b6d8deb09d2f285d503a62973bf87a6c375c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69885243_43055b17",
+        "filename": "libc/include/sys/cdefs.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 1096946
+      },
+      "writtenOn": "2025-05-13T20:56:31Z",
+      "side": 1,
+      "message": "good catch - i think so, as an optimization.\n\nsampling the uses of this, they\u0027re all something like:\n\n```\nif (call_is_trivially_safe(...)) { // \u003c macro gets expanded in this condition\n  return __this_fn_real(...);\n}\nreturn __this_fn_chk(...);\n```\n\nwhich, with `FORTIFY\u003d2`, always folded into one function call (since `bos_val` was always constant, `bos_val \u003d\u003d -1 || (__builtin_constant_p(index) \u0026\u0026 ...)` always folded into a constant, allowing the elimination of one of the two calls).\n\nwith `FORTIFY\u003d3`, `bos_val` may be non-constant, which means `bos_val \u003d\u003d __BIONIC_FORTIFY_OBJECT_SIZE` could be non-constant, which means there\u0027re probably instances where a branch and both calls are emitted.",
+      "parentUuid": "d1af472c_67e9c122",
+      "revId": "6810b6d8deb09d2f285d503a62973bf87a6c375c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
