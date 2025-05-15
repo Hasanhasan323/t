@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8644205_c0a62270",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-05-15T13:32:04Z",
+      "side": 1,
+      "message": "remember that AOSP is dead now ... this needs to be in _internal_ main :-(",
+      "revId": "ee4318efb07999b957cf8ea7c085aa9cf258b05d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
