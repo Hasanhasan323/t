@@ -34,6 +34,24 @@
       "parentUuid": "f98595b5_9492b5e1",
       "revId": "02f51c36f42d84c5d299fbc3fa322b5b0f232c68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "11653abe_b323fa18",
+        "filename": "libc/bionic/spawn.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-06-06T18:16:13Z",
+      "side": 0,
+      "message": "A what\u0027s new in GKI announcement was sent out saying we\u0027d drop 5.4 support in 25Q3.  Will submit this internally for 25Q4.",
+      "parentUuid": "8f7f1202_fed0df7a",
+      "revId": "02f51c36f42d84c5d299fbc3fa322b5b0f232c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
