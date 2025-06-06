@@ -52,6 +52,24 @@
       "parentUuid": "8f7f1202_fed0df7a",
       "revId": "02f51c36f42d84c5d299fbc3fa322b5b0f232c68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8269bed_81dc478d",
+        "filename": "libc/bionic/spawn.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-06T18:25:54Z",
+      "side": 0,
+      "message": "for new devices, or for upgrades too?",
+      "parentUuid": "11653abe_b323fa18",
+      "revId": "02f51c36f42d84c5d299fbc3fa322b5b0f232c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
