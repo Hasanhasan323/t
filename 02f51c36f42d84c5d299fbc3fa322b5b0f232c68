@@ -70,6 +70,24 @@
       "parentUuid": "11653abe_b323fa18",
       "revId": "02f51c36f42d84c5d299fbc3fa322b5b0f232c68",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79eb60a4_af37ecc3",
+        "filename": "libc/bionic/spawn.cpp",
+        "patchSetId": 8
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 1003247
+      },
+      "writtenOn": "2025-06-06T19:55:50Z",
+      "side": 0,
+      "message": "For upgrades, new devices are already 6.6 \u0026 6.12 or something like that.\nSee launch kernels for A16 / 25Q2 on https://source.android.com/docs/core/architecture/kernel/android-common\n\nTechnically GRF allows launching on older kernels, but that\u0027s really more of a launch on old vendor/OS and then immediately upgrade it case.\n\nEither way the new official minimum for what 25Q3 requires is 5.10.\nWe\u0027ll change this in 25Q4, which presumably launches around Dec 2025, and 5.4 LTS reaches EOL in Dec 2025 (see https://www.kernel.org/category/releases.html ).",
+      "parentUuid": "b8269bed_81dc478d",
+      "revId": "02f51c36f42d84c5d299fbc3fa322b5b0f232c68",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
