@@ -34,6 +34,24 @@
       "parentUuid": "6e78f3b5_71416d5b",
       "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f63af4c8_b05adb22",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-10T14:57:47Z",
+      "side": 1,
+      "message": "and did you measure any improvement in those games with this change? higher framerate or lower power consumption?",
+      "parentUuid": "0f16c3c7_d571473b",
+      "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
