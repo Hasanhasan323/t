@@ -16,6 +16,24 @@
       "message": "at the cost of one extra instruction for every other memcpy().\n\nwhere are you seeing lost of 0-byte memcpy()s? (and should we be fixing that instead?)\n\nin particular, i note that none of our other memcpy() routines for any other SoC has a special case for 0.",
       "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f16c3c7_d571473b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 4140682
+      },
+      "writtenOn": "2025-06-10T14:07:48Z",
+      "side": 1,
+      "message": "We found that in some of the following game scenes, which should be related to the logic of the Unity engine, there will be about 65% of small block byte copies (less than 32 bytes), of which the copy count is 0 accounts for 10% of the total. According to the existing __memmove_aarch64_nt logic, for small block memory copies, more attention is paid to the CPU execution efficiency, while for large block memory copies, the CPU is often waiting for the completion of memory read and write operations. I think the CPU instruction execution efficiency in the process of small block memory copy can be improved by reducing the logic of memcpy with count 0.\n\n\ncount\u003d0 sum: 123520\n0\u003ccount\u003c\u003d4 sum: 149237\n4\u003ccount\u003c\u003d32 sum: 561876\n33\u003c\u003dcount\u003c\u003d128 sum: 232443\n129\u003c\u003dcount\u003c\u003d48KB sum: 236531\ncount\u003e48KB sum: 343",
+      "parentUuid": "6e78f3b5_71416d5b",
+      "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
