@@ -70,6 +70,24 @@
       "parentUuid": "f63af4c8_b05adb22",
       "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79a06d5d_d0f13845",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-13T16:59:20Z",
+      "side": 1,
+      "message": "what game engine are you seeing the 0-length copies from? we should probably get in touch with them.\n\nin the meantime i\u0027ve passed this suggestion on to qcom, and i\u0027ve filed https://github.com/ARM-software/optimized-routines/issues/83 with arm (and i\u0027ve mentioned this to android\u0027s performance folks too).",
+      "parentUuid": "09be7aaf_77f3a792",
+      "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
