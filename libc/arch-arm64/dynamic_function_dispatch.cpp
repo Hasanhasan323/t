@@ -2,6 +2,9 @@
  * Copyright (C) 2019 The Android Open Source Project
  * All rights reserved.
  *
+ * Copyright (c) 2025 Qualcomm Innovation Center, Inc. All rights reserved.
+ *
+ *
  * Redistribution and use in source and binary forms, with or without
  * modification, are permitted provided that the following conditions
  * are met:
@@ -36,14 +39,21 @@ static inline bool __bionic_is_oryon(unsigned long hwcap) {
   // https://www.kernel.org/doc/html/latest/arch/arm64/cpu-feature-registers.html#list-of-registers-with-visible-features
   unsigned long midr;
   __asm__ __volatile__("mrs %0, MIDR_EL1" : "=r"(midr));
-  uint16_t cpu = (midr >> 20) & 0xfff;
 
-  auto make_cpu = [](unsigned implementor, unsigned variant) {
-    return (implementor << 4) | variant;
+	/* for QC Oryon CPUs - check if Implementer is 'Q' and Part is <= 15
+	 * ret Value
+	 * 1 : CPU type is Oryon
+	 * 0 : CPU type is non-Oryon
+	 */
+
+  uint32_t cpu = (((midr >> 12) & 0xff000) | ((midr >> 4) & 0xfff));
+
+  auto make_cpu = [](unsigned implementor, unsigned part) {
+    return (implementor << 12) | part;
   };
 
   // Check for implementor Qualcomm's variants 0x1..0x5 (Oryon).
-  return cpu >= make_cpu('Q', 0x1) && cpu <= make_cpu('Q', 0x5);
+  return cpu >= make_cpu('Q', 0x0) && cpu <= make_cpu('Q', 0x00f);
 }
 
 extern "C" {
