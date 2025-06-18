@@ -88,6 +88,24 @@
       "parentUuid": "09be7aaf_77f3a792",
       "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e12b8bcc_ec25ee29",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-18T20:27:32Z",
+      "side": 1,
+      "message": "see also qcom\u0027s patch at https://android-review.googlesource.com/c/platform/bionic/+/3666251",
+      "parentUuid": "79a06d5d_d0f13845",
+      "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
