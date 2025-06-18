@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8aa4d276_61da0e5c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-18T20:30:11Z",
+      "side": 1,
+      "message": "why is this right and the previous implementer/variant check (that came from qcom) wrong? (also, this seems like an unrelated change to the memset changes anyway?)",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d912581_477af2d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-18T20:30:11Z",
+      "side": 1,
+      "message": "have you tested the arm-optimized-routines sve code\u0027s performance against this? (given that that\u0027s also on my to-do list for memset work...)",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
