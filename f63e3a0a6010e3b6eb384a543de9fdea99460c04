@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "adf287e5_26bbfde5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3389104
+      },
+      "writtenOn": "2025-06-21T07:12:17Z",
+      "side": 1,
+      "message": "There are some older CPU\u0027s which have \u0027Qualcomm\u0027 as implementer in MIDR for which we would like to use default implementation.\n\nOnly for Qualcomm-Oryon cpu\u0027s we would like to use memcopy_nt() and memset_nt() implementation.",
+      "parentUuid": "8aa4d276_61da0e5c",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6d912581_477af2d1",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
