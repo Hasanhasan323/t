@@ -51,6 +51,24 @@
       "message": "have you tested the arm-optimized-routines sve code\u0027s performance against this? (given that that\u0027s also on my to-do list for memset work...)",
       "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8a3427f_15c65754",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4083633
+      },
+      "writtenOn": "2025-06-24T10:03:37Z",
+      "side": 1,
+      "message": "- For Oryon CPUs we are avoiding using Vector instructions in Generic memory routines. On 8750 chipset there is no SVE feature. For future generation CPUs, we will evaluate this.\n- With the current patch we are seeing improvements in memset (for zero and non zero initialization) for Random and Medium buffer size.",
+      "parentUuid": "6d912581_477af2d1",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
