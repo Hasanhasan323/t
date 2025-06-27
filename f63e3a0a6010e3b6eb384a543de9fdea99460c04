@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "508c2484_538eb643",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-27T14:12:13Z",
+      "side": 1,
+      "message": "i\u0027m still confused because (a) the comments didn\u0027t match the code and (b) you didn\u0027t explain why the \"variant\" field is no longer relevant and (d) you didn\u0027t share any actual midr_el1 values.\n\nis there any public documentation about what oryon chips have in these fields?\n\nin the meantime, i\u0027ve uploaded a suggestion that\u0027s (a) more readable and (b) has code and comments that match.\n\ndoes this look right to you too?",
+      "parentUuid": "adf287e5_26bbfde5",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6d912581_477af2d1",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
