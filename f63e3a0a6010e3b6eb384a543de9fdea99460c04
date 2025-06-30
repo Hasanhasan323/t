@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3505d729_ee6a8b37",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 3389104
+      },
+      "writtenOn": "2025-06-30T07:02:57Z",
+      "side": 1,
+      "message": "In earlier code (before current patch) older CPU\u0027s with MIDR_EL1 \u003d 0x515F802D had Implementer as 0x51 (\u0027Q\u0027) and Variant as 0x5 which resulted in using Non-Temporal code which was not desired.\n\nWe want to use Non-Temporal variant only for Oryon CPU\u0027s. \n\nTo check for Oryon CPU\u0027s for the current patch following conditions are sufficient.\n\n- Implementer \u003d 0x51 (\u0027Q)\n- Part \u003d 0x0 to 0xF (This field maps to diffent generation of Oryon CPU\u0027s).\n\nVariant field of MIDR maps to different CPU\u0027s (Large/Medium) within given generation of Oryon CPU\u0027s. \nOur patch as of now doesn\u0027t differentiate between Large/Medium CPU\u0027s hence we are not using Variant field to check for Oryon CPU\u0027s. \n\nAlso our patch is applicable for all revisions of Oryon CPU\u0027s (Large/Medium), hence revision field of MIDR is not used.",
+      "parentUuid": "508c2484_538eb643",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6d912581_477af2d1",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
