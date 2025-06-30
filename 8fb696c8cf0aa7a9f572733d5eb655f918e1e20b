@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf572e6c_fe29e60a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-30T20:06:06Z",
+      "side": 1,
+      "message": "(otherwise lgtm...)",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ab54013b_136db7d2",
@@ -14,6 +31,64 @@
       "writtenOn": "2025-06-30T07:04:17Z",
       "side": 1,
       "message": "This is much cleaner, we can gohead with this.",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "071f2732_19826dd6",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-30T20:06:06Z",
+      "side": 1,
+      "message": "thanks for the explanation of \"variant\" too ... i\u0027ve merged this (with a bit of extra documentation) internally, so you can drop this part of the patch.",
+      "parentUuid": "ab54013b_136db7d2",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7eaf2f03_6b8f35aa",
+        "filename": "libc/arch-arm64/oryon/memset-nt.S",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-30T20:06:06Z",
+      "side": 1,
+      "message": "(nit: does your upstream copy have KiB for one constant an B for the other? that seems confusing. given that both of these constants are each only used once, is it clearer to just inline them at their single use site?)",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1e85759_6128901d",
+        "filename": "libc/arch-arm64/oryon/memset-nt.S",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-06-30T20:06:06Z",
+      "side": 1,
+      "message": "is the upstream copy of your source using spaces or tabs? i\u0027d like to avoid this file flip-flopping back and forth each time it\u0027s edited. (especially because this cl makes it inconsistent, with tabs between opcode and arguments in the lines _before_ this block, but then spaces.)\n\ncan you re-upload with just the memset-nt.S changes, and ideally without the spurious diffs on all the lines where tabs changed to spaces? i have no further comments if so, and will cherrypick and merge :-)",
+      "range": {
+        "startLine": 70,
+        "startChar": 7,
+        "endLine": 70,
+        "endChar": 11
+      },
       "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
