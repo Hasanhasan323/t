@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab54013b_136db7d2",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 3389104
+      },
+      "writtenOn": "2025-06-30T07:04:17Z",
+      "side": 1,
+      "message": "This is much cleaner, we can gohead with this.",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
