@@ -74,6 +74,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "057c132a_79a2bd90",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-02T12:11:03Z",
+      "side": 1,
+      "message": "(drop this line from the commit message too)",
+      "parentUuid": "3505d729_ee6a8b37",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6d912581_477af2d1",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1

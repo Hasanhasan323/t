@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8872eb3a_a87671db",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-02T12:11:03Z",
+      "side": 1,
+      "message": "(don\u0027t forget to drop this file from your cl.)",
+      "parentUuid": "071f2732_19826dd6",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7eaf2f03_6b8f35aa",
         "filename": "libc/arch-arm64/oryon/memset-nt.S",
         "patchSetId": 2
@@ -125,6 +143,30 @@
       "side": 1,
       "message": "There was a mix of tab and space earlier. We thought of standardizing \u0027space\u0027. Using tab would offset the arguments to different indentation when opcode size is different. So, we used space everywhere. Will that be fine? The block above this is changed to have space between opcode and arguments (as it is for rest of the file).",
       "parentUuid": "d1e85759_6128901d",
+      "range": {
+        "startLine": 70,
+        "startChar": 7,
+        "endLine": 70,
+        "endChar": 11
+      },
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d4c10c7_94cb4b25",
+        "filename": "libc/arch-arm64/oryon/memset-nt.S",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-02T12:11:03Z",
+      "side": 1,
+      "message": "for google code i\u0027d say \"no, you\u0027re making the history less readable for no advantage\" ... but since this is qcom code i can\u0027t test, and thus am not likely to care about the history of (any problems will be your problems), it don\u0027t care that much...",
+      "parentUuid": "390215a7_dad71285",
       "range": {
         "startLine": 70,
         "startChar": 7,
