@@ -70,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "56f61127_6604c8cb",
+        "filename": "libc/arch-arm64/oryon/memset-nt.S",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 4083633
+      },
+      "writtenOn": "2025-07-02T11:16:22Z",
+      "side": 1,
+      "message": "Yes, since it is single use, inlining will be fine. Change is done and Macros are removed.",
+      "parentUuid": "7eaf2f03_6b8f35aa",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1e85759_6128901d",
@@ -83,6 +101,30 @@
       "writtenOn": "2025-06-30T20:06:06Z",
       "side": 1,
       "message": "is the upstream copy of your source using spaces or tabs? i\u0027d like to avoid this file flip-flopping back and forth each time it\u0027s edited. (especially because this cl makes it inconsistent, with tabs between opcode and arguments in the lines _before_ this block, but then spaces.)\n\ncan you re-upload with just the memset-nt.S changes, and ideally without the spurious diffs on all the lines where tabs changed to spaces? i have no further comments if so, and will cherrypick and merge :-)",
+      "range": {
+        "startLine": 70,
+        "startChar": 7,
+        "endLine": 70,
+        "endChar": 11
+      },
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "390215a7_dad71285",
+        "filename": "libc/arch-arm64/oryon/memset-nt.S",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 4083633
+      },
+      "writtenOn": "2025-07-02T11:16:22Z",
+      "side": 1,
+      "message": "There was a mix of tab and space earlier. We thought of standardizing \u0027space\u0027. Using tab would offset the arguments to different indentation when opcode size is different. So, we used space everywhere. Will that be fine? The block above this is changed to have space between opcode and arguments (as it is for rest of the file).",
+      "parentUuid": "d1e85759_6128901d",
       "range": {
         "startLine": 70,
         "startChar": 7,
