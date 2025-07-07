@@ -90,6 +90,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb6f365a_7547fa7f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-07T19:15:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "057c132a_79a2bd90",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6d912581_477af2d1",
@@ -121,6 +139,24 @@
       "side": 1,
       "message": "- For Oryon CPUs we are avoiding using Vector instructions in Generic memory routines. On 8750 chipset there is no SVE feature. For future generation CPUs, we will evaluate this.\n- With the current patch we are seeing improvements in memset (for zero and non zero initialization) for Random and Medium buffer size.",
       "parentUuid": "6d912581_477af2d1",
+      "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2c0333d_0073e9dd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-07T19:15:35Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "d8a3427f_15c65754",
       "revId": "f63e3a0a6010e3b6eb384a543de9fdea99460c04",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }

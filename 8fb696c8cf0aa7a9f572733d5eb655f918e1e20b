@@ -91,6 +91,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f85ea440_c98d5455",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-07T19:15:35Z",
+      "side": 1,
+      "message": "i\u0027ve dropped the changes to the dispatcher for you (and fixed the commit message to match). so if you get the usual qcom-review+1 on this, i\u0027ll cherrypick the memset change to internal master and merge there. (but i don\u0027t want to do it without the qcom-review+1 because i assume that still applies, even though this patch can\u0027t be merged directly?)",
+      "parentUuid": "709e0bb3_8201e029",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7eaf2f03_6b8f35aa",
         "filename": "libc/arch-arm64/oryon/memset-nt.S",
         "patchSetId": 2
