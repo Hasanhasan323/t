@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c7c7a985_b0c7e1b9",
+        "filename": "libc/arch-arm64/dynamic_function_dispatch.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 4083633
+      },
+      "writtenOn": "2025-07-11T09:36:08Z",
+      "side": 1,
+      "message": "We need a +2 from Google review for Qualcomm review to  be +1.",
+      "parentUuid": "f85ea440_c98d5455",
+      "revId": "8fb696c8cf0aa7a9f572733d5eb655f918e1e20b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7eaf2f03_6b8f35aa",
         "filename": "libc/arch-arm64/oryon/memset-nt.S",
         "patchSetId": 2
