@@ -16,6 +16,23 @@
       "message": "@quic_pvphani@quicinc.com\n\nCan you please review and provide votes as required.",
       "revId": "95d04ac7f5d788d54aa81e46cfcc14e2cfd63c9c",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c42ded1d_b5eae357",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-07-14T13:46:09Z",
+      "side": 1,
+      "message": "cherrypicked internally as https://googleplex-android-review.git.corp.google.com/c/platform/bionic/+/34551960",
+      "revId": "95d04ac7f5d788d54aa81e46cfcc14e2cfd63c9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
