@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4b0735d_bc1adf33",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2025-08-15T17:52:42Z",
+      "side": 1,
+      "message": "Did you mean to do this in aosp?",
+      "revId": "1b7f09f51a35f83586c9d64c28fe3c0f3008d6a0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
