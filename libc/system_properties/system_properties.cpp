@@ -308,6 +308,7 @@ int SystemProperties::Update(prop_info* pi, const char* value, unsigned int len)
   atomic_thread_fence(memory_order_release);
   serial |= 1;
   atomic_store_explicit(&pi->serial, serial, memory_order_relaxed);
+  atomic_thread_fence(memory_order_release);
   strlcpy(pi->value, value, len + 1);
   if (have_override) {
     atomic_store_explicit(&override_pi->serial, serial, memory_order_relaxed);
@@ -315,9 +316,8 @@ int SystemProperties::Update(prop_info* pi, const char* value, unsigned int len)
   }
   // Now the primary value property area is up-to-date. Let readers know that they should
   // look at the property value instead of the backup area.
-  atomic_thread_fence(memory_order_release);
   int new_serial = (len << 24) | ((serial + 1) & 0xffffff);
-  atomic_store_explicit(&pi->serial, new_serial, memory_order_relaxed);
+  atomic_store_explicit(&pi->serial, new_serial, memory_order_release);
   if (have_override) {
     atomic_store_explicit(&override_pi->serial, new_serial, memory_order_relaxed);
   }
