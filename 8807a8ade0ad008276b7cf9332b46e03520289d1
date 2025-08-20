@@ -43,6 +43,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "6238b9a7_2968222a",
+        "filename": "libc/system_properties/system_properties.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 4292572
+      },
+      "writtenOn": "2025-08-20T14:11:35Z",
+      "side": 1,
+      "message": "You are right, it seems there would be performance improvements.",
+      "parentUuid": "addd4b94_11d1d2bd",
+      "range": {
+        "startLine": 308,
+        "startChar": 2,
+        "endLine": 308,
+        "endChar": 44
+      },
+      "revId": "8807a8ade0ad008276b7cf9332b46e03520289d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "e8365e05_22d69966",
         "filename": "libc/system_properties/system_properties.cpp",
         "patchSetId": 3
@@ -77,6 +101,30 @@
       "writtenOn": "2025-08-19T21:41:04Z",
       "side": 1,
       "message": "Indeed, I think this matters in unlikely cases. Maybe replace by:\n// Includes a fence to ensure the serial number update becomes visible before\n// we reuse the backup area the next time.",
+      "range": {
+        "startLine": 324,
+        "startChar": 41,
+        "endLine": 324,
+        "endChar": 64
+      },
+      "revId": "8807a8ade0ad008276b7cf9332b46e03520289d1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8ad145d_558066b9",
+        "filename": "libc/system_properties/system_properties.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 4292572
+      },
+      "writtenOn": "2025-08-20T14:11:35Z",
+      "side": 1,
+      "message": "Done.",
+      "parentUuid": "c5b21628_b5a7e641",
       "range": {
         "startLine": 324,
         "startChar": 41,
