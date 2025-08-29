@@ -16,6 +16,24 @@
       "message": "again, this patch doesn\u0027t do what the commit message says.\n\nplease stop using llms to write patches/commit messages.",
       "revId": "9f7ef16490aed681e7b8454ac628b60074667261",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be91d3d5_4775a360",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1067393
+      },
+      "writtenOn": "2025-08-29T19:03:45Z",
+      "side": 1,
+      "message": "It doesn\u0027t look like this was LLM-generated on our side, but the description certainly doesn\u0027t make sense and does not match the current patch.\n\nIt looks like this change was made to address the missing nullptr termination, but AOSP has already fixed that issue. This change is not necessary and can be abandoned.",
+      "parentUuid": "f5b3b682_d101303b",
+      "revId": "9f7ef16490aed681e7b8454ac628b60074667261",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
