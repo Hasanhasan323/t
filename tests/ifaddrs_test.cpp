@@ -15,12 +15,22 @@
  */
 
 #include <gtest/gtest.h>
+<<<<<<< HEAD
 
 #include <ifaddrs.h>
 
 #include <dirent.h>
 #include <fcntl.h>
 #include <linux/if_packet.h>
+=======
+
+#include <ifaddrs.h>
+
+#include <arpa/inet.h>
+#include <dirent.h>
+#include <fcntl.h>
+#include <net/ethernet.h>
+>>>>>>> PATCH
 #include <net/ethernet.h>
 #include <net/if.h>
 #include <netdb.h>
@@ -29,6 +39,7 @@
 
 #include <algorithm>
 #include <map>
+#include <sstream>
 #include <thread>
 #include <vector>
 
@@ -108,6 +119,7 @@ TEST(ifaddrs, getifaddrs_interfaces) {
   ASSERT_TRUE(std::is_permutation(ifaddrs_socks.begin(), ifaddrs_socks.end(),
                                   sys_class_net.begin()));
 }
+<<<<<<< HEAD
 
 static void CheckAddressIsInSet(const std::string& if_name, bool unicast,
                                 const std::set<in_addr_t>& addrs) {
@@ -116,6 +128,28 @@ static void CheckAddressIsInSet(const std::string& if_name, bool unicast,
   ifr.ifr_addr.sa_family = AF_INET;
   if_name.copy(ifr.ifr_name, IFNAMSIZ - 1);
 
+=======
+                                  sys_class_net.begin()));
+}
+
+static std::string ToString(const std::set<in_addr_t>& set) {
+  std::stringstream ss;
+  ss << "{";
+  for (auto it = set.begin(); it != set.end(); ++it) {
+    struct in_addr addr{*it};
+    ss << " " << inet_ntoa(addr);
+  }
+  ss << " }";
+  return ss.str();
+}
+
+static void CheckAddressIsInSet(const std::string& if_name, bool unicast,
+                                const std::set<in_addr_t>& getifaddrs_addrs) {
+  ifreq ifr = {.ifr_addr.sa_family = AF_INET};
+  if_name.copy(ifr.ifr_name, IFNAMSIZ - 1);
+
+>>>>>>> PATCH
+<<<<<<< HEAD
   int fd = socket(AF_INET, SOCK_DGRAM, 0);
   ASSERT_TRUE(fd != -1);
 
@@ -125,6 +159,21 @@ static void CheckAddressIsInSet(const std::string& if_name, bool unicast,
     ASSERT_EQ(0, ioctl(fd, SIOCGIFFLAGS, &ifr)) << if_name << ' ' << strerror(errno);
     request = ((ifr.ifr_flags & IFF_BROADCAST) != 0) ? SIOCGIFBRDADDR : SIOCGIFDSTADDR;
   }
+=======
+  close(fd);
+
+  sockaddr_in* sock = reinterpret_cast<sockaddr_in*>(&ifr.ifr_addr);
+  in_addr_t ioctl_addr = sock->sin_addr.s_addr;
+
+  EXPECT_TRUE(getifaddrs_addrs.contains(ioctl_addr))
+      << if_name << ' ' << unicast << ' '
+      << std::hex << ntohl(ioctl_addr) << std::dec
+      << " not in "
+      << ToString(getifaddrs_addrs);
+}
+
+TEST(ifaddrs, getifaddrs_INET) {
+>>>>>>> PATCH
 
   ASSERT_EQ(0, ioctl(fd, request, &ifr)) << if_name << ' ' << strerror(errno);
   close(fd);
