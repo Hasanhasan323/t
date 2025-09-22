@@ -50,6 +50,10 @@ constexpr uint64_t CHECK_UNREACHABLE_ON_SIGNAL = 0x2000;
 constexpr uint64_t BACKTRACE_SPECIFIC_SIZES = 0x4000;
 constexpr uint64_t LOG_ALLOCATOR_STATS_ON_SIGNAL = 0x8000;
 constexpr uint64_t LOG_ALLOCATOR_STATS_ON_EXIT = 0x10000;
+constexpr uint64_t DISPLAY_LEAKS_ON_SIGNAL = 0x20000;
+constexpr uint64_t DISPLAY_LEAKS_PATH      = 0x40000;
+constexpr uint64_t AUTO_LEAK_TIME          = 0x80000;
+constexpr uint64_t AUTO_LEAK_COUNT         = 0x100000;
 
 // In order to guarantee posix compliance, set the minimum alignment
 // to 8 bytes for 32 bit systems and 16 bytes for 64 bit systems.
@@ -105,6 +109,11 @@ class Config {
 
   int log_allocator_stats_signal() const { return log_allocator_stats_signal_; }
 
+  int display_leaks_signal()  const { return display_leaks_signal_; }
+  size_t auto_leak_count_allocations() const { return auto_leak_count_allocations_; }
+  uint64_t auto_leak_time_period_ms() const { return auto_leak_time_period_ms_; }
+  const std::string& leaks_path() const { return leaks_path_; }
+
  private:
   struct OptionInfo {
     uint64_t option;
@@ -147,6 +156,10 @@ class Config {
 
   static bool GetOption(const char** option_str, std::string* option, std::string* value);
 
+  bool SetAutoLeakCount(const std::string& option, const std::string& value);
+  bool SetAutoLeakTime(const std::string& option, const std::string& value);
+  bool SetDisplayLeaksPath(const std::string& option, const std::string& value);
+
   const static std::unordered_map<std::string, OptionInfo> kOptions;
 
   size_t front_guard_bytes_ = 0;
@@ -183,4 +196,9 @@ class Config {
 
   int check_unreachable_signal_ = 0;
   int log_allocator_stats_signal_ = 0;
+
+  int display_leaks_signal_ = 0;
+  size_t auto_leak_count_allocations_ = 0; // auto_leak_count allocations value requested
+  uint64_t auto_leak_time_period_ms_ = 0;  // auto_leak_time period value requested (in ms)
+  std::string leaks_path_;                 // folder to save leaks
 };

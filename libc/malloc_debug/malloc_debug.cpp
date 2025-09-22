@@ -580,6 +580,35 @@ static TimedResult InternalMalloc(size_t size) {
   return result;
 }
 
+// Test for a display of leaks request, in which case block all pending
+// allocations and frees while the report is displayed
+static void TestDisplayLeaks()
+{
+  uint64_t options = g_debug->config().options();
+  if (((options & (LEAK_TRACK | DISPLAY_LEAKS_ON_SIGNAL)) == (LEAK_TRACK | DISPLAY_LEAKS_ON_SIGNAL)) && (g_debug->pointer->display_request() > 0)) {
+    static std::mutex display_lock_;
+    std::lock_guard<std::mutex> lock(display_lock_);
+    if (g_debug->pointer->display_request() > 0) {
+      g_debug->pointer->LogLeaks();
+      g_debug->pointer->dec_display_request();
+    }
+  }
+  if (((options & (LEAK_TRACK | AUTO_LEAK_COUNT)) == (LEAK_TRACK | AUTO_LEAK_COUNT)) &&
+    (g_debug->pointer->inc_auto_leak_count() >= g_debug->config().auto_leak_count_allocations())) {
+    static std::mutex display_auto_leak_count_lock_;
+    std::lock_guard<std::mutex> lock(display_auto_leak_count_lock_);
+    g_debug->pointer->LogLeaks();
+    g_debug->pointer->reset_auto_leak_count();
+  }
+  if (((options & (LEAK_TRACK | AUTO_LEAK_TIME)) == (LEAK_TRACK | AUTO_LEAK_TIME)) &&
+    (g_debug->pointer->auto_leak_timer_expired())) {
+    static std::mutex display_auto_leak_time_lock_;
+    std::lock_guard<std::mutex> lock(display_auto_leak_time_lock_);
+    g_debug->pointer->LogLeaks();
+    g_debug->pointer->reset_auto_leak_time(g_debug->config().auto_leak_time_period_ms());
+  }
+}
+
 void* debug_malloc(size_t size) {
   Unreachable::CheckIfRequested(g_debug->config());
 
@@ -608,6 +637,7 @@ void* debug_malloc(size_t size) {
                                  .end_ns = result.GetEndTimeNS()};
   }
 
+  TestDisplayLeaks();
   return result.getValue<void*>();
 }
 
@@ -708,6 +738,8 @@ void debug_free(void* pointer) {
     // memory is released during the free call.
     present_bytes = g_debug->record->GetPresentBytes(pointer, size);
   }
+
+  TestDisplayLeaks();
 
   TimedResult result = InternalFree(pointer);
 
@@ -819,6 +851,8 @@ void* debug_memalign(size_t alignment, size_t bytes) {
                                  .end_ns = result.GetEndTimeNS()};
   }
 
+  TestDisplayLeaks();
+
   return pointer;
 }
 
@@ -847,6 +881,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
   }
 
   if (pointer == nullptr) {
+    TestDisplayLeaks();
     TimedResult result = InternalMalloc(bytes);
     pointer = result.getValue<void*>();
     if (entry != nullptr) {
@@ -862,6 +897,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
   }
 
   if (!VerifyPointer(pointer, "realloc")) {
+    TestDisplayLeaks();
     return nullptr;
   }
 
@@ -873,6 +909,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
   }
 
   if (bytes == 0) {
+    TestDisplayLeaks();
     TimedResult result = InternalFree(pointer);
 
     if (entry != nullptr) {
@@ -989,6 +1026,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
                                  .start_ns = result.GetStartTimeNS(),
                                  .end_ns = result.GetEndTimeNS()};
   }
+  TestDisplayLeaks();
 
   return new_pointer;
 }
@@ -1062,6 +1100,8 @@ void* debug_calloc(size_t nmemb, size_t bytes) {
   if (pointer != nullptr && g_debug->TrackPointers()) {
     PointerData::Add(pointer, size);
   }
+
+  TestDisplayLeaks();
   return pointer;
 }
 
