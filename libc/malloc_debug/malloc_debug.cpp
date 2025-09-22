@@ -443,7 +443,7 @@ void debug_finalize() {
   }
 
   if (g_debug->config().options() & LEAK_TRACK) {
-    PointerData::LogLeaks();
+    PointerData::LogLeaks(true);
   }
 
   if ((g_debug->config().options() & RECORD_ALLOCS) && g_debug->config().record_allocs_on_exit()) {
@@ -580,6 +580,37 @@ static TimedResult InternalMalloc(size_t size) {
   return result;
 }
 
+// Test for a display of leaks request, in which case block all pending
+// allocations and frees while the report is displayed
+static void TestTrackActive()
+{
+  uint64_t options = g_debug->config().options();
+  if (((options & (LEAK_TRACK | TRACK_ACTIVE_ON_SIGNAL)) == (LEAK_TRACK | TRACK_ACTIVE_ON_SIGNAL)) && (g_debug->pointer->track_request() > 0)) {
+    static std::mutex track_lock_;
+    std::lock_guard<std::mutex> lock(track_lock_);
+    if (g_debug->pointer->track_request() > 0) {
+      g_debug->pointer->LogLeaks(false);
+      g_debug->pointer->dec_track_request();
+    }
+  }
+  if ((options & (LEAK_TRACK | AUTO_ACTIVE_COUNT)) == (LEAK_TRACK | AUTO_ACTIVE_COUNT)) {
+    static std::mutex track_auto_active_count_lock_;
+    std::lock_guard<std::mutex> lock(track_auto_active_count_lock_);
+    if (g_debug->pointer->inc_auto_active_count() >= g_debug->config().auto_active_count_allocations()) {
+      g_debug->pointer->LogLeaks(false);
+      g_debug->pointer->reset_auto_active_count();
+    }
+  }
+  if ((options & (LEAK_TRACK | AUTO_ACTIVE_TIME)) == (LEAK_TRACK | AUTO_ACTIVE_TIME)) {
+    static std::mutex track_auto_active_time_lock_;
+    std::lock_guard<std::mutex> lock(track_auto_active_time_lock_);
+    if (g_debug->pointer->auto_active_timer_expired()) {
+      g_debug->pointer->LogLeaks(false);
+      g_debug->pointer->reset_auto_active_time(g_debug->config().auto_active_time_period_ms());
+    }
+  }
+}
+
 void* debug_malloc(size_t size) {
   Unreachable::CheckIfRequested(g_debug->config());
 
@@ -608,6 +639,7 @@ void* debug_malloc(size_t size) {
                                  .end_ns = result.GetEndTimeNS()};
   }
 
+  TestTrackActive();
   return result.getValue<void*>();
 }
 
@@ -708,6 +740,8 @@ void debug_free(void* pointer) {
     // memory is released during the free call.
     present_bytes = g_debug->record->GetPresentBytes(pointer, size);
   }
+
+  TestTrackActive();
 
   TimedResult result = InternalFree(pointer);
 
@@ -819,6 +853,8 @@ void* debug_memalign(size_t alignment, size_t bytes) {
                                  .end_ns = result.GetEndTimeNS()};
   }
 
+  TestTrackActive();
+
   return pointer;
 }
 
@@ -847,6 +883,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
   }
 
   if (pointer == nullptr) {
+    TestTrackActive();
     TimedResult result = InternalMalloc(bytes);
     pointer = result.getValue<void*>();
     if (entry != nullptr) {
@@ -862,6 +899,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
   }
 
   if (!VerifyPointer(pointer, "realloc")) {
+    TestTrackActive();
     return nullptr;
   }
 
@@ -873,6 +911,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
   }
 
   if (bytes == 0) {
+    TestTrackActive();
     TimedResult result = InternalFree(pointer);
 
     if (entry != nullptr) {
@@ -989,6 +1028,7 @@ void* debug_realloc(void* pointer, size_t bytes) {
                                  .start_ns = result.GetStartTimeNS(),
                                  .end_ns = result.GetEndTimeNS()};
   }
+  TestTrackActive();
 
   return new_pointer;
 }
@@ -1062,6 +1102,8 @@ void* debug_calloc(size_t nmemb, size_t bytes) {
   if (pointer != nullptr && g_debug->TrackPointers()) {
     PointerData::Add(pointer, size);
   }
+
+  TestTrackActive();
   return pointer;
 }
 

@@ -42,6 +42,10 @@ void backtrace_startup() {
 void backtrace_shutdown() {
 }
 
+std::string backtrace_string(const uintptr_t*, size_t) {
+  return nullptr;
+}
+
 size_t backtrace_get(uintptr_t* frames, size_t frame_num) {
   if (frame_num == 0 || g_fake_backtrace.size() == 0) {
     return 0;

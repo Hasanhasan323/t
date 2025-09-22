@@ -68,6 +68,14 @@ static constexpr size_t DEFAULT_RECORD_ALLOCS = 8000000;
 static constexpr size_t MAX_RECORD_ALLOCS = 50000000;
 static constexpr const char DEFAULT_RECORD_ALLOCS_FILE[] = "/data/local/tmp/record_allocs.txt";
 
+static constexpr size_t DEFAULT_AUTO_ACTIVE_COUNT_ALLOCATIONS = 10000;
+static constexpr size_t MAX_AUTO_ACTIVE_COUNT_ALLOCATIONS = 1000000000;
+
+static constexpr size_t DEFAULT_AUTO_ACTIVE_TIME_PERIOD_MS = 10*1000;   // ms in 10 seconds
+static constexpr size_t MAX_AUTO_ACTIVE_TIME_PERIOD_MS = 24*60*60*1000; // ms in 1 day
+
+static constexpr const char DEFAULT_ACTIVE_PATH[] = "/data/local/tmp";
+
 const std::unordered_map<std::string, Config::OptionInfo> Config::kOptions = {
     {
         "guard",
@@ -215,6 +223,20 @@ const std::unordered_map<std::string, Config::OptionInfo> Config::kOptions = {
     {
         "log_allocator_stats_on_exit",
         {LOG_ALLOCATOR_STATS_ON_EXIT, &Config::VerifyValueEmpty},
+    },
+    {
+        "track_active_on_signal",
+        {TRACK_ACTIVE_ON_SIGNAL, &Config::VerifyValueEmpty},
+    },
+    {
+	"track_active_path",
+        {TRACK_ACTIVE_PATH, &Config::SetTrackActivePath},
+    },
+    {
+        "auto_active_count", {AUTO_ACTIVE_COUNT, &Config::SetAutoActiveCount},
+    },
+    {
+        "auto_active_time", {AUTO_ACTIVE_TIME, &Config::SetAutoActiveTime},
     },
 };
 
@@ -427,6 +449,36 @@ bool Config::VerifyValueEmpty(const std::string& option, const std::string& valu
   return true;
 }
 
+bool Config::SetTrackActivePath(const std::string&, const std::string& value) {
+  if (value.empty()) {
+    // Set the default.
+    active_path_ = DEFAULT_ACTIVE_PATH;
+    return true;
+  }
+  active_path_ = value;
+  return true;
+}
+
+bool Config::SetAutoActiveCount(const std::string& option, const std::string& value) {
+  if (value.empty()) {
+    // Set the default.
+    auto_active_count_allocations_ = DEFAULT_AUTO_ACTIVE_COUNT_ALLOCATIONS;
+    return true;
+  }
+  return ParseValue(option, value, DEFAULT_AUTO_ACTIVE_COUNT_ALLOCATIONS, 1, MAX_AUTO_ACTIVE_COUNT_ALLOCATIONS,
+                    &auto_active_count_allocations_);
+}
+
+bool Config::SetAutoActiveTime(const std::string& option, const std::string& value) {
+  if (value.empty()) {
+    // Set the default.
+    auto_active_time_period_ms_ = DEFAULT_AUTO_ACTIVE_TIME_PERIOD_MS;
+    return true;
+  }
+  return ParseValue(option, value, DEFAULT_AUTO_ACTIVE_TIME_PERIOD_MS, 1, MAX_AUTO_ACTIVE_TIME_PERIOD_MS,
+                    (size_t *) &auto_active_time_period_ms_);
+}
+
 void Config::LogUsage() const {
   error_log("For malloc debug option descriptions go to:");
   error_log(
@@ -488,6 +540,7 @@ bool Config::Init(const char* options_str) {
   backtrace_max_size_bytes_ = SIZE_MAX;
   check_unreachable_signal_ = SIGRTMAX - 16;
   log_allocator_stats_signal_ = SIGRTMAX - 15;
+  track_active_signal_ = SIGRTMAX - 14;
 
   // Process each option name we can find.
   std::string option;

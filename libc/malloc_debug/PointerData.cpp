@@ -35,6 +35,7 @@
 #include <string.h>
 #include <sys/types.h>
 #include <unistd.h>
+#include <fcntl.h>
 
 #include <functional>
 #include <mutex>
@@ -54,6 +55,7 @@
 #include "debug_log.h"
 #include "malloc_debug.h"
 #include "UnwindBacktrace.h"
+#include "debug_disable.h"
 
 std::atomic_uint8_t PointerData::backtrace_enabled_;
 std::atomic_bool PointerData::backtrace_dump_;
@@ -85,6 +87,11 @@ static void ToggleBacktraceEnable(int, siginfo_t*, void*) {
 
 static void EnableDump(int, siginfo_t*, void*) {
   g_debug->pointer->EnableDumping();
+}
+
+static void TrackActive(int, siginfo_t*, void*) {
+  if (g_debug != nullptr)
+    g_debug->pointer->inc_track_request();
 }
 
 PointerData::PointerData(DebugData* debug_data) : OptionData(debug_data) {}
@@ -132,6 +139,39 @@ bool PointerData::Initialize(const Config& config) NO_THREAD_SAFETY_ANALYSIS {
   if (config.options() & FREE_TRACK) {
     g_cmp_mem.resize(kCompareBufferSize, config.fill_free_value());
   }
+
+  if (config.options() & TRACK_ACTIVE_ON_SIGNAL) {
+    struct sigaction64 enable_act = {};
+    enable_act.sa_sigaction = TrackActive;
+    enable_act.sa_flags = SA_RESTART | SA_SIGINFO | SA_ONSTACK;
+    if (sigaction64(config.track_active_signal(), &enable_act, nullptr) != 0) {
+      error_log("Unable to set up track active signal function: %s", strerror(errno));
+      return false;
+    }
+    info_log("%s: Run: 'kill -%d %d' or call raise(%d); to display active allocations.", getprogname(),
+      config.track_active_signal(), getpid(), config.track_active_signal());
+  }
+
+  if (config.options() & (TRACK_ACTIVE_PATH | AUTO_ACTIVE_TIME)) {
+    reset_init_time();
+  }
+
+  if (config.options() & TRACK_ACTIVE_PATH) {
+    info_log("%s: Active allocations snapshot files set to be written to %s folder, provided permissions and security allow it.",
+      getprogname(), config.active_path().c_str());
+  }
+
+  if (config.options() & AUTO_ACTIVE_COUNT) {
+    info_log("%s: auto_active_count is enabled every %zu allocations for pid %d.", getprogname(),
+             config.auto_active_count_allocations(), getpid());
+  }
+
+  if (config.options() & AUTO_ACTIVE_TIME) {
+    reset_auto_active_time(config.auto_active_time_period_ms());
+    info_log("%s: auto_active_time is enabled every %tu milliseconds for pid %d.", getprogname(),
+             config.auto_active_time_period_ms(), getpid());
+  }
+
   return true;
 }
 
@@ -494,23 +534,86 @@ void PointerData::GetUniqueList(std::vector<ListInfoType>* list, bool only_with_
   }
 }
 
-void PointerData::LogLeaks() {
+// active allocations file name format: TIMESTAMP_APPLICATION_PID.snap
+static constexpr const char ACTIVE_FILE[] = "%s/%09ju_%s_%u.snap";
+static constexpr const char HIDDEN_ACTIVE_FILE[] = "%s/.%09ju_%s_%u.snap";
+
+void PointerData::LogLeaks(bool atexit) {
   std::vector<ListInfoType> list;
+  ScopedDisableDebugCalls disable;
+  int active_fd = -1;
+  char active_file[PATH_MAX];
+  char hidden_active_file[PATH_MAX];
+  char buf[1024];
+  const char *active_or_leaked = atexit ? "leaked" : "active";
+
+  const char *progname = getprogname();
+  if (g_debug->config().options() & TRACK_ACTIVE_PATH) {
+    // active allocations file name format: TIMESTAMP_APPLICATION_PID.snap
+    const char *progname_base = strrchr(progname, '/');
+    if (progname_base)
+      progname_base++;
+    else
+      progname_base = progname;
+    uint64_t time_elapsed_ms = g_debug->pointer->time_elapsed_ms();
+    snprintf(hidden_active_file, sizeof(hidden_active_file), HIDDEN_ACTIVE_FILE, g_debug->config().active_path().c_str(),
+      time_elapsed_ms, progname_base, getpid());
+    snprintf(active_file, sizeof(active_file), ACTIVE_FILE, g_debug->config().active_path().c_str(),
+      time_elapsed_ms, progname_base, getpid());
+    active_fd = open(hidden_active_file,
+      O_WRONLY | O_CREAT | O_TRUNC | O_CLOEXEC | O_NOFOLLOW, 0755);
+    if (active_fd > 0)
+      error_log("Displaying %s allocations to file %s", active_or_leaked, active_file);
+    else
+      error_log("Failed to create %s allocations file:%s, error:%s", active_or_leaked, active_file, strerror(errno));
+  }
 
   std::lock_guard<std::mutex> pointer_guard(pointer_mutex_);
   std::lock_guard<std::mutex> frame_guard(frame_mutex_);
   GetList(&list, false);
 
   size_t track_count = 0;
-  for (const auto& list_info : list) {
-    error_log("+++ %s leaked block of size %zu at 0x%" PRIxPTR " (leak %zu of %zu)", getprogname(),
-              list_info.size, list_info.pointer, ++track_count, list.size());
-    if (list_info.backtrace_info != nullptr) {
-      error_log("Backtrace at time of allocation:");
-      UnwindLog(*list_info.backtrace_info);
-    } else if (list_info.frame_info != nullptr) {
-      error_log("Backtrace at time of allocation:");
-      backtrace_log(list_info.frame_info->frames.data(), list_info.frame_info->frames.size());
+  if (active_fd > 0) {
+    for (const auto& list_info: list) {
+      int len = snprintf(buf, sizeof(buf),
+        "+++ %s %s block of size %zu at 0x%" PRIxPTR " (%s %zu of %zu)\n", progname, active_or_leaked,
+	list_info.size, list_info.pointer,
+        active_or_leaked, ++track_count, list.size());
+      if (len > 0) {
+        ssize_t bytes = write(active_fd, buf, len);
+	if (bytes == -1 || static_cast<size_t>(bytes) != static_cast<size_t>(len))
+          error_log("Failed to write %s information:%s", active_or_leaked, strerror(errno));
+      }
+      if (g_debug->config().options() & BACKTRACE && (list_info.size > 0)) {
+        if (list_info.frame_info != nullptr) {
+          const char *str = "Backtrace at time of allocation:\n";
+	  ssize_t bytes = write(active_fd, str, strlen(str));
+	  if (bytes == -1 || static_cast<size_t>(bytes) != strlen(str))
+            error_log("Failed to write %s information:%s", active_or_leaked, strerror(errno));
+          std::string line = backtrace_string(list_info.frame_info->frames.data(), list_info.frame_info->frames.size());
+          bytes = write(active_fd, line.c_str(), line.length());
+          if (bytes == -1 || static_cast<size_t>(bytes) != line.length())
+            error_log("Failed to write %s information:%s", active_or_leaked, strerror(errno));
+	}
+      }
+    }
+    if (0 == close(active_fd)) {
+      if (0 != rename(hidden_active_file, active_file)) {
+        error_log("Failed to rename to %s:%s", active_file, strerror(errno));
+      }
+    } else
+      error_log("Failed to close %s:%s", hidden_active_file, strerror(errno));
+  } else {
+    for (const auto& list_info : list) {
+      error_log("+++ %s %s block of size %zu at 0x%" PRIxPTR " (%s %zu of %zu)", progname, active_or_leaked,
+        list_info.size, list_info.pointer, active_or_leaked, ++track_count, list.size());
+      if (list_info.backtrace_info != nullptr) {
+        error_log("Backtrace at time of allocation:");
+	UnwindLog(*list_info.backtrace_info);
+      } else if (list_info.frame_info != nullptr) {
+          error_log("Backtrace at time of allocation:");
+          backtrace_log(list_info.frame_info->frames.data(), list_info.frame_info->frames.size());
+      }
     }
     // Do not bother to free the pointers, we are about to exit any way.
   }
@@ -661,4 +764,23 @@ void PointerData::IteratePointers(std::function<void(uintptr_t pointer)> fn) {
   for (const auto entry : pointers_) {
     fn(DemanglePointer(entry.first));
   }
+}
+
+void PointerData::timersub_timespec(const timespec *a, const timespec *b, timespec *result) {
+  result->tv_sec = a->tv_sec - b->tv_sec;
+  result->tv_nsec = a->tv_nsec - b->tv_nsec;
+  if (result->tv_nsec < 0) {
+    --result->tv_sec;
+    result->tv_nsec += 1000000000;
+  }
+}
+
+// return time elapsed in milliseconds since initialization
+uint64_t PointerData::time_elapsed_ms() {
+  struct timespec time_now;
+  struct timespec time_elapsed;
+  if (0 != clock_gettime(CLOCK_MONOTONIC_COARSE, &time_now))
+    return 0;
+  timersub_timespec(&time_now, &init_time_, &time_elapsed);
+  return (uint64_t) (time_elapsed.tv_sec*1000 + time_elapsed.tv_nsec/1000000);
 }

@@ -126,6 +126,16 @@ class PointerData : public OptionData {
   void ToggleBacktraceEnabled() { backtrace_enabled_.fetch_xor(1); }
 
   void EnableDumping() { backtrace_dump_ = true; }
+  size_t track_request() { return track_request_; }
+  void dec_track_request() { if (track_request_ != 0) track_request_--; }
+  void inc_track_request() { track_request_++; }
+
+  void reset_auto_active_count() { auto_active_count_ = 0; }
+  size_t inc_auto_active_count() { return auto_active_count_++; }
+  uint64_t auto_active_time_ms() const { return auto_active_time_ms_; }
+  void reset_auto_active_time(uint64_t period_ms) { auto_active_time_ms_ = time_elapsed_ms() + period_ms; }
+  bool auto_active_timer_expired() { return time_elapsed_ms() >= auto_active_time_ms_; }
+  void reset_init_time() { clock_gettime(CLOCK_MONOTONIC_COARSE, &init_time_); }
   bool ShouldDumpAndReset() {
     bool expected = true;
     return backtrace_dump_.compare_exchange_strong(expected, false);
@@ -150,7 +160,7 @@ class PointerData : public OptionData {
   static void VerifyAllFreed();
 
   static void GetAllocList(std::vector<ListInfoType>* list);
-  static void LogLeaks();
+  static void LogLeaks(bool atexit);
   static void DumpLiveToFile(int fd);
 
   static void GetInfo(uint8_t** info, size_t* overall_size, size_t* info_size, size_t* total_memory,
@@ -179,6 +189,12 @@ class PointerData : public OptionData {
   static std::atomic_uint8_t backtrace_enabled_;
 
   static std::atomic_bool backtrace_dump_;
+  std::atomic<size_t> track_request_ = 0;     // count of times active track requested
+  std::atomic<size_t> auto_active_count_ = 0; // count of allocations made
+  uint64_t auto_active_time_ms_;              // milliseconds from init to the next auto active report
+  struct timespec init_time_;                 // time at initialization
+  void timersub_timespec(const timespec *a, const timespec *b, timespec *result);
+  uint64_t time_elapsed_ms();
 
   static std::mutex pointer_mutex_;
   static std::unordered_map<uintptr_t, PointerInfoType> pointers_;

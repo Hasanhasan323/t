@@ -511,6 +511,32 @@ of messages that are no longer displayed:
 
     09-10 01:03:50.070   557   557 I malloc_debug: /system/bin/audioserver: Run: 'kill -47 557' to dump the backtrace.
 
+### track\_active\_on\_signal
+Display live allocations and their backtraces upon receipt of signal
+SIGRTMAX - 14 (which is 50 on Android devices)
+This option requires allocations to be tracked with leak\_track
+
+### track\_active\_path[=ACTIVE\_PATH]
+Display live allocations and their backtraces to files named
+<timestamp>\_<programname>\_<pid>.snap
+at the specified path if ACTIVE\_PATH is specified, or /data/local/tmp default.
+This option requires allocations to be tracked with leak\_track
+
+### auto\_active\_count[=INTERVAL\_COUNT]
+Display live allocations at a fixed count interval of allocations.
+If INTERVAL\_COUNT is present, it indicates the total number of allocations
+made before live allocations are displayed.
+The default is to display live allocations every 10000 allocations, the max is 1000000000.
+This option requires allocations to be tracked with leak\_track
+
+### auto\_active\_time[=INTERVAL\_TIME]
+Display live allocations at a fixed time interval (in milliseconds).
+If INTERVAL\_TIME is present, it indicates the total time in milliseconds
+before live allocations are displayed.
+The default is to display live allocations every 10000 milliseconds (10 seconds),
+the max is 24\*60\*60\*1000 milliseconds in 1 day
+This option requires allocations to be tracked with leak\_track
+
 Additional Errors
 -----------------
 There are a few other error messages that might appear in the log.
