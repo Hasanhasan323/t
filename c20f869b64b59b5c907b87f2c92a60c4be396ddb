@@ -16,6 +16,24 @@
       "message": "All of the names of the commands are not correct. It doesn\u0027t display any leaks, it just displays the current set of live allocations.\n\nIn addition, it seems like you could do something with only two new commands, maybe something like backtrace_dump_on_signal and bactkrace_dump_at_interval or something similar. You get something very similar to all of thew new commands.",
       "revId": "c20f869b64b59b5c907b87f2c92a60c4be396ddb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6251fdd_75fd4301",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4361308
+      },
+      "writtenOn": "2025-09-24T14:52:20Z",
+      "side": 1,
+      "message": "Agree they are live allocations and not leaks since reports are not at exit.\nI will need to print\nallocated block of size\ninstead of\nleaked block of size\nI would rather not use \"backtrace_dump\" in the names since such existing commands dump heap data whereas these new commands print the same as \"leak_track\" (live allocations but not at exit) and \"backtrace\" (backtraces).\nDo you suggest rolling the \"auto_leak_time\" and \"auto_leak_count\" as one name?\nauto_allocation_interval ? But then how to distinguish the two?",
+      "parentUuid": "2c40ae28_05f23180",
+      "revId": "c20f869b64b59b5c907b87f2c92a60c4be396ddb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
