@@ -34,6 +34,24 @@
       "parentUuid": "5d556186_efb9bd28",
       "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "815fd6b3_9d2d5d12",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-09-29T13:09:08Z",
+      "side": 1,
+      "message": "no, i only have read-only access to AOSP since https://source.android.com/docs/whatsnew/site-updates#aosp-changes.\n\n(if you\u0027re working for/with a partner, this change will already be in your \"fs\" branch.)",
+      "parentUuid": "6a02a00e_9862b6f1",
+      "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
