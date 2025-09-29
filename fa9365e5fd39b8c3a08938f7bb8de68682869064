@@ -16,6 +16,24 @@
       "message": "this has been merged (with some extra commentary) internally as https://googleplex-android-review.git.corp.google.com/c/platform/bionic/+/35184845 (0a245902d238680fc826ac85696400cdd686cf8e).\n\nthanks!",
       "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a02a00e_9862b6f1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003768
+      },
+      "writtenOn": "2025-09-29T07:33:08Z",
+      "side": 1,
+      "message": "HI Elliott Hughes,\nThanks, can you pls cherry-pick this Google patch to AOSP as well?",
+      "parentUuid": "5d556186_efb9bd28",
+      "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
