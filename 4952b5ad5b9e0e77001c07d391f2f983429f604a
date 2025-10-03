@@ -69,6 +69,24 @@
       "parentUuid": "1d7a007d_3f692459",
       "revId": "4952b5ad5b9e0e77001c07d391f2f983429f604a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4adc5e0_f9cc3438",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-10-03T17:26:25Z",
+      "side": 1,
+      "message": "ah, you didn\u0027t add me on _that_ bug.\n\nyeah, this makes sense in that case.",
+      "parentUuid": "d3bae92d_bd534554",
+      "revId": "4952b5ad5b9e0e77001c07d391f2f983429f604a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
