@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d6a5b80_5927a970",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2025-10-03T15:09:14Z",
+      "side": 1,
+      "message": "Could be useful to add some more info of where the header was taken from (branch and revision).",
+      "revId": "4952b5ad5b9e0e77001c07d391f2f983429f604a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
