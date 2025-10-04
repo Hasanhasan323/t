@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42c49eac_6baee696",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4394084
+      },
+      "writtenOn": "2025-10-04T10:56:54Z",
+      "side": 1,
+      "message": "plataforma/external/wpa_supplicant_8",
+      "revId": "426b63b3042e280967e1f3d0d5eb3e79e5adbe6b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
