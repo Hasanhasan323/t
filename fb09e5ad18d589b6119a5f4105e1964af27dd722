@@ -1,5 +1,88 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f184d4c9_2197da18",
+        "filename": "libc/platform/nativeloader/dlext_namespaces.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 4278832
+      },
+      "writtenOn": "2025-10-07T03:46:54Z",
+      "side": 1,
+      "message": "Please fix this ERROR reported by Common Typos: Common typo found: \"folowing\" -- should it be \"following\"?",
+      "range": {
+        "startLine": 72,
+        "startChar": 50,
+        "endLine": 72,
+        "endChar": 58
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "b5f52d2d_04339fb7",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/platform/nativeloader/dlext_namespaces.h",
+              "range": {
+                "startLine": 72,
+                "startChar": 0,
+                "endLine": 73,
+                "endChar": 0
+              },
+              "replacement": " * The libraries in the namespace are searched by following order:\n"
+            }
+          ]
+        }
+      ],
+      "revId": "fb09e5ad18d589b6119a5f4105e1964af27dd722",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c82946a9_f229e88d",
+        "filename": "libc/platform/nativeloader/dlext_namespaces.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 4278832
+      },
+      "writtenOn": "2025-10-07T03:46:54Z",
+      "side": 1,
+      "message": "Please fix this ERROR reported by Common Typos: Common typo found: \"deault\" -- should it be \"default\"?",
+      "range": {
+        "startLine": 75,
+        "startChar": 6,
+        "endLine": 75,
+        "endChar": 12
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "bf8ccc50_c128ef06",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "libc/platform/nativeloader/dlext_namespaces.h",
+              "range": {
+                "startLine": 75,
+                "startChar": 0,
+                "endLine": 76,
+                "endChar": 0
+              },
+              "replacement": " * 3. default_library_path (This of this as namespace-local default library path)\n"
+            }
+          ]
+        }
+      ],
+      "revId": "fb09e5ad18d589b6119a5f4105e1964af27dd722",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
