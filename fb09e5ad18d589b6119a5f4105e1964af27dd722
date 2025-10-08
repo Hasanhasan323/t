@@ -42,6 +42,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc012d63_6844aacb",
+        "filename": "libc/platform/nativeloader/dlext_namespaces.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1841165
+      },
+      "writtenOn": "2025-10-08T09:57:10Z",
+      "side": 1,
+      "message": "Ack - keeping it exactly the same as it\u0027s been.",
+      "parentUuid": "f184d4c9_2197da18",
+      "range": {
+        "startLine": 72,
+        "startChar": 50,
+        "endLine": 72,
+        "endChar": 58
+      },
+      "revId": "fb09e5ad18d589b6119a5f4105e1964af27dd722",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c82946a9_f229e88d",
@@ -79,6 +103,30 @@
           ]
         }
       ],
+      "revId": "fb09e5ad18d589b6119a5f4105e1964af27dd722",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0a62db2_66c91796",
+        "filename": "libc/platform/nativeloader/dlext_namespaces.h",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 1841165
+      },
+      "writtenOn": "2025-10-08T09:57:10Z",
+      "side": 1,
+      "message": "Ack - keeping it exactly the same as it\u0027s been.",
+      "parentUuid": "c82946a9_f229e88d",
+      "range": {
+        "startLine": 75,
+        "startChar": 6,
+        "endLine": 75,
+        "endChar": 12
+      },
       "revId": "fb09e5ad18d589b6119a5f4105e1964af27dd722",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
