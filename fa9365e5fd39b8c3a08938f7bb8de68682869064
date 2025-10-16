@@ -106,6 +106,29 @@
       "parentUuid": "8b864654_41e4b44f",
       "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "982ad597_39da8fc1",
+        "filename": "libc/system_properties/system_properties.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 1003768
+      },
+      "writtenOn": "2025-10-16T02:14:47Z",
+      "side": 1,
+      "message": "HI Elliott Hughes and Robert Kymdon,\n\nSeems that \"SystemProperties::Add()\" also has the similar issue here, and can you help check/fix it? Thanks.\n\u003e\u003e\u003e\u003e\u003e\u003e\n\u003c11\u003e[    3.906448][T227@C0] init: Init cannot set \u0027persist.sys.special_datestr\u0027 to \u0027W25.\u0027: __system_property_add failed",
+      "range": {
+        "startLine": 309,
+        "startChar": 37,
+        "endLine": 309,
+        "endChar": 43
+      },
+      "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
