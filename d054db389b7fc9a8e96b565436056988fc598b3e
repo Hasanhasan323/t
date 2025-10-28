@@ -158,6 +158,24 @@
       "message": "This instruction addition doesn\u0027t hurt Non-zero length memcopy, should be fine to accept change.\n\nIt will help if a comment is added in code about zero-lenghth check.",
       "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c72212b_db2451ac",
+        "filename": "libc/arch-arm64/oryon/memcpy-nt.S",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-10-28T13:02:43Z",
+      "side": 1,
+      "message": "\u003e This instruction addition doesn\u0027t hurt Non-zero length memcopy, should be fine to accept change.\n\nit\u0027s one extra instruction before doing the non-zero length memcpy...",
+      "parentUuid": "37d83d92_1cea1b94",
+      "revId": "d054db389b7fc9a8e96b565436056988fc598b3e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
