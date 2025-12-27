@@ -126,6 +126,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5fffd8c7_b7fef04b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4292572
+      },
+      "writtenOn": "2025-12-27T14:54:28Z",
+      "side": 1,
+      "message": "Experiment:\nUse SystemProperties::Update to update a sets of prop_info with certain values (the value length is set to PROP_VALUE_MAX), at the same time open another thread to call SystemProperties::ReadMutablePropertyValue and check if the value is correct.\nData corruption I found:\nSometimes the values ​​read from SystemProperties::ReadMutablePropertyValue are not any of the values ​​I set earlier.",
+      "parentUuid": "8f312592_fa19c5ae",
+      "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "982ad597_39da8fc1",
@@ -139,6 +157,30 @@
       "writtenOn": "2025-10-16T02:14:47Z",
       "side": 1,
       "message": "HI Elliott Hughes and Robert Kymdon,\n\nSeems that \"SystemProperties::Add()\" also has the similar issue here, and can you help check/fix it? Thanks.\n\u003e\u003e\u003e\u003e\u003e\u003e\n\u003c11\u003e[    3.906448][T227@C0] init: Init cannot set \u0027persist.sys.special_datestr\u0027 to \u0027W25.\u0027: __system_property_add failed",
+      "range": {
+        "startLine": 309,
+        "startChar": 37,
+        "endLine": 309,
+        "endChar": 43
+      },
+      "revId": "fa9365e5fd39b8c3a08938f7bb8de68682869064",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1d1ed07_a3d2507d",
+        "filename": "libc/system_properties/system_properties.cpp",
+        "patchSetId": 4
+      },
+      "lineNbr": 309,
+      "author": {
+        "id": 4292572
+      },
+      "writtenOn": "2025-12-27T14:54:28Z",
+      "side": 1,
+      "message": "I don\u0027t really think the error here should be blamed on memory order.",
+      "parentUuid": "982ad597_39da8fc1",
       "range": {
         "startLine": 309,
         "startChar": 37,
