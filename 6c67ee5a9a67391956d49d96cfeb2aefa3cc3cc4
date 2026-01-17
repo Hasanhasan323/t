@@ -16,6 +16,23 @@
       "message": "Spatializer gfgSpatialAudioTutorial \u003d AudioManager.getSpatializer();",
       "revId": "6c67ee5a9a67391956d49d96cfeb2aefa3cc3cc4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "195cb69c_6fd24f1d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3980179
+      },
+      "writtenOn": "2026-01-17T13:33:07Z",
+      "side": 1,
+      "message": "public class MyTopMenuExtension implements TopMenu {\n  @Override\n  public List\u003cMenuEntry\u003e getEntries() {\n    return Lists.newArrayList(\n               new MenuEntry(\"Top Menu Entry\", Lists.newArrayList(\n                      new MenuItem(\"Gerrit\", \"http://gerrit.googlecode.com/\"))));\n  }\n}",
+      "revId": "6c67ee5a9a67391956d49d96cfeb2aefa3cc3cc4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
