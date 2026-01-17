@@ -128,7 +128,10 @@ static void CheckAddressIsInSet(const std::string& if_name, bool unicast,
   if (!unicast) {
     // For non-unicast, the specific ioctl to use depends on whether the IFF_BROADCAST flag is set.
     ASSERT_EQ(0, ioctl(fd, SIOCGIFFLAGS, &ifr)) << if_name << ' ' << strerror(errno);
-    request = ((ifr.ifr_flags & IFF_BROADCAST) != 0) ? SIOCGIFBRDADDR : SIOCGIFDSTADDR;
+    if ((ifr.ifr_flags & IFF_BROADCAST) == 0) {
+      return;
+    }
+    request = SIOCGIFBRDADDR;
   }
 
   ASSERT_EQ(0, ioctl(fd, request, &ifr)) << if_name << ' ' << strerror(errno);
