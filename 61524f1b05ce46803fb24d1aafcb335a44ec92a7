@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0bbd877b_737e0fee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1373864
+      },
+      "writtenOn": "2026-01-22T10:45:36Z",
+      "side": 1,
+      "message": "This is just a cherry-pick from android13-dev to android12-dev.\n\nOverriding the spello lint vote since the file is copied.",
+      "revId": "61524f1b05ce46803fb24d1aafcb335a44ec92a7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
