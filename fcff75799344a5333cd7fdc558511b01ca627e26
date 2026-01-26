@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ec168b7_d3e80779",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1416371
+      },
+      "writtenOn": "2026-01-26T23:20:46Z",
+      "side": 1,
+      "message": "This is a cherry-pick to the main-kernel branch to allow the kernel to use a newer clang.",
+      "revId": "fcff75799344a5333cd7fdc558511b01ca627e26",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
