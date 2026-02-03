@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7af7c65b_e9767eb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-02-03T21:23:16Z",
+      "side": 1,
+      "message": "have you actually seen this happen, or are you just adding this to match the other code?\n\n(i\u0027ll merge this change internally anyway, but i\u0027m curious to know if you\u0027ve had an actual problem...)",
+      "revId": "04f2388e2a53c59264d8372bd5043cec715dc632",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
