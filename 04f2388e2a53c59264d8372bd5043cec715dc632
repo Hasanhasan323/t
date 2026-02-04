@@ -16,6 +16,24 @@
       "message": "have you actually seen this happen, or are you just adding this to match the other code?\n\n(i\u0027ll merge this change internally anyway, but i\u0027m curious to know if you\u0027ve had an actual problem...)",
       "revId": "04f2388e2a53c59264d8372bd5043cec715dc632",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2674483_1b108f85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4225811
+      },
+      "writtenOn": "2026-02-04T02:29:58Z",
+      "side": 1,
+      "message": "Thanks for the review. I did see this happen in practice.\n\nWhile running the benchmarks on my machine, I noticed the results were suspiciously fast. It turned out that the madvise calls were failing (due to lack of support in the underlying environment), but since the code didn\u0027t check the return value, it just measured the overhead of a failing syscall, so i added SkipWithError to prevent these misleading results and make the failure visible.",
+      "parentUuid": "7af7c65b_e9767eb4",
+      "revId": "04f2388e2a53c59264d8372bd5043cec715dc632",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
