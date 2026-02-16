@@ -297,6 +297,7 @@ filegroup {
     name: "libm_x86_sources",
     srcs: [
         "fenv-x86.c",
+        "s_roundf-x86.c",
 
         // These require x86-64-v3.
         "upstream-freebsd/lib/msun/src/s_fma.c",
@@ -304,7 +305,6 @@ filegroup {
 
         // https://github.com/llvm/llvm-project/issues/140252
         "upstream-freebsd/lib/msun/src/s_round.c",
-        "upstream-freebsd/lib/msun/src/s_roundf.c",
 
         // There are no x86-64 instructions for these.
         "upstream-freebsd/lib/msun/src/s_llround.c",
@@ -318,6 +318,7 @@ filegroup {
     name: "libm_x86_64_sources",
     srcs: [
         "fenv-x86_64.c",
+        "s_roundf-x86.c",
 
         // These require x86-64-v3.
         "upstream-freebsd/lib/msun/src/s_fma.c",
@@ -325,7 +326,6 @@ filegroup {
 
         // https://github.com/llvm/llvm-project/issues/140252
         "upstream-freebsd/lib/msun/src/s_round.c",
-        "upstream-freebsd/lib/msun/src/s_roundf.c",
 
         // There are no x86-64 instructions for these.
         "upstream-freebsd/lib/msun/src/s_llround.c",
