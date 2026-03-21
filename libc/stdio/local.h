@@ -202,7 +202,7 @@ __LIBC32_LEGACY_PUBLIC__ extern struct glue __sglue;
 
 off64_t __sseek64(void*, off64_t, int);
 int __sflush_locked(FILE*);
-void __swhatbuf(FILE*, size_t*, int*);
+
 wint_t __fgetwc_unlock(FILE*);
 wint_t __ungetwc(wint_t, FILE*);
 int __vfprintf(FILE*, const char*, va_list);

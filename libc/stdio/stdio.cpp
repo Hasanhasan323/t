@@ -241,49 +241,24 @@ extern "C" __LIBC_HIDDEN__ void __libc_stdio_cleanup(void) {
  * Per the ANSI C standard, ALL tty devices default to line buffered.
  */
 void __smakebuf(FILE* fp) {
-  unsigned char *p;
-  int flags = 0;
-  size_t size;
-  int couldbetty;
-
   if (fp->_flags & __SNBF) {
     fp->_bf._base = fp->_p = fp->_nbuf;
     fp->_bf._size = 1;
     return;
   }
-  __swhatbuf(fp, &size, &couldbetty);
-  if ((p = static_cast<unsigned char*>(malloc(size))) == NULL) {
+
+  unsigned char* p = static_cast<unsigned char*>(malloc(BUFSIZ));
+  if (p == nullptr) {
     fp->_flags |= __SNBF;
     fp->_bf._base = fp->_p = fp->_nbuf;
     fp->_bf._size = 1;
     return;
   }
-  flags |= __SMBF;
+
+  fp->_flags |= __SMBF;
   fp->_bf._base = fp->_p = p;
-  fp->_bf._size = size;
-  if (couldbetty && isatty(fp->_file)) flags |= __SLBF;
-  fp->_flags |= flags;
-}
-
-/*
- * Internal routine to determine `proper' buffering for a file.
- */
-void __swhatbuf(FILE* fp, size_t* bufsize, int* couldbetty) {
-  struct stat st;
-  if (fp->_file < 0 || fstat(fp->_file, &st) == -1) {
-    *couldbetty = 0;
-    *bufsize = BUFSIZ;
-    return;
-  }
-
-  /* could be a tty iff it is a character device */
-  *couldbetty = S_ISCHR(st.st_mode);
-  if (st.st_blksize == 0) {
-    *bufsize = BUFSIZ;
-    return;
-  }
-
-  *bufsize = st.st_blksize;
+  fp->_bf._size = BUFSIZ;
+  if (fp->_file >= 0 && isatty(fp->_file)) fp->_flags |= __SLBF;
 }
 
 static FILE* __FILE_init(FILE* fp, int fd, int flags) {
@@ -1040,10 +1015,6 @@ int setlinebuf(FILE* fp) {
  * a buffer.
  */
 int setvbuf(FILE* fp, char* buf, int mode, size_t size) {
-  int ret, flags;
-  size_t iosize;
-  int ignored;
-
   /*
    * Verify arguments.  The `int' limit on `size' is due to this
    * particular implementation.  Note, buf and size are ignored
@@ -1060,33 +1031,21 @@ int setvbuf(FILE* fp, char* buf, int mode, size_t size) {
    * a seek.
    */
   FLOCKFILE(fp);
-  ret = 0;
+  int ret = 0;
   (void)__sflush(fp);
   if (HASUB(fp)) FREEUB(fp);
   WCIO_FREE(fp);
   fp->_r = fp->_lbfsize = 0;
-  flags = fp->_flags;
+  int flags = fp->_flags;
   if (flags & __SMBF) free(fp->_bf._base);
-    flags &= ~(__SLBF | __SNBF | __SMBF | __SEOF);
+  flags &= ~(__SLBF | __SNBF | __SMBF | __SEOF);
 
   /* If setting unbuffered mode, skip all the hard work. */
   if (mode == _IONBF) goto nbf;
 
-  /*
-   * Note that size == 0 is unspecified behavior:
-   *
-   * musl returns an error,
-   * glibc interprets it as "unbuffered",
-   * macOS' man page says it interprets it as "defer allocation" --
-   * the default if you hadn't called setvbuf() --
-   * but it actually seems to have the same BSD behavior we currently see here.
-   *
-   * TODO: investigate whether this whole "i/o size" thing is actually useful.
-   */
-  __swhatbuf(fp, &iosize, &ignored);
   if (size == 0) {
     buf = NULL; /* force local allocation */
-    size = iosize;
+    size = BUFSIZ;
   }
 
   /* Allocate buffer if needed. */
@@ -1094,11 +1053,11 @@ int setvbuf(FILE* fp, char* buf, int mode, size_t size) {
     if ((buf = static_cast<char*>(malloc(size))) == NULL) {
       /*
        * Unable to honor user's request.  We will return
-       * failure, but try again with file system size.
+       * failure, but try again with standard size.
        */
       ret = EOF;
-      if (size != iosize) {
-        size = iosize;
+      if (size != BUFSIZ) {
+        size = BUFSIZ;
         buf = static_cast<char*>(malloc(size));
       }
     }
@@ -1140,7 +1099,6 @@ nbf:
     fp->_w = 0;
   }
   FUNLOCKFILE(fp);
-
   return (ret);
 }
 
