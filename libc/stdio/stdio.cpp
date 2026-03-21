@@ -269,21 +269,14 @@ void __smakebuf(FILE* fp) {
  * Internal routine to determine `proper' buffering for a file.
  */
 void __swhatbuf(FILE* fp, size_t* bufsize, int* couldbetty) {
-  struct stat st;
-  if (fp->_file < 0 || fstat(fp->_file, &st) == -1) {
-    *couldbetty = 0;
-    *bufsize = BUFSIZ;
-    return;
-  }
+  // Use a modern fixed buffer size to avoid redundant fstat() calls.
+  // The filesystem block size optimization is rarely useful enough
+  // to justify a syscall per file.
+  *bufsize = BUFSIZ;
 
-  /* could be a tty iff it is a character device */
-  *couldbetty = S_ISCHR(st.st_mode);
-  if (st.st_blksize == 0) {
-    *bufsize = BUFSIZ;
-    return;
-  }
-
-  *bufsize = st.st_blksize;
+  // If we have a real file descriptor, we might be a TTY.
+  // __smakebuf() will call isatty() to confirm.
+  *couldbetty = (fp->_file >= 0);
 }
 
 static FILE* __FILE_init(FILE* fp, int fd, int flags) {
@@ -1080,8 +1073,6 @@ int setvbuf(FILE* fp, char* buf, int mode, size_t size) {
    * macOS' man page says it interprets it as "defer allocation" --
    * the default if you hadn't called setvbuf() --
    * but it actually seems to have the same BSD behavior we currently see here.
-   *
-   * TODO: investigate whether this whole "i/o size" thing is actually useful.
    */
   __swhatbuf(fp, &iosize, &ignored);
   if (size == 0) {
