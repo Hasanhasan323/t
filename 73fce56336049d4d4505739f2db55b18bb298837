@@ -1,0 +1,112 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e047ab83_6882c2ba",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-23T13:03:14Z",
+      "side": 1,
+      "message": "...except that\u0027s not true on Android.",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d469a493_e167b1a7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-23T13:03:14Z",
+      "side": 1,
+      "message": "do you have cuj benchmarks? that\u0027s the reason why i haven\u0027t done this yet (despite it having been on my stdio to-do list for some time).",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "635f47c2_93d58253",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-23T13:03:14Z",
+      "side": 1,
+      "message": "sure, but your argument here is that you want to save a syscall ... but you\u0027re just switching from an fstat() to an ioctl(). (this is another reason i haven\u0027t already made this change.)",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2a36836_305299b0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-23T13:03:14Z",
+      "side": 1,
+      "message": "yeah, but _if_ we hard-code an `iosize`, we should remove the function argument.\n\n(and _if_ we hard-code `couldbetty`, we should remove that argument too. at which point we can remove the whole function!)",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "707c9fd5_cfdfc064",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-23T13:03:14Z",
+      "side": 1,
+      "message": "[citation needed]",
+      "range": {
+        "startLine": 19,
+        "startChar": 30,
+        "endLine": 19,
+        "endChar": 50
+      },
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d230c5f9_a6a22e01",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-23T13:03:14Z",
+      "side": 1,
+      "message": "as you can tell from the existing todo, i think changes here are worth considering, but i don\u0027t think it\u0027s an obvious win, or i\u0027d have made the change immediately rather than leaving a TODO...",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
