@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e264487c_1008e0a0",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-03-24T08:51:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e047ab83_6882c2ba",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d469a493_e167b1a7",
@@ -31,6 +49,24 @@
       "writtenOn": "2026-03-23T13:03:14Z",
       "side": 1,
       "message": "do you have cuj benchmarks? that\u0027s the reason why i haven\u0027t done this yet (despite it having been on my stdio to-do list for some time).",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5db2ecf9_317e1925",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-03-24T08:51:35Z",
+      "side": 1,
+      "message": "I don\u0027t have specific cuj benchmarks yet. My assumption was based on removing the fstat syscall, but I see your point about needing empirical evidence for libc changes. Given your feedback in #16 and #18, I\u0027ve pivoted to the simplification route—removing __swhatbuf entirely as you suggested—rather than making unsubstantiated performance claims.",
+      "parentUuid": "d469a493_e167b1a7",
       "revId": "73fce56336049d4d4505739f2db55b18bb298837",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
@@ -52,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c286d5b0_ee0fc606",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-03-24T08:51:35Z",
+      "side": 1,
+      "message": "Fair point. I hadn\u0027t fully accounted for the ioctl in the subsequent isatty call. If the syscall count remains the same, the \u0027performance\u0027 argument is indeed weak. I\u0027ve refactored the code to focus on simplification instead.",
+      "parentUuid": "635f47c2_93d58253",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b2a36836_305299b0",
@@ -69,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8114828_2d905cb2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-03-24T08:51:35Z",
+      "side": 1,
+      "message": "Done. I\u0027ve removed __swhatbuf entirely and updated __smakebuf and setvbuf to use BUFSIZ directly. The function arguments are gone, and callers now use the hardcoded constant.",
+      "parentUuid": "b2a36836_305299b0",
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "707c9fd5_cfdfc064",
@@ -82,6 +154,30 @@
       "writtenOn": "2026-03-23T13:03:14Z",
       "side": 1,
       "message": "[citation needed]",
+      "range": {
+        "startLine": 19,
+        "startChar": 30,
+        "endLine": 19,
+        "endChar": 50
+      },
+      "revId": "73fce56336049d4d4505739f2db55b18bb298837",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "050b087d_ef0c4628",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-03-24T08:51:35Z",
+      "side": 1,
+      "message": "Acknowledged. I\u0027ve removed all performance claims from the commit message and focused purely on code simplification and health, as you suggested.",
+      "parentUuid": "707c9fd5_cfdfc064",
       "range": {
         "startLine": 19,
         "startChar": 30,
