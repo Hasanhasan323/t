@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f48f0842_88e9ca0f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-24T19:22:53Z",
+      "side": 1,
+      "message": "still not true...",
+      "revId": "d6fa89bf4424ae1935f8c353d5f8ff4f093d479a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "863a0b35_fe03bcd7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-24T19:22:53Z",
+      "side": 1,
+      "message": "[citation needed]\n\nespecially with your use of BUFSIZ, this patch is a clear pessimization, but even if you were hard-coding a value that is the same as what we currently see from fstat() on our commonly-used filesystems, we\u0027d want to look at whether we\u0027re actually saving anything (given that normally we _never_ do the ioctl() because [for apps] you\u0027re always dealing with regular files).\n\ngiven all this...",
+      "revId": "d6fa89bf4424ae1935f8c353d5f8ff4f093d479a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0888e81d_33babdac",
+        "filename": "libc/stdio/stdio.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1055,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-24T19:22:53Z",
+      "side": 1,
+      "message": "...if you\u0027re looking for a small simple hard-to-argue change, how about removing this fallback? this may have made sense in the 1980s, but for the linux kernel with overcommit enabled, this is just dead code anyway.",
+      "revId": "d6fa89bf4424ae1935f8c353d5f8ff4f093d479a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
