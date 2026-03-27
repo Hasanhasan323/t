@@ -139,6 +139,24 @@
       "parentUuid": "282541a7_261b4099",
       "revId": "d6fa89bf4424ae1935f8c353d5f8ff4f093d479a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99245069_0ac5ab5a",
+        "filename": "libc/stdio/stdio.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1055,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-03-27T17:50:10Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "069c3db7_83d12748",
+      "revId": "d6fa89bf4424ae1935f8c353d5f8ff4f093d479a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }

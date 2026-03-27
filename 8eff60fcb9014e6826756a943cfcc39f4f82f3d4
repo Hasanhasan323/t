@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3c582b6_07ba85a0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-03-27T17:50:10Z",
+      "side": 1,
+      "message": "This patchset now only removes the dead setvbuf() fallback; the broader __swhatbuf()/BUFSIZ changes have been dropped.",
+      "revId": "8eff60fcb9014e6826756a943cfcc39f4f82f3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
