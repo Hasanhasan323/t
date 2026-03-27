@@ -121,6 +121,24 @@
       "parentUuid": "0888e81d_33babdac",
       "revId": "d6fa89bf4424ae1935f8c353d5f8ff4f093d479a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "069c3db7_83d12748",
+        "filename": "libc/stdio/stdio.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 1055,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-27T16:29:48Z",
+      "side": 1,
+      "message": "no you haven\u0027t?\n\n(also, i meant \"upload a new cl that _only_ cleans up this bit, since it\u0027s clear that the other change is a bad idea\".)",
+      "parentUuid": "282541a7_261b4099",
+      "revId": "d6fa89bf4424ae1935f8c353d5f8ff4f093d479a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
