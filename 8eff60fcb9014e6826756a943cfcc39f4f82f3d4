@@ -16,6 +16,29 @@
       "message": "This patchset now only removes the dead setvbuf() fallback; the broader __swhatbuf()/BUFSIZ changes have been dropped.",
       "revId": "8eff60fcb9014e6826756a943cfcc39f4f82f3d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bf9d589_3a2cb684",
+        "filename": "libc/stdio/stdio.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2026-03-31T14:53:24Z",
+      "side": 1,
+      "message": "what use is this now?",
+      "range": {
+        "startLine": 1096,
+        "startChar": 4,
+        "endLine": 1097,
+        "endChar": 22
+      },
+      "revId": "8eff60fcb9014e6826756a943cfcc39f4f82f3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
