@@ -87,6 +87,30 @@
       },
       "revId": "8eff60fcb9014e6826756a943cfcc39f4f82f3d4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b0c1b0d_48be13c4",
+        "filename": "libc/stdio/stdio.cpp",
+        "patchSetId": 3
+      },
+      "lineNbr": 1097,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-04-03T16:12:03Z",
+      "side": 1,
+      "message": "My bad, I did uploaded the patchset now.",
+      "parentUuid": "a27e2cfd_e13b4490",
+      "range": {
+        "startLine": 1096,
+        "startChar": 4,
+        "endLine": 1097,
+        "endChar": 22
+      },
+      "revId": "8eff60fcb9014e6826756a943cfcc39f4f82f3d4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
