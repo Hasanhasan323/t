@@ -38,6 +38,7 @@
 #include <unistd.h>
 
 #include <android-base/file.h>
+#include <android-base/macros.h>
 #include <android-base/scopeguard.h>
 #include <android-base/stringprintf.h>
 #include <vector>
@@ -351,4 +352,40 @@ TEST(linker_config, dir_path_resolve) {
 
   ASSERT_TRUE(config != nullptr) << error_msg;
   ASSERT_TRUE(error_msg.empty()) << error_msg;
+}
+
+TEST(linker_config, platform_expansion) {
+  TemporaryDir tmp_dir;
+  std::string tmp_path = tmp_dir.path;
+
+  std::string config_str =
+    "dir.test = " + tmp_path + "\n"
+    "\n"
+    "[test]\n"
+    "namespace.default.search.paths = " + tmp_path + "/${PLATFORM}\n"
+    "\n";
+
+  TemporaryFile tmp_file;
+  close(tmp_file.fd);
+  tmp_file.fd = -1;
+  android::base::WriteStringToFile(config_str, tmp_file.path);
+
+  std::string platform_dir = tmp_path + "/" ABI_STRING;
+  ASSERT_EQ(0, mkdir(platform_dir.c_str(), 0755));
+
+  const Config* config = nullptr;
+  std::string error_msg;
+  std::string executable_path = tmp_path + "/foo";
+  ASSERT_TRUE(Config::read_config_for_binary(tmp_file.path, executable_path.c_str(), false, false, &config, &error_msg)) << error_msg;
+  ASSERT_TRUE(config != nullptr);
+
+  const NamespaceConfig* default_ns_config = config->default_namespace_config();
+  ASSERT_TRUE(default_ns_config != nullptr);
+
+  std::vector<std::string> expected_search_path = { platform_dir };
+  std::vector<std::string> actual_search_paths = default_ns_config->search_paths();
+  for (const auto& path : actual_search_paths) {
+    printf("DEBUG: expanded search path: %s\n", path.c_str());
+  }
+  ASSERT_EQ(expected_search_path, actual_search_paths);
 }

@@ -393,6 +393,7 @@ class Properties {
 
     std::vector<std::pair<std::string, std::string>> params;
     params.push_back({ "LIB", kLibPath });
+    params.push_back({ "PLATFORM", ABI_STRING });
     if (target_sdk_version_ != 0) {
       char buf[16];
       async_safe_format_buffer(buf, sizeof(buf), "%d", target_sdk_version_);
@@ -406,6 +407,7 @@ class Properties {
 
     for (auto& path : paths) {
       format_string(&path, params);
+      LD_DEBUG(props, "expanded path: %s", path.c_str());
     }
 
     if (resolve) {
