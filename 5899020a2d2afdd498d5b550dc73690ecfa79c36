@@ -16,6 +16,24 @@
       "message": "we haven\u0027t needed it in a decade, so i suspect the right fix here is to simply delete the comment.",
       "revId": "5899020a2d2afdd498d5b550dc73690ecfa79c36",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9434d2a_1da35566",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 4709909
+      },
+      "writtenOn": "2026-04-14T13:28:18Z",
+      "side": 1,
+      "message": "Ok I\u0027ll delete the comment and send a patchset 2 shortly",
+      "parentUuid": "90a41bd0_d0c8aff9",
+      "revId": "5899020a2d2afdd498d5b550dc73690ecfa79c36",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
